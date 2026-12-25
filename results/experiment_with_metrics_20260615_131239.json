@@ -1,0 +1,493 @@
+{
+  "experiment_time": "2026-06-15 13:09:00",
+  "total_samples": 3,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "methods": {
+    "debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "round2": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "final_verdict": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.5
+          },
+          "final_verdict": "Uncertain"
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "round2": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "final_verdict": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.5
+          },
+          "final_verdict": "Uncertain"
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "round1": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "round2": {
+          "A": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "B": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          "C": {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        },
+        "final_verdict": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.5
+          },
+          "final_verdict": "Uncertain"
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ],
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ],
+    "majority_vote": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          },
+          {
+            "error": "API request or JSON parsing failed",
+            "raw": "",
+            "judgment": "Uncertain",
+            "confidence": 0.3,
+            "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ]
+  },
+  "metrics": {
+    "debate": {
+      "total": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 2
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "single": {
+      "total": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 2
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "majority_vote": {
+      "total": 3,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 2
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

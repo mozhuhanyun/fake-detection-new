@@ -1,0 +1,2080 @@
+{
+  "experiment_time": "2026-06-15 11:18:02",
+  "total_samples": 10,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "methods": {
+    "debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      },
+      {
+        "news_id": "5962.json",
+        "news_content": "Over the past five years the federal government has paid out $601 million in retirement and disability benefits to deceased former federal employees.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Rhode Islands former top cop is setting his bar of expectation pretty high if hes promising to curb this kind of \"rampant fraud and waste. \"Get updates from PolitiFactRI on Twitter."
+      },
+      {
+        "news_id": "7070.json",
+        "news_content": "Says that Tennessee law requires that schools receive half of proceeds -- $31 million per year -- from a half-cent increase in the Shelby County sales tax.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Residents in those suburbs do not get a vote because they already have authorized sales tax increases for their towns. Another argument by proponents is that a vote against the half-cent sales tax increase is essentially a vote for a property-tax increase to fund the expected budget gap created because of schools consolidation. Our ruling    There is clearly much for voters to consider on the referendum to increase by a half-cent the county's sales tax rate, and the contentiousness related to the Shelby County's reorganization of public schools has created some confusion for voters."
+      },
+      {
+        "news_id": "1046.json",
+        "news_content": "Says Vice President Joe Biden \"admits that the American people are being scammed\" with the economic stimulus package.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Boehner may be technically correct that Biden mentioned people being scammed in the roundtable meeting. But Boehner incorrectly suggests the vice president called the stimulus a scam and he fails to note that Biden promised \"to expose abuses whenever they were detected,\" as the AP reported."
+      },
+      {
+        "news_id": "12849.json",
+        "news_content": "Donald Trump is against marriage equality. He wants to go back.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Speaking at the Democratic National Convention, Maloney said Trump is \"against marriage equality\" and \"wants to go back\" on the Supreme Courts same-sex marriage decision. Trump has consistently opposed same-sex marriage in interviews since 2000. He also said he would consider appointing justices to the Supreme Court who would favor reversing the decision and leave the issue of same-sex marriage to the states."
+      },
+      {
+        "news_id": "13270.json",
+        "news_content": "We know that more than half of Hillary Clintons meetings while she was secretary of state were given to major contributors to the Clinton Foundation.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.83
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Pence said, \"We know that more than half of Hillary Clinton's meetings while she was secretary of state were given to major contributors of the Clinton Foundation. \"Pence inaccurately described an Associated Press report. The report found that of 154 meetings Clinton took with private individuals over about half of her time as secretary of state, 85 were with people who had donated to the foundation. But the analysis leaves out thousands of meetings Clinton took, including every time she met with employees of both U. S.  and foreign governments. It also only covers part of her time as secretary of state."
+      }
+    ],
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Building a wall on the U.S.-Mexico border will take literally years."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Wisconsin is on pace to double the number of layoffs this year."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Says John McCain has done nothing to help the vets."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      },
+      {
+        "news_id": "5962.json",
+        "news_content": "Over the past five years the federal government has paid out $601 million in retirement and disability benefits to deceased former federal employees.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Over the past five years the federal government has paid out $601 million in ret"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "True",
+        "justification": "Rhode Islands former top cop is setting his bar of expectation pretty high if hes promising to curb this kind of \"rampant fraud and waste. \"Get updates from PolitiFactRI on Twitter."
+      },
+      {
+        "news_id": "7070.json",
+        "news_content": "Says that Tennessee law requires that schools receive half of proceeds -- $31 million per year -- from a half-cent increase in the Shelby County sales tax.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "True",
+        "justification": "Residents in those suburbs do not get a vote because they already have authorized sales tax increases for their towns. Another argument by proponents is that a vote against the half-cent sales tax increase is essentially a vote for a property-tax increase to fund the expected budget gap created because of schools consolidation. Our ruling    There is clearly much for voters to consider on the referendum to increase by a half-cent the county's sales tax rate, and the contentiousness related to the Shelby County's reorganization of public schools has created some confusion for voters."
+      },
+      {
+        "news_id": "1046.json",
+        "news_content": "Says Vice President Joe Biden \"admits that the American people are being scammed\" with the economic stimulus package.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Says Vice President Joe Biden \"admits that the American people are being scammed"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Boehner may be technically correct that Biden mentioned people being scammed in the roundtable meeting. But Boehner incorrectly suggests the vice president called the stimulus a scam and he fails to note that Biden promised \"to expose abuses whenever they were detected,\" as the AP reported."
+      },
+      {
+        "news_id": "12849.json",
+        "news_content": "Donald Trump is against marriage equality. He wants to go back.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Donald Trump is against marriage equality. He wants to go back."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "True",
+        "justification": "Speaking at the Democratic National Convention, Maloney said Trump is \"against marriage equality\" and \"wants to go back\" on the Supreme Courts same-sex marriage decision. Trump has consistently opposed same-sex marriage in interviews since 2000. He also said he would consider appointing justices to the Supreme Court who would favor reversing the decision and leave the issue of same-sex marriage to the states."
+      },
+      {
+        "news_id": "13270.json",
+        "news_content": "We know that more than half of Hillary Clintons meetings while she was secretary of state were given to major contributors to the Clinton Foundation.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "We know that more than half of Hillary Clintons meetings while she was secretary"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Pence said, \"We know that more than half of Hillary Clinton's meetings while she was secretary of state were given to major contributors of the Clinton Foundation. \"Pence inaccurately described an Associated Press report. The report found that of 154 meetings Clinton took with private individuals over about half of her time as secretary of state, 85 were with people who had donated to the foundation. But the analysis leaves out thousands of meetings Clinton took, including every time she met with employees of both U. S.  and foreign governments. It also only covers part of her time as secretary of state."
+      }
+    ],
+    "majority_vote": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says John McCain has done nothing to help the vets."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When asked by a reporter whether hes at the center of a criminal scheme to viola"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      },
+      {
+        "news_id": "5962.json",
+        "news_content": "Over the past five years the federal government has paid out $601 million in retirement and disability benefits to deceased former federal employees.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Over the past five years the federal government has paid out $601 million in ret"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "True",
+        "justification": "Rhode Islands former top cop is setting his bar of expectation pretty high if hes promising to curb this kind of \"rampant fraud and waste. \"Get updates from PolitiFactRI on Twitter."
+      },
+      {
+        "news_id": "7070.json",
+        "news_content": "Says that Tennessee law requires that schools receive half of proceeds -- $31 million per year -- from a half-cent increase in the Shelby County sales tax.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says that Tennessee law requires that schools receive half of proceeds -- $31 mi"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "True",
+        "justification": "Residents in those suburbs do not get a vote because they already have authorized sales tax increases for their towns. Another argument by proponents is that a vote against the half-cent sales tax increase is essentially a vote for a property-tax increase to fund the expected budget gap created because of schools consolidation. Our ruling    There is clearly much for voters to consider on the referendum to increase by a half-cent the county's sales tax rate, and the contentiousness related to the Shelby County's reorganization of public schools has created some confusion for voters."
+      },
+      {
+        "news_id": "1046.json",
+        "news_content": "Says Vice President Joe Biden \"admits that the American people are being scammed\" with the economic stimulus package.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Says Vice President Joe Biden \"admits that the American people are being scammed"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "Uncertain",
+        "justification": "Boehner may be technically correct that Biden mentioned people being scammed in the roundtable meeting. But Boehner incorrectly suggests the vice president called the stimulus a scam and he fails to note that Biden promised \"to expose abuses whenever they were detected,\" as the AP reported."
+      },
+      {
+        "news_id": "12849.json",
+        "news_content": "Donald Trump is against marriage equality. He wants to go back.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Donald Trump is against marriage equality. He wants to go back."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "True",
+        "justification": "Speaking at the Democratic National Convention, Maloney said Trump is \"against marriage equality\" and \"wants to go back\" on the Supreme Courts same-sex marriage decision. Trump has consistently opposed same-sex marriage in interviews since 2000. He also said he would consider appointing justices to the Supreme Court who would favor reversing the decision and leave the issue of same-sex marriage to the states."
+      },
+      {
+        "news_id": "13270.json",
+        "news_content": "We know that more than half of Hillary Clintons meetings while she was secretary of state were given to major contributors to the Clinton Foundation.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We know that more than half of Hillary Clintons meetings while she was secretary"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        ],
+        "final_judgment": "Uncertain",
+        "ground_truth": "Uncertain",
+        "justification": "Pence said, \"We know that more than half of Hillary Clinton's meetings while she was secretary of state were given to major contributors of the Clinton Foundation. \"Pence inaccurately described an Associated Press report. The report found that of 154 meetings Clinton took with private individuals over about half of her time as secretary of state, 85 were with people who had donated to the foundation. But the analysis leaves out thousands of meetings Clinton took, including every time she met with employees of both U. S.  and foreign governments. It also only covers part of her time as secretary of state."
+      }
+    ]
+  },
+  "metrics": {
+    "debate": {
+      "total": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1": 0.4615384615384615,
+          "support": 3
+        }
+      },
+      "macro": {
+        "precision": 0.09999999999999999,
+        "recall": 0.3333333333333333,
+        "f1": 0.15384615384615383
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 4
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        }
+      }
+    },
+    "single": {
+      "total": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1": 0.4615384615384615,
+          "support": 3
+        }
+      },
+      "macro": {
+        "precision": 0.09999999999999999,
+        "recall": 0.3333333333333333,
+        "f1": 0.15384615384615383
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 4
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        }
+      }
+    },
+    "majority_vote": {
+      "total": 10,
+      "correct": 3,
+      "accuracy": 0.3,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 4
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.3,
+          "recall": 1.0,
+          "f1": 0.4615384615384615,
+          "support": 3
+        }
+      },
+      "macro": {
+        "precision": 0.09999999999999999,
+        "recall": 0.3333333333333333,
+        "f1": 0.15384615384615383
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 4
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        }
+      }
+    }
+  }
+}

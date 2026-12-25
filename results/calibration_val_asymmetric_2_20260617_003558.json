@@ -1,0 +1,253 @@
+{
+  "experiment_time": "2026-06-17 00:35:58",
+  "total_samples": 2,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 2,
+    "order_preserved": true
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "12134.json",
+        "news_content": "We have less Americans working now than in the 70s.",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We have less Americans working now than in the 70s."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "We have less Americans working now than in the 70s."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "Uncertain",
+        "justification": "However, Hartzler was talking about the entire decade of the 70s. The first eight years of the decade, 1970 through 1977, have a lower employment-population ratio and a lower labor force participation rate than 2015."
+      },
+      {
+        "news_id": "238.json",
+        "news_content": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the"
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "Ellison used a Koran that once belonged to Thomas Jefferson, borrowing the rare book from the Library of Congress. It goes without saying that Ellison is not Obama. UPDATE:  Barack Obama  resigned from Trinity United Church of Christ  on May 31, 2008, after church pastor Jeremiah A.  Wright Jr.  made controversial remarks about U. S.  foreign policy and other matters."
+      }
+    ]
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 2,
+      "correct": 1,
+      "accuracy": 0.5,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Uncertain": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.16666666666666666,
+        "recall": 0.3333333333333333,
+        "f1": 0.2222222222222222
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    }
+  }
+}

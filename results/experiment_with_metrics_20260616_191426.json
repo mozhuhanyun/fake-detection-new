@@ -1,0 +1,167 @@
+{
+  "experiment_time": "2026-06-16 19:14:26",
+  "total_samples": 4,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 2,
+    "order_preserved": true
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Building a wall on the U.S.-Mexico border will take literally years."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Wisconsin is on pace to double the number of layoffs this year."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Says John McCain has done nothing to help the vets."
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "method": "single_model",
+        "result": {
+          "agent": "Judge",
+          "judgment": "Uncertain",
+          "confidence": 0.55,
+          "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "key_claims": [
+            "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage sen"
+          ],
+          "red_flags": [
+            "The source is unclear or expressed strongly"
+          ],
+          "credibility_signals": [
+            "There are institutional or data leads"
+          ]
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      }
+    ]
+  },
+  "metrics": {
+    "single": {
+      "total": 4,
+      "correct": 1,
+      "accuracy": 0.25,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.25,
+          "recall": 1.0,
+          "f1": 0.4,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.08333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.13333333333333333
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 2
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    }
+  }
+}

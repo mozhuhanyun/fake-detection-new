@@ -1,0 +1,2821 @@
+{
+  "experiment_time": "2026-06-17 01:45:03",
+  "total_samples": 30,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 10,
+    "order_preserved": true
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "12134.json",
+        "news_content": "We have less Americans working now than in the 70s.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.56,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "Official interview with the context, The Spokesperson may verify that",
+              "If the employment rate is concerned, Late 70 The years may be comparable"
+            ],
+            "limitations": [
+              "The absolute number of employed persons is significantly higher 70 The times",
+              "Description is open-ended or time-bound"
+            ],
+            "argument": "Only a proportional interpretation could be partially supported"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.86,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "The absolute number of employed persons is now far higher 70 The times",
+              "If the employment rate is concerned, And it's not below the whole 70 The times"
+            ],
+            "counterarguments": [
+              "The change in the proportion cannot be described as a smaller number of people",
+              "‘70 The times’It's too wide, It's misleading"
+            ],
+            "argument": "The absolute number is in contradiction with employment data"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.82,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Absolute employment is in conflict with assertions",
+              "‘70 The times’It's too wide"
+            ],
+            "rebuttal_points": [
+              "The interpretation of the scale requires additional qualification",
+              "Formal discrepancies cannot be remedied"
+            ],
+            "final_argument": "It is more likely to be false, judging by the number of people on the ground"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The change to employment rate could be discussed in part",
+              "There is a problem with the presentation"
+            ],
+            "rebuttal_points": [
+              "In the original language, numbers were not percentages",
+              "The context of the interview does not prove what is true"
+            ],
+            "final_argument": "The absolute number of employed persons contradicts the facts"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.86,
+          "pro_strength": "Strong: Recognition of the conflict in numbers",
+          "con_strength": "Strong: The exact number of people was wrong",
+          "decision_rule_applied": "Factual errors were identified as giving priority to leave",
+          "key_reasons": [
+            "The original term refers to the non-proportional number of persons",
+            "Absolute employment is in conflict with the facts"
+          ],
+          "debate_highlights": [
+            "The interpretation of the scale requires additional qualification",
+            "70 Ages are over-calibre"
+          ],
+          "summary": "The core figure is contrary to the facts",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.66,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "However, Hartzler was talking about the entire decade of the 70s. The first eight years of the decade, 1970 through 1977, have a lower employment-population ratio and a lower labor force participation rate than 2015."
+      },
+      {
+        "news_id": "238.json",
+        "news_content": "When Obama was sworn into office, he DID NOT use the Holy Bible, but instead the Kuran (Their equivalency to our Bible, but very different beliefs).",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "False",
+            "confidence": 0.95,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "The narrative is verifiable in a specific ritual setting",
+              "The rumour was widely disseminated by the mail"
+            ],
+            "limitations": [
+              "Public employment records show the use of the Bible",
+              "There is no reliable evidence to support the use of the Koran"
+            ],
+            "argument": "The core facts are strongly rebuttal"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.95,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "Obama 2009 The year of his appointment used the Lincoln Bible",
+              "2013 The year used Lincoln and the Bible of the King"
+            ],
+            "counterarguments": [
+              "Public video of the ceremony and the minutes of the Commission are checked",
+              "The rumour mail is unreliable"
+            ],
+            "argument": "The claim contradicts the public record of office"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.97,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Public records show the use of the Lincoln Bible",
+              "2013 The year also used two Bibles"
+            ],
+            "rebuttal_points": [
+              "The distribution of chain mail does not constitute factual support",
+              "There is no evidence of the use of the Koran for employment"
+            ],
+            "final_argument": "The core version contradicts the public record"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.96,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Public records show the use of the Bible",
+              "There is no reliable evidence to support the Koranic version"
+            ],
+            "rebuttal_points": [
+              "The distribution of chain mail is not the same as the truth",
+              "The fact that the scene is not a good way to prove it is a good thing to verify it"
+            ],
+            "final_argument": "The core version was rejected by the record of office"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.97,
+          "pro_strength": "Strong: Quoted public record of office",
+          "con_strength": "Strong: It is pointed out that the core facts are the opposite",
+          "decision_rule_applied": "Mistakes are made by clear facts",
+          "key_reasons": [
+            "The job is with the Lincoln Bible",
+            "There is no evidence of it"
+          ],
+          "debate_highlights": [
+            "Both parties found the record to be negative"
+          ],
+          "summary": "The core version is contrary to the verifiable record",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.93,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Ellison used a Koran that once belonged to Thomas Jefferson, borrowing the rare book from the Library of Congress. It goes without saying that Ellison is not Obama. UPDATE:  Barack Obama  resigned from Trinity United Church of Christ  on May 31, 2008, after church pastor Jeremiah A.  Wright Jr.  made controversial remarks about U. S.  foreign policy and other matters."
+      },
+      {
+        "news_id": "7891.json",
+        "news_content": "Says Having organizations parading as being social welfare organizations and then being involved in the political combat harkens back to why the statute a hundred years ago said that they were prohibited.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Speaker, The hearing is specific and verifiable",
+              "Content is consistent 501(c)(4)Political activities are controversial"
+            ],
+            "limitations": [
+              "No verbatim record of the hearing",
+              "A hundred years ago, the text of the statute was checked"
+            ],
+            "argument": "The specific scenes do support this"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.62,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "Early regulations are known‘Specially to promote social welfare’, Political participation is not necessarily explicitly prohibited",
+              "‘A hundred years ago’With specific regulatory years, The calibre may not be accurate"
+            ],
+            "counterarguments": [
+              "Support is for the term‘exclusive’Implicit limitations, But this is not a direct ban",
+              "The rules governing political activity have since evolved in a statutory interpretation, There is no simple attribution"
+            ],
+            "argument": "History can be simplified and misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "‘Ban’It could be a general statement",
+              "The age and the legal calibre need to be more precise"
+            ],
+            "rebuttal_points": [
+              "No clear factual contradiction was established",
+              "The purpose of the statute still supports its core meaning"
+            ],
+            "final_argument": "The context and the legal entries are still supported by truth"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.58,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The event and the person are verifiable",
+              "The context fits 501(c)(4)Dispute"
+            ],
+            "rebuttal_points": [
+              "The context does not correspond to the exact words",
+              "The ban of 100 years ago still needs to be checked against the original"
+            ],
+            "final_argument": "The core historical narrative may still be simplified"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.58,
+          "pro_strength": "Moderate: The context is not adequate",
+          "con_strength": "Moderate: Point to the core history to be confirmed",
+          "decision_rule_applied": "The key qualification affects core judgements",
+          "key_reasons": [
+            "The character is more credible",
+            "The statement of the ban was not verified 100 years ago"
+          ],
+          "debate_highlights": [
+            "The debate is based on the argument that the text is accurate"
+          ],
+          "summary": "Core history simplification risks are not excluded",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.68,
+            "False": 0.0,
+            "Uncertain": 0.58
+          }
+        },
+        "ground_truth": "False",
+        "justification": "However, we have two professors who say the law is silent on political activity -- even if one of them sees an implicit prohibition -- and a plain reading of the law that states no explicit ban. Blumenauer said that \"the statute a hundred years ago said that they were prohibited. \"There was no prohibition in the 1913 Act. The 1913 Act was silent on political activity, for whatever reasons."
+      },
+      {
+        "news_id": "8169.json",
+        "news_content": "Says nearly half of Oregons children are poor.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.62,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The specific speakers and the official comment scenes are verifiable",
+              "If it's low-income, The ratio may be close to half"
+            ],
+            "limitations": [
+              "‘poor’The calibre is unknown, It may be an unofficial poverty rate",
+              "Source of data is missing in original"
+            ],
+            "argument": "There is a realistic data base, But the caliber determines the conclusion"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.78,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "The official child poverty rate is usually about 20 per cent, Not nearly half",
+              "It may be mixed with poverty and low income"
+            ],
+            "counterarguments": [
+              "Almost half or less refers to children with low incomes, It is not poverty",
+              "The commentary could be exaggerated"
+            ],
+            "argument": "To mix low income with poverty, Exaggerate"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "The official poverty rate of about 20 per cent is a key counter-indicator",
+              "Low-income versus poverty scales may be mixed"
+            ],
+            "rebuttal_points": [
+              "Commenting on the context does not necessarily amount to forgery",
+              "It is possible to have a specific calibre in the original text"
+            ],
+            "final_argument": "The core depends poor Caliber, It's not true"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Low-income caliber may be close to half",
+              "The original language context affects the interpretation"
+            ],
+            "rebuttal_points": [
+              "Low income is not equal to poverty",
+              "The scale is not proven by the fact that the scene can be verified"
+            ],
+            "final_argument": "At the core, the mix of calibres continues to lead to overstatement"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.72,
+          "pro_strength": "Moderate: Just to indicate that there may be a specific calibre",
+          "con_strength": "Strong: The report also points out that poverty is mixed with low income",
+          "decision_rule_applied": "The caliber error exaggerates the core",
+          "key_reasons": [
+            "The official poverty rate is about 20 per cent at the core of the counter-argument",
+            "Low income is not equal to poverty"
+          ],
+          "debate_highlights": [
+            "The point is poor Specific calibre"
+          ],
+          "summary": "The caliber of poverty is exaggerated at almost half",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.72,
+            "Uncertain": 0.68
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "In fact, if you use federal definitions for poverty, about a quarter are poor and another quarter are low-income. But experts tell us that families that are described as low-income still struggle to meet their basic needs and, for all intents and purposes, qualify as poor. Be that as it may, Francesconi was referencing a report that used the federal definitions. As such, his statement leaves out important details and we, too, think it would have been better to say \"poor and low income."
+      },
+      {
+        "news_id": "929.json",
+        "news_content": "On attacks by Republicans that various programs in the economic stimulus plan are not stimulative, \"If you add all that stuff up, it accounts for less than 1 percent of the overall package.\"",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.78,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The occasion and the words are specifically verifiable",
+              "The proportion of disputed items in total is very small"
+            ],
+            "limitations": [
+              "All approved projects were not accounted for item by item",
+              "Dependence‘various programs’Scope"
+            ],
+            "argument": "The context and the proportional logic support it"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘all that stuff’The calibre is unknown, Possible selective statistics",
+              "The Republican Party has a broad scope of criticism, Far beyond 1%"
+            ],
+            "counterarguments": [
+              "Supporters are counted as a few controversial small projects, The conclusions may be valid",
+              "But it does not represent all‘Not exciting’Critic"
+            ],
+            "argument": "The expression is vague, The scale of the controversy may be underestimated"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "‘all that stuff’The caliber is really unclear",
+              "The impact of the spread of criticism to the full is felt"
+            ],
+            "rebuttal_points": [
+              "No specific counterclaims or data discrepancies were provided",
+              "The original language may be limited to the items listed in the interview"
+            ],
+            "final_argument": "The calibre is narrow, I'm still in favor of the original"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.52,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The original language and context is verifiable",
+              "Small projects, The ratio may be established"
+            ],
+            "rebuttal_points": [
+              "The full calibre of the disputed items was not proven",
+              "The logic of proportionality does not cover all criticisms"
+            ],
+            "final_argument": "The core issue remains the lack of clarity in statistical terms"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.58,
+          "pro_strength": "Moderate: It's a narrow context",
+          "con_strength": "Moderate: The calibre risk is at the core",
+          "decision_rule_applied": "The key statistical caliber is uncertain",
+          "key_reasons": [
+            "Support did not cover all critical voices",
+            "The proportion depends on the scope of the projects listed"
+          ],
+          "debate_highlights": [
+            "Disagreements are in all that stuff Scope"
+          ],
+          "summary": "Narrow or true, The core scope is not clear",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.72,
+            "False": 0.0,
+            "Uncertain": 0.52
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Obama's point is that some perspective is in order, that legislators are quibbling over a relatively small portion of the spending. And yes, if he's talking about some of the most publicized projects, he's right. In fact, many Republicans have said large percentages of the stimulus plan would not stimulate the economy and would waste taxpayer money."
+      },
+      {
+        "news_id": "9416.json",
+        "news_content": "Says when armed civilians stop mass shootings with guns, an average of 2.5 people die; otherwise, an average of 18 people die.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.58,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The numbers are specific and verifiable",
+              "The occasion is clear"
+            ],
+            "limitations": [
+              "No statistical sources",
+              "Defines the average value"
+            ],
+            "argument": "There is a lack of sufficient sources for the verification"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.72,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The case was more successful in stopping it than in other cases, There is a selection deviation",
+              "‘Mass shooting’‘Armed civilians’The calibre is unknown, Mean is vulnerable to extreme cases"
+            ],
+            "counterarguments": [
+              "Even if the numbers come from a study, Nor is it the proof of causation",
+              "No indication of sample scope and exclusion criteria, It could be exaggerated"
+            ],
+            "argument": "Figures may be true but causally misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.62,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The unknown calibre affects the mean value",
+              "The causal statements may be too strong"
+            ],
+            "rebuttal_points": [
+              "No clear data is provided to counter-prove",
+              "The choice of deviations does not necessarily negate the number"
+            ],
+            "final_argument": "Specific and verifiable but not sufficiently of origin"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.7,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The personal occasion is clearly traceable",
+              "Number specific, In theory, it can be verified"
+            ],
+            "rebuttal_points": [
+              "Verification is not equal to confirmation",
+              "Lack of sources does not address calibre deviations"
+            ],
+            "final_argument": "The core remains the misperception of calibre and cause"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.68,
+          "pro_strength": "Weak to medium: Only detectable",
+          "con_strength": "Moderate: Identify calibre and causal risk",
+          "decision_rule_applied": "The lack of a critical mass affects the core without proof of hypocrisy",
+          "key_reasons": [
+            "Lack of raw data and statistical calibre",
+            "The causal statements may be exaggerated"
+          ],
+          "debate_highlights": [
+            "The figures are verifiable but not confirmed",
+            "Average of impact of calibre deviations"
+          ],
+          "summary": "Core data sources and calibres are inadequate, It's hard to say the truth",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.3199999999999998
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Rubens said when armed civilians stop mass shootings with guns, an average of 2. 5 people die; otherwise, an average of 18 people die. One of the most comprehensive studies of recent active shooter events suggests the average of 18 deaths when police stop the shooter is far too high. The study of more than 100 incidents determined the median number of people killed or wounded in all active shooter situations was five. The study documented only nine incidents out of dozens in which the number of people shot was 14 or higher. Conclusions about the number of deaths when an armed civilian takes action are also problematic because very limited data exists. The author of the study agrees its logical to assume casualties would be lower when civilians intervene before police arrive, but his research documented very few incidents that were actually stopped because a civilian was carrying a gun. Rubens has since revised his estimate to be in the range of 2. 33 and 14. Overall, this statement is not accurate."
+      },
+      {
+        "news_id": "6861.json",
+        "news_content": "Says Tennessee is providing millions of dollars to virtual school company for results at the bottom of the bottom.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.78,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Speaker, The scenes of the recipients and official communications are clear",
+              "The poor performance of the Tennessee Virtual School has been publicly contested"
+            ],
+            "limitations": [
+              "No original letter or specific amount was given",
+              "‘bottom of the bottom’(b) Evaluative"
+            ],
+            "argument": "The specific scenes and known disputes underpin the core narrative"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘bottom of the bottom’It's a rhetorical exercise, No specific ranking calibre given",
+              "Funding may go through public schools/School districts, Not directly to the company"
+            ],
+            "counterarguments": [
+              "Even if the results are poor, Data for the same year and indicator need to be matched",
+              "‘Millions of dollars’A distinction needs to be made between allocations, Contract income and corporate profits"
+            ],
+            "argument": "The statement may be true but exaggerated"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The rhetorical expression is based on the ranking calibre",
+              "Financial flows may be disbursed in an indirect manner"
+            ],
+            "rebuttal_points": [
+              "The lack of clarity does not negate the low performance core",
+              "The payments made by the ETA are still considered to be the company ' s financing"
+            ],
+            "final_argument": "The challenge indicated a broad formulation, But the core was not overridden"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.5,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The scene is specific, There is support for the statement",
+              "Poor performance disputes underpin the core direction"
+            ],
+            "rebuttal_points": [
+              "Millions of dollars have not been demonstrated to be directly given to companies",
+              "No ranking caliber supports extreme expression"
+            ],
+            "final_argument": "Core or true, However, the amount and calibre remain unclear"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.56,
+          "pro_strength": "Moderate: It supports a low performance direction",
+          "con_strength": "Moderate: The difference between the amount and the ranking calibre is noted",
+          "decision_rule_applied": "Critical qualification missing impacts at the core",
+          "key_reasons": [
+            "Low performance orientations are supported",
+            "Funding and extremes were not fully implemented"
+          ],
+          "debate_highlights": [
+            "Can we call it millions?",
+            "Whether the extreme ranking caliber is valid"
+          ],
+          "summary": "The core direction is more credible, But the key calibre is not enough",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.72,
+            "False": 0.0,
+            "Uncertain": 0.5
+          }
+        },
+        "ground_truth": "True",
+        "justification": "However, even Huffman, who is very sympathetic to the \"school choice\" movement, has criticized K12s performance, telling the Chattanooga Times-Free Press, \"Its performance is demonstrably poor. \"As Roberts pointed out in her piece, the National Education Policy Center last year released a report that was critical of K12, finding that the on-time graduation rate for K12 was 49. 1 percent compared to 79. 4 percent average in the states where K12 operates schools. Our ruling   One of the states leading critics of aggressive \"school choice\" reforms said the state is sending millions of dollars to a virtual-school company but getting results that are \"at the bottom of the bottom. \"The numbers back him up."
+      },
+      {
+        "news_id": "1122.json",
+        "news_content": "The health care reform plan would set limits similar to the socialized system in Britain, where people are allowed to die if their treatment would cost more than $22,000.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.42,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "England NICE There is a threshold for cost-benefit assessment",
+              "There are similar concerns about fee-control mechanisms in the medical reform debate"
+            ],
+            "limitations": [
+              "There is no evidence of fixed 22000 Dollars are still alive",
+              "The language is exaggerated and the core is not well covered"
+            ],
+            "argument": "Only supports the existence of a control cost analogy"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.86,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "Britain is not over$22000 That's a refusal",
+              "The reform programme does not contain a cap on the cost of such deaths"
+            ],
+            "counterarguments": [
+              "NICE The threshold is a non-hard ceiling for cost-benefit assessments",
+              "It is an exaggeration to describe complex ration reviews as deaths"
+            ],
+            "argument": "The cost-effectiveness mechanism was distorted into a death limit"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.82,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "NICE The threshold is not a hard-to-life cap",
+              "There is no upper limit for such deaths in the health-care programme"
+            ],
+            "rebuttal_points": [
+              "Cost-benefit reviews are supported",
+              "But it is not enough to support the core of advertising"
+            ],
+            "final_argument": "The core formulation distorts the review mechanism into a death limit"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.88,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "NICE Cost-benefit assessments do exist",
+              "The problem of fees can be used as a background"
+            ],
+            "rebuttal_points": [
+              "The threshold does not amount to a fixed lifeline",
+              "An analogy does not support the claim that anyone dies"
+            ],
+            "final_argument": "Cost assessments are distorted into death limits"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.88,
+          "pro_strength": "fairly strong: Recognition of core distortions",
+          "con_strength": "Strong: It was pointed out that it was seriously misleading",
+          "decision_rule_applied": "Misinformation gives priority to false leave",
+          "key_reasons": [
+            "The threshold is not fixed to the deadline",
+            "There is no death cap on medical reform"
+          ],
+          "debate_highlights": [
+            "Cost assessments are described as deaths"
+          ],
+          "summary": "The core statement is highly misleading",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.7,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "So, back to the Club for Growth ad. There is no such practice in the comparative effectiveness program, nor is it part of the current health reform proposals pending in Congress. The House and Senate bills under consideration would not require the government to decide how much a person's life is worth."
+      },
+      {
+        "news_id": "13138.json",
+        "news_content": "Says Donald Trump started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.9,
+            "support_strength": "Strong",
+            "supporting_evidence": [
+              "1973 In the year, the Ministry of Justice sued Tron for popularizing its company",
+              "The complaint alleged discrimination against Afro-descendant tenants"
+            ],
+            "limitations": [
+              "The settlement of the case did not recognize the violation",
+              "‘The beginning of the cause’is a general statement"
+            ],
+            "argument": "The core facts are supported by authoritative procedural records"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The charges were substantiated, However, no conviction was tried and no error was made",
+              "‘He's on the project’It's easy to confuse personal development, It's a family company property"
+            ],
+            "counterarguments": [
+              "The support was to prove that the Ministry of Justice had indeed indicted Trump's father and son",
+              "But the allegations are exaggerated as being directly factual"
+            ],
+            "argument": "Core truth is true, The formulation is misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.86,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Reconciliation does not amount to a judicial finding of a violation",
+              "The family company project is presented in a slightly general form"
+            ],
+            "rebuttal_points": [
+              "The original term was that of prosecution rather than conviction",
+              "The Ministry of Justice petition covered the core facts"
+            ],
+            "final_argument": "Core litigation and allegations of discrimination are true"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "True",
+            "revised_confidence": 0.78,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "The Ministry of Justice had made a case and allegations of discrimination",
+              "The core facts are supported by the record of the proceedings"
+            ],
+            "rebuttal_points": [
+              "Reconciliation was not mistaken, It cannot be considered a conviction",
+              "The beginning of the career is slightly more general"
+            ],
+            "final_argument": "Core is true, But the wording is slightly exaggerated"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.82,
+          "pro_strength": "Strong: The record of the proceedings covers the core",
+          "con_strength": "Moderate: Only hints are qualified",
+          "decision_rule_applied": "Core evidence is sufficient, The weak question does not change the sentence",
+          "key_reasons": [
+            "1973 The Ministry of Justice has made a case",
+            "No conviction was alleged, Reconciliation does not weaken the core"
+          ],
+          "debate_highlights": [
+            "The differences are general in wording",
+            "Both parties have endorsed the core proceedings"
+          ],
+          "summary": "The core allegations are documented",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 1.6400000000000001,
+            "False": 0.0,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Clinton said that Trump \"started his career back in 1973 being sued by the Justice Department for racial discrimination because he would not rent apartments in one of his developments to African-Americans. \"Both parts of the statement are carefully worded and accurate. The Justice Department sued Trump, his father and their company under the Civil Rights Act in 1973. In many instances, the government said, prospective black tenants were blocked from renting in his buildings. The case was settled and Trump never admitted guilt, though his company had to agree to stipulations meant to prevent future discrimination at his rental properties."
+      },
+      {
+        "news_id": "1880.json",
+        "news_content": "Bill White has a long history of trying to limit or even disenfranchise military voters.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.35,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "The subject and the occasion of the presentation were clear, Retroactive",
+              "The specific subject and conduct of the charge, (b) Be verifiable"
+            ],
+            "limitations": [
+              "Party mail is strong, Non-independent evidence",
+              "No specific event supported‘Long’"
+            ],
+            "argument": "The evidence was not sufficient to be verified"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The statement does not list specific incidents or records",
+              "It is an exaggeration to equate restrictions with denial of the right to vote"
+            ],
+            "counterarguments": [
+              "Policy differences do not amount to deliberate deprivation",
+              "Long history requires a number of clear evidence"
+            ],
+            "argument": "The allegations are serious but not sufficiently substantiated"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.4,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Serious allegations need to be supported by specific records",
+              "Restrictions and deprivation of the right to vote may be exaggerated"
+            ],
+            "rebuttal_points": [
+              "Failure to verify does not amount to negability",
+              "The verifiable subjects retain the value of support"
+            ],
+            "final_argument": "Key examples are missing, the claim remains uncertain"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.58,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Object and behaviour are verifiable",
+              "Party mail is not independent evidence"
+            ],
+            "rebuttal_points": [
+              "Verification does not amount to evidence available",
+              "Specific long-term records are still lacking"
+            ],
+            "final_argument": "Serious allegations remain unsubstantiated"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.62,
+          "pro_strength": "Weak: No specific long-term examples were given",
+          "con_strength": "Moderate: The core evidence gap was identified",
+          "decision_rule_applied": "Key records are missing and not sufficiently expunged",
+          "key_reasons": [
+            "Serious allegations are not supported by evidence",
+            "The wording may be exaggerated but unprovoked"
+          ],
+          "debate_highlights": [
+            "Verification is not equal to confirmation",
+            "Party mail is not sufficiently independent"
+          ],
+          "summary": "Core factual gaps influence judgement",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 0.98
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Did White's positions  which he hasn't backed off  equate to limiting the right of military personnel to vote?Well, he'd certainly make it harder for those personnel wanting to vote in state and local elections with the same ease some exploited to cast ballots in the Val Verde County election of 1996. However, the 1997 lawsuits and a moment of legislative action in the wake of one election does not a long history make. The Republicans' statement leaves the impression White has been working steadily to restrict military voting rights for decades."
+      },
+      {
+        "news_id": "12803.json",
+        "news_content": "John McCains chief economic adviser during the 08 race estimated that Trumps promises would cause America to lose 3.5 million jobs.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.86,
+            "support_strength": "Strong",
+            "supporting_evidence": [
+              "Moody Mark Zandi I was McCain 08 Consultants",
+              "It reported that the Trump programme was small 350 Ten thousand jobs"
+            ],
+            "limitations": [
+              "The wording is an estimate, not a fact that has occurred",
+              "The original text of the speech needs to be checked verbatim"
+            ],
+            "argument": "Core figures and data can be matched"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.67,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘Chief Economic Adviser’Titles may not be valid, McCain 08 The year-round chief adviser is the one Douglas Holtz-Eakin",
+              "3.5 Millions are more like less employment than a relative baseline, Not direct net loss"
+            ],
+            "counterarguments": [
+              "Even Zandi Participation in McCain, Nor does it amount to being the chief adviser",
+              "Model predictions cannot be simplified to determine unemployment"
+            ],
+            "argument": "The core is well founded but its formulation may be exaggerated"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.78,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "‘Chief’The title has a controversial space",
+              "350 Tens of the models are relative to the predicted calibre"
+            ],
+            "rebuttal_points": [
+              "The defect of the title does not overturn the status of counsel and the source of the estimates",
+              "Political statements can be summarized as the risk of loss of employment"
+            ],
+            "final_argument": "Core person, Sources and figures remain the same"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "True",
+            "revised_confidence": 0.78,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Zandi The identity is matched by McCain",
+              "350 The employment figures for 10,000 are reported"
+            ],
+            "rebuttal_points": [
+              "‘Chief Economic Adviser’It may still be inaccurate",
+              "Losses in employment are the caliber of the model estimates"
+            ],
+            "final_argument": "Core is true, The wording is slightly simplified"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.8,
+          "pro_strength": "Strong: Source, People, Number corresponds",
+          "con_strength": "Weak: Only the words and calibres are indicated",
+          "decision_rule_applied": "Core evidence coverage, The weak question does not change the sentence",
+          "key_reasons": [
+            "Zandi The match with McCain",
+            "350 The figures are reported on a case-by-case basis"
+          ],
+          "debate_highlights": [
+            "The term of the Principal Adviser was somewhat controversial",
+            "Losses in employment are estimated by the model"
+          ],
+          "summary": "Core is true, The presentation was slightly simplified",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 1.56,
+            "False": 0.0,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Kaine said \"John McCains chief economic adviser during the 08 race  estimated that Trumps promises would cause america to lose 3. 5 million jobs. \"The Moodys report concluded that Trumps economic proposals, if adopted in full, could cost 3. 5 million jobs. And Zandi was a donor and economic adviser to the McCain campaign. As it turns out, Zandi is a registered Democrat and donated the maximum amount to Clintons primary campaign. Zandi is a well-respected economist, and we are not in this fact-check casting doubt on the credibility of his Trump report or his work generally. He has advised and worked on issues for politicians on both sides of the aisle for many years. But to identify Zandi only as a former adviser of McCain leaves out a lot of the story about Zandis political affiliations."
+      },
+      {
+        "news_id": "5409.json",
+        "news_content": "Says 21,000 Wisconsin residents got jobs in 2011, but 18,000 of them were in other states.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.58,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Includes year-specific location and employment figures",
+              "The spokesperson and, in the official setting, the official accreditation"
+            ],
+            "limitations": [
+              "No employment data sources are available",
+              "Cross-state employment requires a specific statistical support"
+            ],
+            "argument": "Details are specific but the core ratio still needs to be supported by data"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.8,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "Employment by residents reduces the number of jobs in the Länder, It is not possible to introduce employment in the states",
+              "The two types of employment statistics differ in their calibre, Including self-employment, Agriculture, Differences such as multiple employment"
+            ],
+            "counterarguments": [
+              "Even if the employment of the population increases, And it's not all these people‘Find a job’",
+              "The smaller increase in jobs in the cantons is indicative of differences in calibres or structural changes"
+            ],
+            "argument": "Inference chain error, Conclusions are misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.42,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "The difference in statistical calibre weakens the conclusion of the states",
+              "The difference cannot be directly introduced to the place of employment"
+            ],
+            "rebuttal_points": [
+              "There is no direct proof of zero or false representation in the Outer States",
+              "The exact figures may still be derived from other data"
+            ],
+            "final_argument": "Core presumptions are compromised, But there was no direct testimony"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.78,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Cross-state employment requires a specific statistical support",
+              "The speaking slots and numbers are verifiable"
+            ],
+            "rebuttal_points": [
+              "The details are not a corollary",
+              "Insufficient sources do not offset caliber errors"
+            ],
+            "final_argument": "Core assumptions are still misusing the calibre"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.78,
+          "pro_strength": "Weak: The outer state employment core is not covered",
+          "con_strength": "Strong: Note misuse of data calibre",
+          "decision_rule_applied": "The caliber error affects the core and gives leave",
+          "key_reasons": [
+            "The difference does not allow for the introduction of employment in the states",
+            "Cross-state employment requires specific statistics"
+          ],
+          "debate_highlights": [
+            "The core disagreement is the inference of the place of employment"
+          ],
+          "summary": "The conclusion on the number of persons in the Outer States is not supported by an effective calibre",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.78,
+            "Uncertain": 0.42
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Our rating    Vinehout said she \"did a little bit of math\" with employment figures and found that 21,000 more Wisconsin residents were working at the end of 2011 than were a year earlier, but that 18,000 of the jobs were in other states. They said theres no way to know how many of the 21,000 people got jobs in Wisconsin or in other states."
+      },
+      {
+        "news_id": "7313.json",
+        "news_content": "State revenue projections have missed the mark month after month.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.62,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The official press release is more verifiable in context",
+              "Specific speakers and financial themes"
+            ],
+            "limitations": [
+              "Lack of monthly and actual income data",
+              "No predictive sources are given"
+            ],
+            "argument": "There is a formal context for support, However, the data is insufficient"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.35,
+            "challenge_strength": "Weak",
+            "challenging_evidence": [
+              "No state breakdowns were indicated, Month and forecast calibre",
+              "‘month after month’is a general statement"
+            ],
+            "counterarguments": [
+              "Monthly budget projections are required against actual income",
+              "The only one that has a few monthly deviations is exaggeration"
+            ],
+            "argument": "Lack of verifiable calibre, The truth is not a question of truth"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "State and month-long missing impact verification",
+              "The statement is general in nature"
+            ],
+            "rebuttal_points": [
+              "No factual inconsistencies or counter-provements were presented",
+              "Some support is still available in the official context"
+            ],
+            "final_argument": "Core data gaps remain to be filled"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.38,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The press release context has improved traceability",
+              "Speakers are more specific to the financial theme"
+            ],
+            "rebuttal_points": [
+              "The official context is not the same as the data",
+              "Monthly projections are still missing against actual figures"
+            ],
+            "final_argument": "There's a context trail, Core data are missing"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.64,
+          "pro_strength": "Weak: Just a context clue",
+          "con_strength": "Moderate: Identify core data gaps",
+          "decision_rule_applied": "Critical calibre missing impacts core",
+          "key_reasons": [
+            "The absence of monthly projections compared with actual figures",
+            "No negative evidence, Not a leave of absence"
+          ],
+          "debate_highlights": [
+            "Official press releases do not amount to data creation",
+            "The area of the month is not known"
+          ],
+          "summary": "Core data not covered, No evidence of perjury",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 0.98
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Revenue increased less than 5 percent in three of the six months so far this fiscal year. The state, though, doesnt do monthly revenue projections, and Georgia is on pace to increase its revenue by almost 5 percent from the prior fiscal year. Technically, theres accuracy in Hensons statement, but theres also some important context missing."
+      },
+      {
+        "news_id": "4809.json",
+        "news_content": "The median income of a middle class family went down $2,100 from 2001 to 2007.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The time and place character is specific and verifiable",
+              "The real income of households in the United States did decline during the same period"
+            ],
+            "limitations": [
+              "The definition of middle-born family is unclear",
+              "The specific calibre needs to be confirmed by raw data"
+            ],
+            "argument": "Core trends are consistent with open-income data"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "Official‘Median household income’The caliber does not necessarily fall 2100",
+              "‘Middle-born families’It's not clear what the calibre is"
+            ],
+            "counterarguments": [
+              "May be mixed with households, (c) The length of service or the caliber of inflation",
+              "Choose 2001 to 2007 Or make a disconnection"
+            ],
+            "argument": "The calibre is vague, May be misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.66,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "It is true that the middle-born family caliber needs clarification",
+              "2100 Values are based on the caliber of inflation"
+            ],
+            "rebuttal_points": [
+              "No clear reverse data were provided",
+              "Lack of clarity does not amount to a miscalculation of conclusions"
+            ],
+            "final_argument": "The downward trend in core income remains supportive"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "True",
+            "revised_confidence": 0.62,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Real income fell in the same direction over the same period",
+              "Express specific and verifiable"
+            ],
+            "rebuttal_points": [
+              "No precise proof was provided 2100 Dollars",
+              "The middle-born family's caliber remains unclear"
+            ],
+            "final_argument": "The trend is credible, Accurate caliber suspect"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.66,
+          "pro_strength": "Moderate: Coverage income decline",
+          "con_strength": "Moderate: Question the exact caliber",
+          "decision_rule_applied": "Weak-calibre questions do not overturn the core",
+          "key_reasons": [
+            "Both sides agreed to the downward trend",
+            "2100 The question of accuracy remains at the core"
+          ],
+          "debate_highlights": [
+            "Differences are between the medium and the inflation"
+          ],
+          "summary": "Core trends were supported, Details are kept in calibre limits",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 1.28,
+            "False": 0.0,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "True",
+        "justification": "\"Clearly median inflation adjusted income fell much faster during the recession (2007 to present),\" Delay said. \"But the fall in that indicator during a period of economic expansion (2000 to 2007) is very troubling. I dont believe any other period of economic expansion saw a commensurate decline in median inflation adjusted income. \"Our ruling:    Vice President Biden said the median income of the middle class dropped by $2,100 from 2001-07, and the numbers check out."
+      },
+      {
+        "news_id": "1671.json",
+        "news_content": "Every citizen is entitled to the freedom of speech, but no one should have the right to use government funds or institutions to portray acts that are morally reprehensible to the vast majority of Americans.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.62,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Personality and press release scenes are verifiable",
+              "The wording is consistent with the official political statement"
+            ],
+            "limitations": [
+              "Lack of supporting evidence from original press releases",
+              "No date and no institution is given"
+            ],
+            "argument": "Credible features but insufficient sources"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "No press release date or link given, Hard to verify",
+              "‘The vast majority of Americans’No evidence to summarize"
+            ],
+            "counterarguments": [
+              "Even if it is true, It could have been intercepted",
+              "Moral judgment is not the same as proof of opinion"
+            ],
+            "argument": "The source is unknown and contains an unconfirmed summary of the polls"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Missing date link affects verification",
+              "The context may need to be supplemented"
+            ],
+            "rebuttal_points": [
+              "No factual contradictions were raised",
+              "The language of the opinion is quotation"
+            ],
+            "final_argument": "We have insufficient evidence to refute it, It's still true"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.57,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Personal figures and scenes are verifiable",
+              "The language is exactly like a political press release"
+            ],
+            "rebuttal_points": [
+              "A credible style cannot prove the original",
+              "Key sources, such as date agencies, are still missing"
+            ],
+            "final_argument": "The form is credible but the source and generalization are still insufficient"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.6,
+          "pro_strength": "Moderate: The style matches but lacks an exterior",
+          "con_strength": "Moderate: Key source gaps identified",
+          "decision_rule_applied": "Critical source missing impact verification",
+          "key_reasons": [
+            "Support does not cover original sources",
+            "The challenge is not weak"
+          ],
+          "debate_highlights": [
+            "The style of credibility is divided with the true origin"
+          ],
+          "summary": "We're not getting enough, Truth remains uncertain",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.68,
+            "False": 0.0,
+            "Uncertain": 0.57
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Yet  that's not the \"vast majority of Americans,\" as Dewhurst put it. Americans in general are split on whether gay relations are immoral;  it's unmeasured how they'd rate unspecified acts in a play."
+      },
+      {
+        "news_id": "4348.json",
+        "news_content": "Rick Perry has advocated abandoning Social Security, scuttling Medicaid and ending the federal income tax.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Perry has publicly and strongly criticized the federal model of social and health care",
+              "Its tax reposition includes the abolition of the current trend towards income tax"
+            ],
+            "limitations": [
+              "The column could be general and rhetorical",
+              "Whether the original text is fully abolished or not is checked"
+            ],
+            "argument": "The core propositions largely coincide with the public position"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.67,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "With words absolutely, The idea of reform could be described as a rebuff",
+              "Its health insurance system advocated decentralization or alternatives"
+            ],
+            "counterarguments": [
+              "Criticism of social security does not amount to a preference for abandoning existing beneficiaries",
+              "The option of uniform taxation does not amount to an immediate end to income tax"
+            ],
+            "argument": "Partially justified, But the narrative is exaggerated and misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The wording may be summarized in a column",
+              "Reforms do not necessarily amount to immediate abolition"
+            ],
+            "rebuttal_points": [
+              "Its public position still supports the core statement",
+              "No direct factual evidence was presented"
+            ],
+            "final_argument": "A slightly stronger formulation, but still supported by the core"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.63,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Its public stance is indeed anti-Federal social security",
+              "Tax reform claims can be interpreted as a substitute for income tax"
+            ],
+            "rebuttal_points": [
+              "Strong criticism does not amount to an explicit abolition",
+              "The column summarizes the policy details that may still be exaggerated"
+            ],
+            "final_argument": "The core is close, However, the wording could still be misleading"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.64,
+          "pro_strength": "Moderate: It supports the larger direction",
+          "con_strength": "Moderate: It was noted that the language was exaggerated",
+          "decision_rule_applied": "The key limits affect the core, which is questionable",
+          "key_reasons": [
+            "The anti-federal welfare trend is clearer",
+            "The wording could be too strong"
+          ],
+          "debate_highlights": [
+            "Reforms and abolitions are equal"
+          ],
+          "summary": "The core is close but the formulation may be misleading",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.68,
+            "False": 0.0,
+            "Uncertain": 0.63
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "If that option were offered and if states agreed, the program would effectively be scuttled. But Perry also has said he favors Medicaid reforms. Finally, he says taxation could be improved by replacing the federal income tax. While this would end the income tax, Carlsons statement misleads by failing to note that Perry would replace some income-tax revenue with money from a new tax."
+      },
+      {
+        "news_id": "6225.json",
+        "news_content": "Two thirds to three quarters of people without [health] insurance in Rhode Island work.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The presentation included specific persons, Programs and State-specific",
+              "The representation of the percentages corresponds to the characteristics of the low-income working uninsured groups"
+            ],
+            "limitations": [
+              "No statistical year and data source is given",
+              "Official or survey data on Rhode Island need to be checked"
+            ],
+            "argument": "It's specific and there's no clear evidence against it, It's true"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The caliber is unclear: No insured adult is stated, Residents are also family members. ",
+              "Maybe confused‘Work yourself’and‘Uninsured persons in working households’. "
+            ],
+            "counterarguments": [
+              "Even if most of the uninsured are employment-related, It doesn't mean that I have a job. ",
+              "Broader area, Lack of year and data source support. "
+            ],
+            "argument": "CLIMATE, The employment ratio may be exaggerated. "
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.58,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The working calibre does influence the conclusions",
+              "Shortage of years and data sources are substantive limitations"
+            ],
+            "rebuttal_points": [
+              "No contrary data or factual contradictions were presented",
+              "The breadth of the scale does not necessarily mean exaggeration"
+            ],
+            "final_argument": "Core calibre unclear, It's a good idea to be suspicious"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.48,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The ratio is broadly consistent with the non-insurement phenomenon in active service",
+              "No direct factual contradictions were found"
+            ],
+            "rebuttal_points": [
+              "The specific context is not the same as the statistics",
+              "Lack of years and calibres remain critical"
+            ],
+            "final_argument": "No hard evidence, However, the calibre is still inadequate. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.56,
+          "pro_strength": "Weak to medium: Only the general orientation is supported",
+          "con_strength": "Moderate: The year of impact of the calibre core",
+          "decision_rule_applied": "The key calibre is missing and the margin of leave is insufficient",
+          "key_reasons": [
+            "Lack of year and working calibre",
+            "No direct counter-procedure but difficulty in confirming the percentage"
+          ],
+          "debate_highlights": [
+            "Both sides admitted that there was no factual contradiction",
+            "Differences are in the weight of the calibre"
+          ],
+          "summary": "The core ratio may be established but not sufficiently substantiated",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.06
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Elizabeth Roberts said, \"Two thirds to three quarters of people without [health] insurance in Rhode Island work. \"Unfortunately, none of the data precisely match up with the way she cast her statement. The Mathematica study showed far fewer working people without insurance, but it's based on a projection using older data. But she gave a range of two thirds to three quarters -- 67 percent to 75 percent. (Get updates from PolitiFactRI on Twitter."
+      },
+      {
+        "news_id": "7675.json",
+        "news_content": "Congress has spent 66 of the first 100 days of this term in recess.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.7,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The spokespersons and the venue are specific",
+              "The numbers are accurate and correspond to the parliamentary agenda"
+            ],
+            "limitations": [
+              "No official calendar source is given",
+              "recess The caliber may include weekends"
+            ],
+            "argument": "The law is specifically verifiable and not conclusive"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘The meeting was suspended’The calibre is unknown, Or add the weekends to the list",
+              "The Senate and the Senate have different schedules, Call Congress It's confusing"
+            ],
+            "counterarguments": [
+              "Even the numbers are close, It may also be a calendar day algorithm",
+              "Not equal to the congressman 66 Dayless work"
+            ],
+            "argument": "Numbers or trues, But it is misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The effect of adjourning the meeting is felt 66 Day count",
+              "Congress It's possible to mix the two-chamber schedule"
+            ],
+            "rebuttal_points": [
+              "No clear counter-verification or replacement data were provided",
+              "Misdirection does not amount to a false fact"
+            ],
+            "final_argument": "Core numbers require calibre confirmation"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.55,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "(c) Improving the detectability of specific person situations",
+              "Accurate figures may be time-sensitive"
+            ],
+            "rebuttal_points": [
+              "Verification is not equal to confirmation",
+              "recess The calibre still affects the core meaning"
+            ],
+            "final_argument": "Lack of calibre, Numbers or misleading"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.62,
+          "pro_strength": "Moderate: There are verifiable leads but no calibre confirmed",
+          "con_strength": "Moderate: Note the core caliber impact figures",
+          "decision_rule_applied": "The lack of a critical calibre affects core but not sufficient leave",
+          "key_reasons": [
+            "66 God depends recess Statistical caliber",
+            "The scope and date of the two chambers is unclear"
+          ],
+          "debate_highlights": [
+            "Supported for the agenda-resilient statistics",
+            "The challenge is misleading"
+          ],
+          "summary": "Core figures lacked the required calibre confirmation",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.15
+          }
+        },
+        "ground_truth": "True",
+        "justification": "\"They have an adversarial relationship with (Obama) and less in common,\" Ornstein said. Ornstein offered another reason members of Congress, regardless of party affiliation, may want to spend less time in session: Its tougher to raise the large sums of money now necessary to stay in office, and being in session takes time away from fundraising. To sum up, Barrow said Congress spent 66 of the first 100 days of the current session in recess. There were a few additional days the House was in session, albeit very, very short meetings."
+      },
+      {
+        "news_id": "2255.json",
+        "news_content": "Mark Sharpe has lowered property taxes by 17 percent.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.62,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The expression contains a clear character and a description 17%Data",
+              "Property tax records are normally publicly available"
+            ],
+            "limitations": [
+              "The campaign materials were motivated by propaganda",
+              "Not supported by independent tax records"
+            ],
+            "argument": "The law is specifically verifiable and not conclusive"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘property taxes’The calibre is unknown, It may refer to tax rates rather than actual tax bills",
+              "The campaign posters self-publication, Not given to base year and calculation method"
+            ],
+            "counterarguments": [
+              "Even if the tax rate falls 17%, Higher housing prices could keep the real tax burden on the ground",
+              "Local tax revenues are usually determined collectively by the institutions, Personal credit may be exaggerated"
+            ],
+            "argument": "The formulation may be true but misleading in terms of calibre and attribution"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.55,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "There are indeed gaps in calibres and base year",
+              "Individual credit may be propaganda"
+            ],
+            "rebuttal_points": [
+              "No tax rates or data errors were presented",
+              "Lack of clarity does not amount to a false core"
+            ],
+            "final_argument": "It can be supported by a limited calibre"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.5,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "17%Number specific, In theory, it can be verified",
+              "The campaign materials were acknowledged as being motivated by propaganda"
+            ],
+            "rebuttal_points": [
+              "Verification is not equal to verification",
+              "Tax rates not resolved, Tax statements and attribution calibre"
+            ],
+            "final_argument": "Lack of calibre and record, It may still be misleading"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.56,
+          "pro_strength": "Weak, No verification record was given",
+          "con_strength": "Moderate, The key calibre is missing",
+          "decision_rule_applied": "Critical calibre missing impacts core",
+          "key_reasons": [
+            "17%Lack of benchmarks and calibres",
+            "The individual attribution was not sufficiently proven"
+          ],
+          "debate_highlights": [
+            "Support for the proposition is possible, Challenged for unverified calibre"
+          ],
+          "summary": "Insufficient evidence of core figures and attribution",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.55,
+            "False": 0.0,
+            "Uncertain": 0.5
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "And those cuts still have not produced an overall drop in tax revenues."
+      },
+      {
+        "news_id": "9827.json",
+        "news_content": "Says Iowa Gov. Terry Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "False",
+            "confidence": 0.82,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "The narrative includes the governor, Number, The destination and so forth",
+              "The settlement dispute is a real context"
+            ],
+            "limitations": [
+              "Source is a chain of mail, Non-authoritative channels",
+              "Repatriation is a federal prerogative, There is a lack of official records"
+            ],
+            "argument": "The details are specific but insufficient to support the core conclusions"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.86,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "The Governor has no authority to carry out the repatriation of migrants, (b) Federal jurisdiction",
+              "No official records or mainstream reports confirm the repatriation of chartered aircraft 124 Man"
+            ],
+            "counterarguments": [
+              "Even if they are opposed to the resettlement of immigrants, It is not equivalent to actual repatriation",
+              "The chain mail often exaggerates political pronouncements as concrete actions"
+            ],
+            "argument": "Neither the authority nor the evidence supports this assertion"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.88,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Repatriation of migrants is a federal prerogative, The Governor is difficult to implement alone",
+              "Lack of official or mainstream records to support specific charter operations"
+            ],
+            "rebuttal_points": [
+              "The suspect origin is not in itself a decisive counter-probation",
+              "The political context only illustrates the reality of the rumours"
+            ],
+            "final_argument": "The authorities are in conflict with their authority and the core actions are not supported by evidence"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.88,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The source of the chain mail is unreliable",
+              "Repatriation is a federal prerogative"
+            ],
+            "rebuttal_points": [
+              "The details do not prove that the incident occurred",
+              "The real context does not amount to the repatriation of chartered aircraft"
+            ],
+            "final_argument": "The authorities are in conflict with the law and are not certified, Still on leave"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.9,
+          "pro_strength": "Strong: Recognition of evidentiary gaps and authority contradicts",
+          "con_strength": "Strong: Identify core facts and competency risks",
+          "decision_rule_applied": "The conflict of facts and competencies gives priority to the granting of leave",
+          "key_reasons": [
+            "The Governor has no separate authority to repatriate",
+            "There is no reliable record to support the repatriation of chartered aircraft"
+          ],
+          "debate_highlights": [
+            "Both parties considered the rumours to be unsubstantiated and ultra vires"
+          ],
+          "summary": "Core actions are not documented and do not correspond to competencies",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.76,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "The chain email said that Branstad chartered a plane to remove 124 young illegal immigrants from his state and take them back to Honduras. In addition, Branstad would have no authority to make such a move on his own."
+      },
+      {
+        "news_id": "12366.json",
+        "news_content": "If you dont buy cigarettes at your local supermarket, your grocery bill wont go up a dime. The same is true of the sugary drink tax. If passed, you can avoid paying the tax by not buying sugary drinks.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.78,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Tax obligations are directly related to the purchase of taxable goods",
+              "The policy argument is expressed in editorial terms"
+            ],
+            "limitations": [
+              "The indirect bargaining effects of traders are not excluded",
+              "No details of specific tax laws passed"
+            ],
+            "argument": "The core logic is well established and unprovoked"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.62,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The assertion is too absolute, The possibility of restructuring other commodity prices is overlooked",
+              "Sugar beverages are often taxed by distribution end, Consumers do not necessarily avoid each other"
+            ],
+            "counterarguments": [
+              "No purchase avoids direct taxes, It's not like the bill never went up",
+              "A tax on cigarettes could simplify different tax regimes and pricing mechanisms"
+            ],
+            "argument": "Absolute neglect of indirect price increases risk"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Absolute formulation ignores indirect price swaps",
+              "The details of the transfer of the tax system were not verified"
+            ],
+            "rebuttal_points": [
+              "Direct taxes are avoided if the goods are not purchased",
+              "Indirect price increases are only possible"
+            ],
+            "final_argument": "The core tax avoidance logic remains valid"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.58,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The non-purchase of taxable beverages avoids direct taxation",
+              "The editorial context allows for certain simplifications"
+            ],
+            "rebuttal_points": [
+              "Direct tax avoidance is not equal to no increase in the bill",
+              "Business transfer and mixed price swaps are not excluded"
+            ],
+            "final_argument": "The core part is true but absolute"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.6,
+          "pro_strength": "Moderate: Prove direct tax avoidance",
+          "con_strength": "Moderate: Indicate the risk of absoluteization",
+          "decision_rule_applied": "The key qualification missing is questionable",
+          "key_reasons": [
+            "No buying can avoid direct taxes established",
+            "The billing was never raised without sufficient proof"
+          ],
+          "debate_highlights": [
+            "Whether the direct tax is equivalent to the general bill",
+            "Business transfer risk is not at the core"
+          ],
+          "summary": "The core part is genuine but absolutely questionable",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.72,
+            "False": 0.0,
+            "Uncertain": 0.58
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "These are all grocery items that people buy every day at the grocery store or the supermarket. \"Our Ruling In an editorial supporting the soda tax and condemning the use of the phrase grocery tax, theDaily Newswrote Philadelphians would avoid the tax by not purchasing sugary beverages. Evidence, experts and studies say its possible a sugary drinks tax on distributors could lead to some rising prices elsewhere. But theres not enough data and theres also a chance those who dont buy sugary drinks will bear some of the cost of the tax."
+      },
+      {
+        "news_id": "10337.json",
+        "news_content": "Says President Barack Obama has said that everybody should hate the police.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "False",
+            "confidence": 0.82,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "The figures and interview scenes are more specific",
+              "Obama spoke of police reform"
+            ],
+            "limitations": [
+              "No Obama vengeful words",
+              "The summary clearly goes beyond the evidence"
+            ],
+            "argument": "It can only be supported by political claims"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.9,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "No Obama has said that everyone should hate the police",
+              "Obama has repeatedly publicly supported law enforcement officials"
+            ],
+            "counterarguments": [
+              "Criticism of policing issues does not amount to incitement to avenging police",
+              "That statement polarizes the position"
+            ],
+            "argument": "The Obama speech is being seriously distorted"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.9,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Criticism of the police does not incite the police",
+              "Obama openly supports law enforcement officials"
+            ],
+            "rebuttal_points": [
+              "The specific scenes do not compensate for the lack of the core words",
+              "Political profiling does not amount to a statement of fact"
+            ],
+            "final_argument": "The core allegations contradicted known positions"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.9,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Admit that there is no Obama vendetta",
+              "Recognition goes beyond the evidence"
+            ],
+            "rebuttal_points": [
+              "The character scenes are not concrete proof of what is true",
+              "The talk of police reform is not a call for revenge police"
+            ],
+            "final_argument": "That statement was highly distorted"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.92,
+          "pro_strength": "Strong: Recognition of missing core words",
+          "con_strength": "Strong: The report is based on the following:",
+          "decision_rule_applied": "Mistakes of facts or manifestly misleading false false statements",
+          "key_reasons": [
+            "No vengeful police language",
+            "Reform criticism is not the same as a police officer"
+          ],
+          "debate_highlights": [
+            "Both sides agree to summarize the excess evidence"
+          ],
+          "summary": "The core allegations are unsubstantiated and manifestly exaggerated",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.8,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Giuliani said Obama has said \"that everybody should hate the police. \"Throughout all of his comments since August, when the latest unrest over racial disparities in the criminal justice system began, Obama has continuously encouraged working with police to find solutions and make change. He has also repeatedly emphasized the importance of law enforcement in communities of color and the fact that police officers have a dangerous job."
+      },
+      {
+        "news_id": "4778.json",
+        "news_content": "Georgia has had ʺmore bank failures than any other state.ʺ",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.74,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "FDIC Post-crisis data often indicate that the collapse of the state is the highest",
+              "Speakers and venue, Is verifiable statement"
+            ],
+            "limitations": [
+              "The sentence does not limit the time from which statistics will begin to run",
+              "This may require additional proof on a full historical calibre"
+            ],
+            "argument": "Recently FDIC The calibre supports the core statement"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "No statistical period is defined, Absolute formulations can be misleading",
+              "Lower Länder rankings may change from calibre to calibre"
+            ],
+            "counterarguments": [
+              "After the crisis FDIC Data do not prove the whole history",
+              "‘Any state’The statistical scope needs to be clarified"
+            ],
+            "argument": "Short of caliber, There is doubt about the absolute expression"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The sentence lacked a clear time-calibre",
+              "The full historical calibre may influence ranking"
+            ],
+            "rebuttal_points": [
+              "No contrary ranking or data is given",
+              "Recently FDIC The calibre still covers the core"
+            ],
+            "final_argument": "The lack of calibre reduces confidence, Not enough to overturn"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Recently FDIC The calibre can support the country to the top",
+              "(c) Enhancing the detectability of specific speakers and forums"
+            ],
+            "rebuttal_points": [
+              "No year from which to start is indicated, There is still a caliber risk",
+              "It cannot be directly added to the full history ranking"
+            ],
+            "final_argument": "Near-term calibre support, But it is somewhat categorical"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.68,
+          "pro_strength": "Moderate: Recently FDIC The caliber supports the core",
+          "con_strength": "Moderate: Indicates time-calibre risk",
+          "decision_rule_applied": "Weak risk limits do not override the core conclusion",
+          "key_reasons": [
+            "Both sides endorsed the recent calibre support",
+            "No evidence of the opposite ranking is available"
+          ],
+          "debate_highlights": [
+            "The difference is whether it takes a full historical calibre"
+          ],
+          "summary": "Support was expressed for the core conclusions, The absolute expression is less confidence",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 1.36,
+            "False": 0.0,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "True",
+        "justification": "The banks in Georgia lost less than Florida and other states such as California. Those failed Georgia banks had fewer assets than those in California, Florida and Illinois. Westmoreland was not talking about the size of those bank failures when he spoke in Coweta County. The congressman said bank failures."
+      },
+      {
+        "news_id": "5795.json",
+        "news_content": "Bank of America could create 878,300 jobs with benefits if they spent their 2010 bonuses on job creation.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.55,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "Include specific banks, Year and number of posts",
+              "The incentive to re-enter employment is quantifiable"
+            ],
+            "limitations": [
+              "The total amount of the bonus and the basis for the cost of the post",
+              "Anti-factal language relies on assumptions"
+            ],
+            "argument": "Specific, However, no core calculations were given"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.85,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "878300 One post means that the cost of one job is extremely low",
+              "The total amount of the bonus does not match the cost of the welfare-bearing position"
+            ],
+            "counterarguments": [
+              "Even when used for recruitment, they are paid, Benefits and management costs",
+              "No indication of the calibre of the bonus, Pay and available funds are easily confused"
+            ],
+            "argument": "The number of posts is clearly exaggerated, - A misdirection"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.78,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "The cost of benefits in one job is clearly low",
+              "The bonus caliber has a substantial impact on the conclusions"
+            ],
+            "rebuttal_points": [
+              "The mere exaggeration is still supported by specific bonuses",
+              "Counter-facts are not necessarily false in themselves"
+            ],
+            "final_argument": "Core costing does not match"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.8,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The core calculation is not given, The calibre is to be verified"
+            ],
+            "rebuttal_points": [
+              "The exact figures do not amount to a true basis",
+              "Calculability cannot justify the result"
+            ],
+            "final_argument": "The number of jobs is clearly not commensurate with the size of the bonus"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.8,
+          "pro_strength": "Moderate, The core calculation issue was acknowledged",
+          "con_strength": "Strong, Note that the calibre does not match the size",
+          "decision_rule_applied": "Factual errors gave priority to leave",
+          "key_reasons": [
+            "The cost of the job does not match the size of the bonus",
+            "The bonus caliber affects the core conclusion"
+          ],
+          "debate_highlights": [
+            "Both sides considered the core count inadequate",
+            "The challenger risk points to a misdirection of facts"
+          ],
+          "summary": "Core figures are not well-founded and are clearly misleading",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.58,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "The Facebook post -- and the SEIU report it was almost certainly based on -- incorrectly said that a pot of money consisted of bonuses when it in fact included all forms of compensation for all employees at the company. That made the mathematical calculation meaningless."
+      },
+      {
+        "news_id": "9470.json",
+        "news_content": "Thom Tillis cut almost $500 million from education.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.68,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Television advertising is a matter of publicity",
+              "Amount specified, The corresponding state budget records"
+            ],
+            "limitations": [
+              "The reduction in calibre is based on the base year",
+              "No specific budget document was provided"
+            ],
+            "argument": "Specific and unprobably refutable"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.63,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The amount may be based on the budget baseline difference, Non-actual expenditure is lower 5 hundred million",
+              "To attribute collective budgetary decisions Tillis Personal, Description is excessively simplified"
+            ],
+            "counterarguments": [
+              "Even if it supports the budget, And it's not like it's alone‘Cut’",
+              "Education has a multisectoral dimension, The advertisement does not indicate that it is misleading"
+            ],
+            "argument": "The numbers and attributions are unclear"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.58,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The amount of money base and the education calibre influence the conclusions",
+              "Individual attribution may be excessively simplified"
+            ],
+            "rebuttal_points": [
+              "Lack of clarity does not amount to a digital error",
+              "Political responsibility for supporting the budget remains"
+            ],
+            "final_argument": "Core figures are verifiable but attributable and uncovered"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Amount specified, In theory, it can be verified",
+              "Public advertising is more accountable"
+            ],
+            "rebuttal_points": [
+              "Verification is not equal to confirmation",
+              "Benchmarks and individual attributions remain unresolved"
+            ],
+            "final_argument": "The core calibre is still unclear"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.62,
+          "pro_strength": "Moderate: Figures are verifiable but not enough calibre",
+          "con_strength": "Moderate: Identify baseline and attribution risks",
+          "decision_rule_applied": "Critical calibre missing impacts core",
+          "key_reasons": [
+            "The education calibre and benchmarks are unclear",
+            "Individual attribution may be simplified"
+          ],
+          "debate_highlights": [
+            "Supports the numeric verification",
+            "The challenge was that the full caliber was not confirmed"
+          ],
+          "summary": "The core amount and attribution of responsibility remain unclear",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.19
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "An ad attacking Tillis said he \"cut almost $500 million from education. As North Carolina's Speaker of the House, Tillis helped pass a budget in 2013 that increased actual spending on education in comparison to previous years. But the budget spent almost $500 million less than what was requested to maintain the status quo, accounting for inflation and increased costs of various services. Additionally, the actual budget increase had a lot to do with rising costs of employee benefits, and not a lot to do with money that ends up in the classroom."
+      },
+      {
+        "news_id": "10385.json",
+        "news_content": "If people work and make more money, they lose more in benefits than they would earn in salary.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.78,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The book scene is specific and verifiable",
+              "The welfare cliff phenomenon supports its meaning"
+            ],
+            "limitations": [
+              "Checks the original page number",
+              "It may be policy generality rather than general facts"
+            ],
+            "argument": "Specific sources and policy contexts can be supported"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.62,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "The formulation is too categorical, Benefits cliffs are only for certain income, It happens under the family structure and the project portfolio. ",
+              "There are a gradual withdrawal mechanism for different welfare items, Not a general increase in income but a net loss. "
+            ],
+            "counterarguments": [
+              "This is not the case for all workers in individual cases. ",
+              "If there is no specific income, Area and welfare calibre, Conclusions are misleading. "
+            ],
+            "argument": "It may exist but is exaggerated by generalizedization"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.64,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The formulation lacks the conditions for its application",
+              "The welfare cliffs are not a universal pattern"
+            ],
+            "rebuttal_points": [
+              "The welfare cliffs still hold the meaning",
+              "Specific book sources enhance the detectability"
+            ],
+            "final_argument": "The core phenomenon is credible but in absolute terms"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The welfare cliff can be partly supportive",
+              "The source of the books can enhance credibility if verified"
+            ],
+            "rebuttal_points": [
+              "The existence of the source does not amount to an assertion of universality",
+              "The other side also acknowledged that it might be a policy summary"
+            ],
+            "final_argument": "The phenomenon exists but is still expressed in a broad sense"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.64,
+          "pro_strength": "Moderate: It proves that the phenomenon exists",
+          "con_strength": "Moderate: Generalization risks are noted",
+          "decision_rule_applied": "Critical qualification missing impacts at the core",
+          "key_reasons": [
+            "The welfare cliff is not universally applicable",
+            "The source does not amount to an assertion"
+          ],
+          "debate_highlights": [
+            "The phenomenon is in conflict with the prevailing discourse"
+          ],
+          "summary": "The phenomenon is credible but not clearly expressed",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.24
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "In his book, Rubio wrote, \"If people work and make more money, they lose more in benefits than they would earn in salary. Further, there are scenarios where a low-income individual with children receiving assistance from the government through multiple programs could potentially lose more in benefits than he or she would gain by a slight or modest increase in income. But these examples are a small minority. The vast majority of people face some higher taxes and lost benefits when they make more money, but they would still take home more in pay than they would under a lower salary."
+      },
+      {
+        "news_id": "5373.json",
+        "news_content": "We are poised to get rid of over 1,000 more regulations in 2012.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "People, Specific verifications are available for settings and years",
+              "The content is in line with the agenda of the Governor's reduction in office"
+            ],
+            "limitations": [
+              "No verbatim text of the original speech was given",
+              "Numbers are planned"
+            ],
+            "argument": "Specific and in line with the public policy context"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "That is forward-looking political commitment, Not equal to the fact that it has been completed",
+              "‘regulations’The calibre is unknown, This may include the repeal or consolidation of rules"
+            ],
+            "counterarguments": [
+              "Even if there is a list, I need to check if it's actually over 1000 entry",
+              "The large amount does not represent a real reduction in the regulatory burden"
+            ],
+            "argument": "The numbers and calibres are unclear, It's an exaggeration"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.68,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "That sentence is a forward-looking commitment",
+              "The legal caliber is really unclear"
+            ],
+            "rebuttal_points": [
+              "It was not denied that it had made such a statement",
+              "The question of calibre does not necessarily override the quoted"
+            ],
+            "final_argument": "The core is the authenticity of the statements, Still, it is possible to support it"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.42,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The year of the person ' s occasion is specific, (c) Upgrading of the verifiability",
+              "The content is consistent with the context of its dilution policy"
+            ],
+            "rebuttal_points": [
+              "The policy context does not justify the exact words",
+              "Planned figures still need to be supported by text-by-word or list-by-lists"
+            ],
+            "final_argument": "The presentation was credible but lacked the key original basis"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.55,
+          "pro_strength": "Moderate: The background is consistent but the original evidence is not sufficient",
+          "con_strength": "Moderate: Indicate the absence of a word-for-word basis",
+          "decision_rule_applied": "The key original basis is missing and there is doubt",
+          "key_reasons": [
+            "Support does not cover the accuracy of the original words",
+            "The challenge relates to the core verifiable basis"
+          ],
+          "debate_highlights": [
+            "The policy context and the original language prove a difference"
+          ],
+          "summary": "The credibility is not low but lacks the essential original support",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.68,
+            "False": 0.0,
+            "Uncertain": 0.42
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Instead, we wanted to to see if Scott was accurately describing the magnitude of the changes he's pushing through. Scott is proud of his focus on eliminating state rules (even bragging about it on pre-recorded messages to callers of the governor's office placed on hold). We looked at the numbers and saw he's around where he said he would be, at 926 rules set to be repealed."
+      },
+      {
+        "news_id": "9890.json",
+        "news_content": "A flight from Atlanta to Houston was canceled due to a terrorist dry run.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.35,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "Include specific routes and reasons for cancellation",
+              "Aviation safety incidents are verifiable"
+            ],
+            "limitations": [
+              "The source is social and non-authority",
+              "There is a lack of flight numbers and official notices"
+            ],
+            "argument": "Details are available but not sufficient evidence"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "_Other Organiser, Airflies and flight numbers",
+              "‘Terrorist drill’It needs official confirmation"
+            ],
+            "counterarguments": [
+              "The cancellation of flights does not amount to a pre-emptive strike",
+              "Facebook posts may exaggerate security incidents"
+            ],
+            "argument": "Core allegations are unsubstantiated, May be misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.4,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The date flight number of the DAS is missing",
+              "The horror rehearsal needs official confirmation"
+            ],
+            "rebuttal_points": [
+              "The absence of authentication is not a false one",
+              "Specific routes remain detectable"
+            ],
+            "final_argument": "The core causes are not supported by authority"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.48,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The details of the route are verifiable",
+              "The other side acknowledged the lack of authoritative sources"
+            ],
+            "rebuttal_points": [
+              "The specific route does not prove the reason for the cancellation",
+              "Verification is not equal to proven"
+            ],
+            "final_argument": "The core causes are still lacking official evidence"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.58,
+          "pro_strength": "Weak: The reason for the cancellation was not covered",
+          "con_strength": "Moderate: The core evidence gap was identified",
+          "decision_rule_applied": "The key reasons are lack of evidence and lack of perjury",
+          "key_reasons": [
+            "The existence of a route does not prove the horror of the rehearsal",
+            "Lack of official or reliable sources to confirm"
+          ],
+          "debate_highlights": [
+            "The difference is being eliminated",
+            "Both sides acknowledged that the information was incomplete"
+          ],
+          "summary": "The core causes cannot be identified, The verdict is still open",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 0.88
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Petrunas 2009 account about a \"terrorist dry run\" leading to a canceled flight is going viral on Facebook. According to Petruna, 11 Muslim men were so uncooperative with their flight attendants that Flight 297 from Atlanta to Houston was canceled. But the airline, other passengers from the flight, and the Associated Press all disagreed. Petruna, although originally scheduled for the flight, never boarded. In actuality, a man who may or may not have been of Muslim descent didnt speak English well enough to understand the flight attendants instructions to turn off his phone. Petrunas account is outdated and riddled with inaccuracies."
+      },
+      {
+        "news_id": "10376.json",
+        "news_content": "Administrative employees at colleges and universitieshave more than doubled over the last 25 years, outpacing the growth of students by more than 2 to 1.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.82,
+            "support_strength": "Strong",
+            "supporting_evidence": [
+              "IPEDS/NCES Permanent personnel and student data are verifiable",
+              "Similar findings are common in relevant higher education studies"
+            ],
+            "limitations": [
+              "The caliber of administrative posts affects the exact number of times",
+              "is the year from which the reference is made in the letter of confirmation"
+            ],
+            "argument": "Core trends are consistent with authoritative data"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘Administrative employees’The calibre is unknown, Could be mixed up IT, Professional support positions, such as coaching",
+              "25 No indication of date ending and data source, The multiplier conclusion is very sensitive to the calibre"
+            ],
+            "counterarguments": [
+              "Even non-teaching jobs have grown, And it's not like the traditional bureaucrats are swelling",
+              "Students are more likely to grow by head than by head FTE, It could be an exaggeration of the gap"
+            ],
+            "argument": "The caliber is unclear, It could be an exaggeration of the administration"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.74,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The post calibre affects the exact number of times",
+              "Further confirmation is required for year starting and ending"
+            ],
+            "rebuttal_points": [
+              "The rhetorical controversy does not negate the overall growth trend",
+              "No clear cross-substantiation data were provided"
+            ],
+            "final_argument": "The core trends are still supported by data bases"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.5,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "IPEDS/NCES Trends in the number of highly educated people can be verified",
+              "Similar administrative growth findings are examined"
+            ],
+            "rebuttal_points": [
+              "No specific years and job calibres are given",
+              "The trend is not equal to the exact multipliers established"
+            ],
+            "final_argument": "The trend may be real, The precise formulation remains questionable"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.58,
+          "pro_strength": "Moderate: There are insufficient multipliers in support of trends",
+          "con_strength": "Moderate: The key calibre is missing",
+          "decision_rule_applied": "The key limits affect the core, which is questionable",
+          "key_reasons": [
+            "The trend evidence is not equal to the exact multiplier",
+            "The age and the calibre of the post are critical"
+          ],
+          "debate_highlights": [
+            "Support trends, Question precise formulation"
+          ],
+          "summary": "Core trends may be real, The precise assertion is not adequately covered",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.74,
+            "False": 0.0,
+            "Uncertain": 0.5
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Rubio wrote that college administrators have \"more than doubled over the last 25 years, outpacing the growth of students by more than 2 to 1. \"Rubios right about the general trend, but one of the two examples he specifically mentions in the book belongs to a different employment category -- one that has been growing more slowly."
+      },
+      {
+        "news_id": "8031.json",
+        "news_content": "Private prison systems are calculating how many new beds (they will need) based on the ... number of third graders.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.45,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "There were specific speakers and a formal forum",
+              "The statement is a public issue that fits prison needs"
+            ],
+            "limitations": [
+              "No basis for calculation of the private prison was given",
+              "The core mechanism lacks verifiable sources"
+            ],
+            "argument": "They can be supported as true statements, Hard to prove the core facts"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.78,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "Similar‘Predicted prison beds in third grade’The story was told several times",
+              "The planning of prison beds is usually based on the prison population, Sentencing policy and budget"
+            ],
+            "counterarguments": [
+              "Even if the level of education is related to the crime rate, Nor does it amount to using third-year figures for bedplaces",
+              "The private prison system in general, Lack of specific institutions and methodologies"
+            ],
+            "argument": "Like rumours, Lack of evidence to support it"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "This is a common rumour",
+              "There is another realistic basis for bed-space planning"
+            ],
+            "rebuttal_points": [
+              "The specific presentation was only proof that it had been made",
+              "The relevance of education does not amount to a basis for calculation"
+            ],
+            "final_argument": "Counter-certification covers the core mechanism, It's a lie"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.76,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The specific scene supports its possible true presentation",
+              "The relevance of the issues provides weak background support"
+            ],
+            "rebuttal_points": [
+              "A true statement does not amount to a true statement",
+              "No evidence was provided on the core computing mechanism"
+            ],
+            "final_argument": "The core story still sounds like rumours"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.76,
+          "pro_strength": "fairly strong, Recognition of cross-certificate coverage core",
+          "con_strength": "Strong, The report also points out that the core mechanism is unsupported and rumours",
+          "decision_rule_applied": "The core factual error gave priority to the leave",
+          "key_reasons": [
+            "Both parties considered that the calculation mechanism had not been confirmed",
+            "A true statement does not amount to a true statement"
+          ],
+          "debate_highlights": [
+            "There are no differences, They're all in favor of the rumours that have been made"
+          ],
+          "summary": "Core calculation basis is lacking, And stronger than that",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.48,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "\"Thats a spin-off of an urban legend. Some of the largest private prison operators in the country say they get their estimates from the states. And the states tell us that what a third-grader does isnt a factor. Its certainly not happening in Florida, which is the only place St.  Petersburgs mayor might have some level of control."
+      }
+    ]
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 30,
+      "correct": 20,
+      "accuracy": 0.6666666666666666,
+      "per_class": {
+        "True": {
+          "precision": 0.75,
+          "recall": 0.42857142857142855,
+          "f1": 0.5454545454545454,
+          "support": 7
+        },
+        "False": {
+          "precision": 0.7777777777777778,
+          "recall": 0.7,
+          "f1": 0.7368421052631577,
+          "support": 10
+        },
+        "Uncertain": {
+          "precision": 0.5882352941176471,
+          "recall": 0.7692307692307693,
+          "f1": 0.6666666666666667,
+          "support": 13
+        }
+      },
+      "macro": {
+        "precision": 0.7053376906318083,
+        "recall": 0.6326007326007326,
+        "f1": 0.6496544391281233
+      },
+      "confusion": {
+        "True": {
+          "True": 3,
+          "False": 0,
+          "Uncertain": 4
+        },
+        "False": {
+          "True": 0,
+          "False": 7,
+          "Uncertain": 3
+        },
+        "Uncertain": {
+          "True": 1,
+          "False": 2,
+          "Uncertain": 10
+        }
+      }
+    }
+  }
+}

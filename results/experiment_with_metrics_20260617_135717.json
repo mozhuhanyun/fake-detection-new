@@ -1,0 +1,467 @@
+{
+  "visual_summary": "============================================================\n Evaluation of the results of the experiment (Three categories: True/False/Uncertain) \n============================================================\n\n--- asymmetric_debate ---\nAccuracy: 33.33% (1/3)\n Category     Precision    Recall       F1           Support \n------------------------------------------------------\n True      0.00%        0.00%        0.00%        2       \n False      0.00%        0.00%        0.00%        0       \n Uncertain     33.33%       100.00%      50.00%       1       \n------------------------------------------------------\nMacro  11.11%       33.33%       16.67%      \n\n Confusion matrix (All right=Actual, Columns=Forecast) :\n         True      False      Uncertain    \n True        0      0      2     \n False        0      0      0     \n Uncertain       0      0      1     ",
+  "experiment_time": "2026-06-17 13:56:19",
+  "total_samples": 3,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 1,
+    "order_preserved": true
+  },
+  "sampling": {
+    "split": "test",
+    "limit": 3,
+    "sample_random": true,
+    "seed": 42
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "13272.json",
+        "news_content": "Hillary Clinton said gun confiscation would be worth considering.",
+        "neutral_initial": {
+          "id": "chatcmpl-202606170556237960621188268d9d6BiLpXp0Z",
+          "object": "chat.completion.chunk",
+          "created": 1781675785,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ]
+        },
+        "round1": {
+          "pro": {
+            "id": "chatcmpl-20260617055630385651028268d9d6anMCQY8g",
+            "object": "chat.completion.chunk",
+            "created": 1781675790,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170556299174856788268d9d6nxgZyGu8",
+            "object": "chat.completion.chunk",
+            "created": 1781675790,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "id": "chatcmpl-202606170556359463496718268d9d69qYwdhLw",
+            "object": "chat.completion.chunk",
+            "created": 1781675797,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170556359345617548268d9d6i9C6UEXQ",
+            "object": "chat.completion.chunk",
+            "created": 1781675797,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "final_verdict": {
+          "id": "chatcmpl-202606170556391197339648268d9d671I2fBMD",
+          "object": "chat.completion.chunk",
+          "created": 1781675800,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "programmatic_verdict": "Uncertain",
+          "rule_based_verdict": "Uncertain",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.5,
+            "pro_label": "Uncertain",
+            "pro_confidence": 0.5,
+            "pro_strength_rank": 0,
+            "con_label": "Uncertain",
+            "con_confidence": 0.5,
+            "con_strength_rank": 0,
+            "rule_label": "Uncertain",
+            "rule_reason": "The signals conflict or a material qualification affects the main claim. ",
+            "weighted_vote_label": "Uncertain",
+            "weighted_scores": {
+              "True": 0.0,
+              "False": 0.0,
+              "Uncertain": 1.0
+            }
+          },
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.0
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.5
+        },
+        "ground_truth": "Uncertain",
+        "justification": "The NRA says that when Clinton was asked about gun confiscation, she said \"I think it would be worth doing it on a national level, if that can be arranged. \"Clinton made that statement last year at a New Hampshire campaign stop, when she was asked a vague question about an Australian program that gave gun owners one year to sell certain firearms to the government before those weapons became illegal. She left the NRA some room. But the NRA stretches her words to an almost unrecognizable form. Clinton focused her comments on voluntary buyback programs similar to those some U. S.  communities have instituted for guns and the federal \"cash-for-clunkers\" program. She was ambiguous about how a U. S.  guns buyback program might be structured, saying \"I dont know enough details to tell you how we would do it or how it would work. \"And her campaign since has said she opposes gun confiscation."
+      },
+      {
+        "news_id": "7087.json",
+        "news_content": "When it comes to income taxes, Wisconsin is one of the best places in the country to be poor but top 4 or 5 worst for middle-income earners.",
+        "neutral_initial": {
+          "id": "chatcmpl-202606170556427721899028268d9d6E0nnMJ4p",
+          "object": "chat.completion.chunk",
+          "created": 1781675803,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ]
+        },
+        "round1": {
+          "pro": {
+            "id": "chatcmpl-202606170556465005607858268d9d6wVLJXLq7",
+            "object": "chat.completion.chunk",
+            "created": 1781675809,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170556462939290338268d9d6F4rkk29j",
+            "object": "chat.completion.chunk",
+            "created": 1781675807,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "id": "chatcmpl-202606170556523421430778268d9d6vgVO6Jjm",
+            "object": "chat.completion.chunk",
+            "created": 1781675814,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170556523298236228268d9d6iA3QTeGY",
+            "object": "chat.completion.chunk",
+            "created": 1781675813,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "final_verdict": {
+          "id": "chatcmpl-202606170556565246640778268d9d6ZciHJcrW",
+          "object": "chat.completion.chunk",
+          "created": 1781675818,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "programmatic_verdict": "Uncertain",
+          "rule_based_verdict": "Uncertain",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.5,
+            "pro_label": "Uncertain",
+            "pro_confidence": 0.5,
+            "pro_strength_rank": 0,
+            "con_label": "Uncertain",
+            "con_confidence": 0.5,
+            "con_strength_rank": 0,
+            "rule_label": "Uncertain",
+            "rule_reason": "The signals conflict or a material qualification affects the main claim. ",
+            "weighted_vote_label": "Uncertain",
+            "weighted_scores": {
+              "True": 0.0,
+              "False": 0.0,
+              "Uncertain": 1.0
+            }
+          },
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.0
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.5
+        },
+        "ground_truth": "True",
+        "justification": "The ITEP study also shows the rankings falling as income rises. Our rating    Vos said that when it comes to income taxes, Wisconsin is \"one of the best places in the country to be poor\" but \"top 4 or 5 worst\" for middle-income earners. Not all the middle-income earners face a top-5 tax burden, though: Its top-10 for some in the middle-class as he defined it."
+      },
+      {
+        "news_id": "4588.json",
+        "news_content": "Says he came to the Republican Party sooner in age than Ronald Reagan.",
+        "neutral_initial": {
+          "id": "chatcmpl-202606170557009114339508268d9d63LSPYaV8",
+          "object": "chat.completion.chunk",
+          "created": 1781675822,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ]
+        },
+        "round1": {
+          "pro": {
+            "id": "chatcmpl-202606170557043243626228268d9d6hL9e7btf",
+            "object": "chat.completion.chunk",
+            "created": 1781675825,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170557043271223968268d9d6f4qKVzNv",
+            "object": "chat.completion.chunk",
+            "created": 1781675825,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "id": "chatcmpl-202606170557084802233128268d9d6Jf3dfHQp",
+            "object": "chat.completion.chunk",
+            "created": 1781675829,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          "con": {
+            "id": "chatcmpl-202606170557084838821668268d9d6M7M6kDrE",
+            "object": "chat.completion.chunk",
+            "created": 1781675829,
+            "model": "gpt-5.4-mini",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant"
+                },
+                "finish_reason": null
+              }
+            ]
+          }
+        },
+        "final_verdict": {
+          "id": "chatcmpl-202606170557124076433688268d9d6scsmtMqV",
+          "object": "chat.completion.chunk",
+          "created": 1781675835,
+          "model": "gpt-5.4-mini",
+          "choices": [
+            {
+              "index": 0,
+              "delta": {
+                "role": "assistant"
+              },
+              "finish_reason": null
+            }
+          ],
+          "programmatic_verdict": "Uncertain",
+          "rule_based_verdict": "Uncertain",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.5,
+            "pro_label": "Uncertain",
+            "pro_confidence": 0.5,
+            "pro_strength_rank": 0,
+            "con_label": "Uncertain",
+            "con_confidence": 0.5,
+            "con_strength_rank": 0,
+            "rule_label": "Uncertain",
+            "rule_reason": "The signals conflict or a material qualification affects the main claim. ",
+            "weighted_vote_label": "Uncertain",
+            "weighted_scores": {
+              "True": 0.0,
+              "False": 0.0,
+              "Uncertain": 1.0
+            }
+          },
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.0
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.5
+        },
+        "ground_truth": "True",
+        "justification": "The librarys website says Reagan made the switch and registered Republican in the fall of 1962, when he was 51. As for Perry, born March 4, 1950, he won his first three political races for a Texas House seat as a Democrat, then switched parties in 1989 to challenge a Democratic agricultural commissioner. A Texas Tribune storysays Perry announced he was changing parties on Sept.  29 of that year in a press conference outside the Texas Capitol. On the day of the press conference, Perry was 39 years old, 12 years younger than Reaganwhen he made his switch."
+      }
+    ]
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 2
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.1111111111111111,
+        "recall": 0.3333333333333333,
+        "f1": 0.16666666666666666
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 2
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,216 @@
+{
+  "visual_summary": "============================================================\n Evaluation of the results of the experiment (Three categories: True/False/Uncertain) \n============================================================\n\n--- asymmetric_debate ---\nAccuracy: 0.00% (0/1)\n Category     Precision    Recall       F1           Support \n------------------------------------------------------\n True      0.00%        0.00%        0.00%        1       \n False      0.00%        0.00%        0.00%        0       \n Uncertain     0.00%        0.00%        0.00%        0       \n------------------------------------------------------\nMacro  0.00%        0.00%        0.00%       \n\n Confusion matrix (All right=Actual, Columns=Forecast) :\n         True      False      Uncertain    \n True        0      0      1     \n False        0      0      0     \n Uncertain       0      0      0     ",
+  "experiment_time": "2026-06-17 13:59:54",
+  "total_samples": 1,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 1,
+    "order_preserved": true
+  },
+  "sampling": {
+    "split": "test",
+    "limit": 1,
+    "sample_random": true,
+    "seed": 42
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "7087.json",
+        "news_content": "When it comes to income taxes, Wisconsin is one of the best places in the country to be poor but top 4 or 5 worst for middle-income earners.",
+        "neutral_initial": {
+          "agent": "Neutral assessment",
+          "judgment": "Uncertain",
+          "confidence": 0.62,
+          "evidence_for_true": [
+            "This statement is in line with the common pattern of the impact of state tax systems on the low- and middle-income stratification",
+            "‘poor’and‘middle-income’It's relative, It may point to different tax burden zones"
+          ],
+          "evidence_for_false": [
+            "‘top 4 or 5 worst’It is very oral, There is a lack of clear comparison of years with indicators",
+            "It is not stated that it is a state income tax, The overall tax is still marginal, It's misleading"
+          ],
+          "uncertainty_factors": [
+            "Synchronising folder",
+            "No specific ranking sources and calculation methods are available"
+          ],
+          "reasoning": "The calibre is unknown, Hard to judge the truth"
+        },
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.74,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The presentation was an overview of the distribution of income tax in the state of Wales, Low- and middle-income taxes often differ in reverse",
+              "‘top 4 or 5 worst’- Despite the oralization, However, it is consistent with the common description of the ranking of state taxes"
+            ],
+            "limitations": [
+              "No specific year and ranking calibre is available",
+              "No distinction is made between income tax, Total tax burden or marginal tax rate"
+            ],
+            "argument": "Core judgements are consistent with common tax burden structures, I'm sure it's enough to support it"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.71,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘top 4 or 5 worst’No clear basis for ranking",
+              "No taxes were specified, Year and income calibre"
+            ],
+            "counterarguments": [
+              "It may be based on a state tax ranking",
+              "There is a real possibility of dividing the low- and middle-income burden"
+            ],
+            "argument": "The caliber is unclear, The difference in state tax obligations can easily be exaggerated"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.69,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Missing year and ranking calibre",
+              "No information is given on tax and income zones"
+            ],
+            "rebuttal_points": [
+              "These gaps affect accuracy, But not directly denying the general direction",
+              "There is still a realistic basis for summing up the difference between the low- and middle-income tax burden"
+            ],
+            "final_argument": "The other party mainly pointed out that the calibre was unclear, The qualification is not sufficient. It is not enough to overturn the overall veracity of the judgement"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.67,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "There may indeed be a division between low- and middle-income tax burdens",
+              "Oral expression is a ranking of a certain class of state tax"
+            ],
+            "rebuttal_points": [
+              "There is still a lack of specific years, Taxes and ranking calibres",
+              "‘top 4 or 5 worst’Lack of a verifiable basis, It might be a broadening of the conclusions"
+            ],
+            "final_argument": "The big direction might be, However, the formulation is not adequate, The conclusions are still not sound enough"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.68,
+          "pro_strength": "Mediumly strong",
+          "con_strength": "Moderate",
+          "decision_rule_applied": "The structured recommendations are prioritized in accordance with the rules",
+          "key_reasons": [
+            "Supporters only show a broad direction, Unpaid taxes and years",
+            "The challenger noted that lack of calibre could affect the detectability",
+            "Both parties acknowledged that the formulation was biased, It is difficult to establish a clear truth"
+          ],
+          "debate_highlights": [
+            "Supporters consider that general judgements are based on reality",
+            "The challenger thinks‘top 4 or 5 worst’Lack of verifiable calibre"
+          ],
+          "summary": "The overall tendency is reasonable, But the key calibre is not enough, It's a good idea to make a mistake",
+          "programmatic_verdict": "True",
+          "rule_based_verdict": "Uncertain",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.62,
+            "pro_label": "True",
+            "pro_confidence": 0.69,
+            "pro_strength_rank": 0,
+            "con_label": "Uncertain",
+            "con_confidence": 0.67,
+            "con_strength_rank": 2,
+            "rule_label": "Uncertain",
+            "rule_reason": "The signals conflict or a material qualification affects the main claim. ",
+            "weighted_vote_label": "True",
+            "weighted_scores": {
+              "True": 0.69,
+              "False": 0.0,
+              "Uncertain": 0.67
+            }
+          },
+          "weighted_scores": {
+            "True": 0.69,
+            "False": 0.0,
+            "Uncertain": 0.67
+          }
+        },
+        "ground_truth": "True",
+        "justification": "The ITEP study also shows the rankings falling as income rises. Our rating    Vos said that when it comes to income taxes, Wisconsin is \"one of the best places in the country to be poor\" but \"top 4 or 5 worst\" for middle-income earners. Not all the middle-income earners face a top-5 tax burden, though: Its top-10 for some in the middle-class as he defined it."
+      }
+    ]
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

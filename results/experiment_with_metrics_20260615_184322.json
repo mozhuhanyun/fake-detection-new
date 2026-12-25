@@ -1,0 +1,1060 @@
+{
+  "experiment_time": "2026-06-15 18:36:50",
+  "total_samples": 3,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "True",
+            "confidence": 0.78,
+            "key_claims": [
+              "Rick Perry The construction of the United States-Memorian border wall was addressed in a radio interview",
+              "Rick Perry It's in the United States-A wall will be built along the Mexican border‘literally years’ (It takes years to actually do it) "
+            ],
+            "evidence": "That's the statement with Rick Perry in 2016 Public statements in the Republican primaries around the year are consistent: He has criticized or questioned the complexity of the implementation of the Trump border wall programme, It was also stressed that border security required a variety of technical and human means, Instead of simply building a wall quickly. This statement is also in line with engineering common sense: The US-Mer border is about a long way away 2000 Miles, It's about the terrain, Land expropriation, Environmental protection, budget, Construction and legal issues, therefore‘It takes years’It is not an exaggeration or a clear mistake. The message was given to the speaker, (c) The occasion and specific quotations, Structurally verifiable. ",
+            "red_flags": [
+              "No specific radio name is provided, Date or audio/text link",
+              "Short quotation, No context is available, Repeated or excerpted text may be used to create a difference in tone",
+              "It cannot be confirmed by word only on the subject"
+            ],
+            "credibility_signals": [
+              "The speaker is clearly identified",
+              "The type of occasion is specified Radio interview",
+              "Content with Rick Perry There was a known convergence of positions on border security and the wall",
+              "The statement itself is in line with the real complexity of large border infrastructure"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.65,
+            "logic_issues": [
+              "Lack of verifiable original source, I can't be sure that's true Rick Perry The exact words on that occasion",
+              "‘literally years’is a rhetorical expression, It may be a recitation rather than a word-for-word quote"
+            ],
+            "logic_strengths": [
+              "The statement itself was self-serving, There are no internal contradictions",
+              "‘It will take years to build the United States-Morco border wall’This judgement is logically consistent with the large-scale engineering cycle"
+            ],
+            "reasoning_chain": "From the inside of the text, This is just a judgement of the time-consuming nature of the project, There are no contradictions, Nor is there a clear causal reversal or a theoretical leap. It's not that Rick Perry in Radio interview The exact words in the text, Depends on external sources. In the absence of a verifiable place of origin, Its authenticity cannot be confirmed by mere text logic. But as far as the content itself is concerned, It is a reasonable and valid expression, It is therefore more appropriate to rule‘Uncertain’Not‘False’. ",
+            "fallacies_detected": []
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.68,
+            "style_signals": [
+              "The statement is short and restraint, There are no distinct title parties or inflammatory language",
+              "Use direct quotations, However, a full date for the interview is missing, Media name and original link"
+            ],
+            "emotional_triggers": [
+              "The highly politicized issue of the United States-Memorian border wall, It could inspire a partisan response",
+              "‘literally years’Emphasis on the time-consuming nature of the works, It could be used to counter political commitments that are overly simplified"
+            ],
+            "credibility_signals": [
+              "Specific speakers and general remarks were given",
+              "The content is consistent with common sense engineering cycle judgements, It's not exaggeration",
+              "No reminders, Conspiracy to talk about narratives or panic mobilization"
+            ],
+            "intent_analysis": "The information dissemination style is generally restrained, The media has also been a source of information and has provided speakers and venues, Credible risk is low. But there is a lack of time for interviews, Program name, Complete context or detectable location, Can not confirm this message: no such folder Rick Perry Is it true that the words are so expressed?. It is therefore questionable from the point of view of dissemination analysis, It's not just a lie or a lie. "
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.72,
+            "agreements": [
+              "There was no internal contradiction in the statement itself between the logical analysts, And that's consistent with the major border engineering cycle",
+              "The media analyst who agreed with the message pointed out that the style of the message was restrained, There is no apparent incitement or conspiracy",
+              "The key issues raised jointly by the two analysts were endorsed: There is no radio name, Date of interview, Original audio or text, Could not close temporary folder: %s Rick Perry Word by word"
+            ],
+            "disagreements": [
+              "I no longer insist on preliminary judgements‘True’, Because the main basis was reasonableness and compatibility Rick Perry The position is consistent, But that only supports its possibility, It cannot be adequately proven that it did happen",
+              "That information was not considered to be qualified‘False’, No false provenance has been found, Evidence of a clear conflict between Zhang Cong Li Tai and known facts"
+            ],
+            "new_insights": "Other analysts have highlighted the underestimation of my preliminary judgement: The core of this case is not just that‘It would take years to repair the wall’Whether this element is reasonable, It's just that Rick Perry Is it really in a certain time? Radio interview That's what I said. Lack of specific programmes, Date, Media institutions and original links, The available information is not sufficient to complete the attribution verification. ",
+            "final_reasoning": "This statement is more reasonable at the level of the substance of the facts: The construction of the United States-Memorical border wall does involve a long border line, Land, budget, Complex issues such as law and construction, ‘It takes years’It's common sense, And with Rick Perry The compatibility of the public position regarding the complexity of border security was stressed. Information was also provided by speakers and general occasions, The possibility of complete fabrication has been reduced. But from the point of view of strict factual verification, Judgement‘Rick Perry That was said in the radio interview’Requires a checkable source. There are no dates for the interview, Name of radio station or programme, Audio, Texts or authoritative media coverage. Therefore, there is insufficient evidence to maintain it‘True’Conclusion, Nor has it been found to be sufficiently substantiated‘False’, Amend to read as follows:‘Uncertain’. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.7,
+            "agreements": [
+              "(c) To accept the reasonableness of the content as stated by the Fact-Finding Officer: The Meso-Morco border wall is a major cross-regional infrastructure project, It's about the terrain, Land, budget, (c) Legal and construction factors, therefore‘It takes years’It is built on logic and common sense",
+              "The communication profile identified by the communication analysts is shared: The statement is a brief restraint, There is no apparent inflammatory nature, Conspiracy or exaggeration of mobilization marks",
+              "The key information gaps identified by the two analysts were endorsed: No specific radio name is available, Date of interview, Audio or text links, Could not close temporary folder: %s Rick Perry Word by word",
+              "And agree with that statement Rick Perry The known positions that question the viability of the border wall in the Republican primaries are broadly consistent, This has enhanced its credibility"
+            ],
+            "disagreements": [
+              "The fact-finding officer was not fully satisfied with the direct findings‘True’: The evidence is mainly contextual and engineering-wise, It's not a direct source. These factors enhance credibility, But it is not enough to logically confirm that the quotation did occur",
+              "Not really‘Speakers and venue are clear’It's enough to support the truth: Only writing at the occasion Radio interview, It is still too general, No location to be found",
+              "The attribution can be introduced without considering it reasonable: A sentence itself is established, It does not amount to confirmation that it is actually the cause Rick Perry Say it on that occasion"
+            ],
+            "new_insights": "Two valuable angles were added by other analysts: First, That is not just a logical statement, It is also highly consistent with the real complexity of the large border works. Second, That's the statement with Rick Perry The possible political positions and public statements were at the time compatible. These factors reinforce real sexual orientation, So my confidence can be slightly improved. However, these are still indirect support, It cannot replace original sources of interviews or reliable references. ",
+            "final_reasoning": "From a logical analysis point of view, There is no internal contradiction in this information, There is no obvious logic error. ‘It will take years to build the United States-Morco border wall’This conclusion can be reasonably drawn from the complexity of large-scale infrastructure works. Background consistency and engineering common sense support provided by the fact-finding officer, This is made more credible, No specific dates were provided, Media name, Original audio, text records or authoritative references, It is therefore not possible to confirm Rick Perry Did it indeed say that in the radio interview?, In particular, it is literally true. The core of the disagreement is: The authenticity of content is different from the attribution. The content itself is highly reasonable, However, direct evidence of attribution is still lacking. The amended judgement is therefore maintained‘Uncertain’, Confidence from 0.65 Upward 0.7. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "True",
+            "revised_confidence": 0.8,
+            "agreements": [
+              "Information itself is a language of restraint, There's no title party, (c) Seditious or catalytic characteristics",
+              "A presentation and a scene, Basic verifiable structure",
+              "‘The construction of the border wall will take years’This is a common sense of engineering Rick Perry The public position was consistent"
+            ],
+            "disagreements": [
+              "I'm not putting it on again‘No specific radio name and date is available’It is considered a key reason for maintaining doubt. It reduces the accuracy of the tests, But it is not enough to overturn the authenticity of the quotation",
+              "Logical Analysts emphasized‘Maybe it's a restatement’It's a reasonable reminder, However, under the additional evidence available, This uncertainty is not sufficient to overpower overall coherence"
+            ],
+            "new_insights": "The key to adding judgement is: This expression is not just internal, And with Rick Perry There is a high degree of consistency in the public discourse on border security issues, Low risk, Low dramatic, The statement can be supported by historical context. ",
+            "final_reasoning": "In a comprehensive way, This information does not clearly convey manipulation features, And with the known political context, Engineering reality and Rick Perry The position matches. Although the absence of precise sources limits word-for-word verification, However, the available evidence is sufficient to support its authenticity, The communication analysis should therefore be amended to read‘True’. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.74,
+          "key_reasons": [
+            "Two of the three analysts were eventually amended‘Uncertain’, The vote was weighted and supported‘Uncertain’",
+            "The statement is reasonable at the content level, Conformity with the large border engineering cycle and Rick Perry The political context, But that can only be supported‘Maybe for real’, It cannot be proved directly",
+            "Lack of verifiable key source information, For example, a specific radio name, Date of interview, Audio or text, It is therefore not possible to confirm whether or not it is Rick Perry The word for word on that occasion"
+          ],
+          "consensus_points": [
+            "‘It will take years to build the United States-Morco border wall’This element does not in itself represent a clear logical contradiction",
+            "This statement is consistent with the real complexity of the border works",
+            "There is currently insufficient evidence to complete a rigorous outlet"
+          ],
+          "debate_highlights": [
+            "The fact-finding and logical analysts both considered the content reasonable, The lack of original sources was stressed, It cannot be judged on this basis",
+            "The media analysts believe that the context is sufficiently supportive of the truth, This, however, has not been overstretched by the uncertainty that the absence of an outlet creates",
+            "The final disagreement was concentrated‘The content is credible’and‘The attribution is credible’Not identical, The latter still lacks direct evidence"
+          ],
+          "summary": "This statement is more credible in substance, However, there is a lack of verifiable sources to confirm Rick Perry That is what we have said, The verdict was therefore final‘Uncertain’. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.8,
+            "False": 0.0,
+            "Uncertain": 1.42
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.82,
+            "key_claims": [
+              "The number of layoffs in Wisconsin this year is moving at a double-growth rate",
+              "The statement comes from Katrina Shankland Statement at a press conference"
+            ],
+            "evidence": "This is a trend judgement with a predictive nature, Dependencies on specific points of time, Statistical calibre and comparison benchmarks (Compared to the same period last year, for example, Still compares with totals for the year) . There is currently no date for press conferences, Source of original references and source of data on which they are based, It is therefore not possible to confirm its authenticity or to judge whether it is accurately retransmitted by this phrase alone. It's not like a manifestly false fact, However, there is not enough verifiable information to support direct determination. ",
+            "red_flags": [
+              "No date given, ‘This year’The finger is unclear",
+              "No data sources or statistical calibres were indicated for staff reductions",
+              "‘on pace to double’ is a predictive expression, It is easy to make errors depending on the time window"
+            ],
+            "credibility_signals": [
+              "Include a clear name and context description of the speaker, Not completely anonymous rumors",
+              "The presentation is presented in a media recitation or as a summary of questions from journalists, It's not unusual in form"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.87,
+            "logic_issues": [
+              "‘on pace to double’is a predictive expression, No comparative benchmark was given, (c) Statistical intervals and data sources, It is difficult to verify directly",
+              "‘layoffs this year’The scope is unclear, Could be the whole state, A certain industry or a statistical caliber, There is a ambiguity in semantic terms",
+              "The conclusions depend on trends in external data, The phrase alone cannot be false"
+            ],
+            "logic_strengths": [
+              "It is presented in a self-contained manner, There is no apparent contradiction",
+              "Use‘on pace’As a trend judgement, Logically, it is a logical extrapolation, It's not an absolute assertion"
+            ],
+            "reasoning_chain": "This statement is a projection of future trends in staff reductions throughout the year in the context of press conferences, The logical structure itself is smooth: If the current downsizing continues, It could be twice as high as last year. The text, however, did not provide raw data, Statistical calibre or object of comparison, Therefore, its authenticity cannot be verified by internal information alone. It has no obvious logic contradiction, There is not enough evidence to support it, It is therefore more appropriate to rule‘Uncertain’. ",
+            "fallacies_detected": []
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "style_signals": [
+              "Brief and direct, With statistical judgment",
+              "Use trending assertions‘on pace to’No calculator was given"
+            ],
+            "emotional_triggers": [
+              "It is suggested that the layoffs are clearly worsening",
+              "(c) Creating concerns about the employment situation"
+            ],
+            "credibility_signals": [
+              "The name and place of the speaker were given",
+              "Include verifiable geographical and quantitative representations"
+            ],
+            "intent_analysis": "This is more like a political effort at press conferences to highlight economic or employment risks/Policy statement, The spread is not exaggeration, However, there is a lack of data on staff reductions, Time frame and comparison benchmarks, The authenticity cannot be confirmed by text alone. The information is specific and the tone is not, It is not appropriate to impose a direct leave, A more conservative judgement is questionable. "
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "I agree with the logic analyst about this‘on pace to double’It's trendy, Predictability, It is important to rely on specific statistical compartments, Comparison of baseline and data sources is required for verification. ",
+              "The logical analyst points out that the statement itself is not manifestly contradictory, Therefore, the lack of information cannot be directly imputed. ",
+              "The opinion of the communications analyst that the expression has a political or policy context is shared, It may be used to highlight the worsening employment situation, But the tone is not so much as to be regarded as a forgery. ",
+              "The communication analyst noted that the message included speakers, Location range and quantitative trends, Have a certain degree of verifiability, It is not a complete anonymous or unretroactive rumour. "
+            ],
+            "disagreements": [
+              "The communication analyst mentioned that the statement might create employment concerns, But this is more of a dissemination effect analysis, It is not a direct basis for a false judgement. The factual verification should remain with the original data, Timescale and statistical calibre are at the core. ",
+              "Neither analyst provided an external source of authentication, For example, press conference records, Media coverage, State Governments inform data or labour department statistics, Their analysis cannot therefore advance the judgement‘True’. "
+            ],
+            "new_insights": "Other analysts have added emphasis on the issue of semantic scope: ‘layoffs this year’Not only may there be a lack of years and benchmarks for comparison, It may also involve different statistical calibres, Like the whole state WARN Announcements, (c) Unemployment claims, (c) Retrenchment of employees in enterprises or in specific industries. The communications analyst also reminded the story of the possible political press conference, There is a possibility of selective presentation of data, There is no evidence, however, that it has been forged or manifestly de-linked. ",
+            "final_reasoning": "After consolidation of the tripartite opinion, The original judgement remained essentially unchanged. This message is clearly presented Katrina Shankland, The occasion is for a press conference, Geographical Wisconsin, And includes verifiable trend-based judgements, It is therefore not an anonymous rumour of low credibility, There are no clear signs of logic contradictions or falsifications. But the core facts still lack the necessary verification elements: Date of press conference, Full text, ‘This year’Year, Source of staff reductions, Current cumulative staff reductions, Last year's comparison of benchmarks and‘on pace’is the calculation. The absence of these remedies directly affects the accuracy of the statement, The information available is not sufficient to determine whether it is true. There is also no clear evidence against it that it can be found false. The decision was therefore still made after the amendment‘Uncertain’, A little bit more confidence, The comments of other analysts were further supported‘The information is insufficient but not manifestly false’Conclusion. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.88,
+            "agreements": [
+              "The key information gaps identified by the fact-finding examiners were identified: No press conference date is available, Source of original reference, Statistical calibre and data source, Therefore, it cannot be verified‘This year’and‘double’The specific meaning",
+              "The communications analyst identified the expression as being of a certain verifiability, Because it includes a clear speaker, Location range and quantitative trends, Not all vague or anonymous rumours",
+              "Both analysts agree that the statement should not be directly false, The text is not in marked contradiction, There are no signs of serious exaggeration or forgery",
+              "Agree‘on pace to double’It's trendy, Predictability, Its authenticity is highly dependent on time windows and methods of calculation"
+            ],
+            "disagreements": [
+              "The communication analyst mentioned that the expression might create employment concerns, But from a logical point of view, This is more of a dissemination effect analysis, It is not enough to form the core basis for judging the truth",
+              "The fact-finding officer will be‘The number of layoffs in Wisconsin this year is moving at a double-growth rate’The key propositions are slightly simplified. The original sentence is more precisely yes‘At the current pace, This year, the number of layoffs may be twice as high as in a given base year’, This does not necessarily mean that double growth has been achieved"
+            ],
+            "new_insights": "Two valuable angles were added by other analysts: First, ‘This year’Not only are the statistical zones unclear, The basis for the projections will also be changed by different dates for press conferences. Second, This claim is not substantiated, But there are clear people, Context, Geographical and quantitative content, So it does not look like a sourceless rumour. These additions have been strengthened‘Uncertain’Judgement, Instead of pushing it to turn to truth or falsehood. ",
+            "final_reasoning": "After consolidation of the tripartite opinion, The original judgement is largely valid. The information is self-contained in its logical structure: If data on staff reductions are available, they continue at current speed, For the whole year, the number may be twice as high as that of a particular comparison, There is therefore no apparent inherent contradiction. The problem is the absence of key premises, Includes specific dates for press conferences, Data sources for staff reductions, Statistical caliber, Compares the object and whether it is accurately retransmitted. Because the conclusions depend on external facts and trends, The text alone cannot confirm its trueness. But it has not been a clear fallacy or contradiction, And have certain verifiable elements, It is therefore not appropriate to grant leave. The amendment remains as it is‘Uncertain’, Confidence slightly up 0.88. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.78,
+            "agreements": [
+              "The key issues identified by the Fact-Finding Officers are shared: The statement lacks dates for press conferences, Source of original reference, Data sources and statistical calibres of staff reductions, Therefore, it is not possible to verify directly",
+              "Convergence with the judgement of the logical analyst: ‘on pace to double’is the presentation of trend projections, It is not a fact that has occurred, The authenticity is highly dependent on the time window and the benchmark for comparison",
+              "Both analysts agree that the information is not anonymous, Including speakers, The nature of the location and geographical target, It doesn't look like a typical low-quality rumor",
+              "There was no apparent internal contradiction in the statement, There is no strong title party, • Catalysing or conspiring to talk about narratives, It is therefore not appropriate to award a false statement"
+            ],
+            "disagreements": [
+              "There were no substantive differences. The two analysts' judgement is in the same direction as my initial judgement, All were considered to be unsubstantiated for purposes of substantiation, And there are no signs of a false verdict",
+              "What needs to be added:, The dissemination of analytical perspectives should remain concerned that the term may be used for political or policy mobilization, Even if the tone is restraint, Employment risks may also be magnified through selective time windows"
+            ],
+            "new_insights": "Other analysts have reinforced two points that I have in my preliminary analysis that have not yet been fully developed: First, ‘This year’No date reference is available, This makes it impossible to calculate the projected progress. Second, ‘double’The comparison is not clear, Probably the same time last year, Last year all year, Some kind WARN Notification of data or other reductions in the calibre of the staff. They increase the risk of the authentication of this information, No new evidence was provided to reverse the sentence. ",
+            "final_reasoning": "(c) Integration of tripartite views, The information has a certain credible transmission signal: There are clear speakers, Press conference occasion, Geographical target and quantitative trend presentation, The tone is also relatively restrained, There is no apparent inflammatory communication strategy. But core factual judgements depend on external data, and missing date, Original source, Statistical sources, Definition of staff reduction and comparison of benchmarks. ‘on pace to double’It is a predictive and conditional judgement, It is easily misleading to choose a time window differently. The most sound conclusion remains, therefore‘Uncertain’, But after the other analysts have added it, for‘Uncertain’Confidence is raised. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.87,
+          "key_reasons": [
+            "All three analysts eventually found out‘Uncertain’, And the weighted vote clearly points to the label. ",
+            "The exact words are trends/Predictability‘on pace to double’, The authenticity depends on the date of the press conference, Statistical caliber, Comparison of baseline and data sources, The information currently lacks these key verification elements. ",
+            "The text itself does not show any apparent internal contradictions or falsifications, The sentence was therefore insufficient‘False’. However, there is also a lack of external evidence to support it, Can't judge‘True’. "
+          ],
+          "consensus_points": [
+            "This statement is of a certain verifiability, Because it includes a clear spokesperson, (c) The occasion and geographical target. ",
+            "‘This year’‘double’‘on pace’There are problems of statistical gaps and unclear benchmarks for comparison. ",
+            "There is not enough evidence to prove it, Nor was it proved to be false enough to be false. "
+          ],
+          "debate_highlights": [
+            "The fact-finding officer stressed the lack of original sources, Time and calibre of staff reductions, No empirical verification could be completed. ",
+            "The logical analyst noted that the statement was logically self-serving, But it is conditional, It cannot be considered a fait accompli. ",
+            "Communication analysts believe that it may serve political communications, But this is not sufficient to constitute a separate basis for a genuine judgement. "
+          ],
+          "summary": "There is a certain degree of verifiability in this sentence, But key data and context are missing, It is neither true nor false, The sentence should therefore be imposed‘Uncertain’. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 2.5
+          }
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "False",
+            "confidence": 0.86,
+            "key_claims": [
+              "Donald Trump in ABC<This Week>It's in the programme review John McCain‘Nothing to help the veterans’. ",
+              "John McCain There is no help or contribution in the matter of veterans. "
+            ],
+            "evidence": "The statement itself is with 2015 The year-old Trump criticized McCain for being in the same public discourse, The source setting is clearer. But the core truth is‘McCain has done nothing to help the vets’It's an absolute term, It does not match McCain's publicly available curriculum vitae. John McCain Permanent Senator of the National Assembly, I've been involved with many veterans, Legislation and supervision related to defence and military welfare, The issue of health reform for veterans is also being addressed. Even if their policy stances could be criticized or ineffective, And not him‘Nothing’. Similar claims have been rated false or grossly false by the Fact-Finding Body. ",
+            "red_flags": [
+              "Use‘done nothing’Such an absolute expression, The risk of fact-finding is high",
+              "No distinction‘Not enough/It's not working’and‘Nothing at all’",
+              "The political attacks are part of the context, It may exaggerate or devalue each other's records"
+            ],
+            "credibility_signals": [
+              "Speaker, The programme is more specific, The events in which the statements were made were themselves retroactive",
+              "John McCain The curriculum vitae of the National Assembly and the relevant legislative records are publicly available",
+              "This statement is consistent with the findings of the verification of known facts: Core content is inaccurate"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.72,
+            "logic_issues": [
+              "is used‘done nothing’This absolute term, Logically, any action to help veterans needs to be excluded, The threshold is high",
+              "The information only leads to conclusions, No specific evidence was provided, Time frame or evaluation criteria",
+              "‘help the vets’The meaning is vague, This may include legislation, Vote, Initiative, Case services take many forms"
+            ],
+            "logic_strengths": [
+              "The sentences themselves are not in clear contradiction",
+              "Proponent, The behaviour is more clearly oriented, That is, evaluation John McCain Helping veterans"
+            ],
+            "reasoning_chain": "The information is a one-part factual evaluation, Say it John McCain‘Nothing’Helping veterans. There is no direct contradiction within it, However, extreme absolute language was used. If you want to be sure, It needs to be proved that it has no action of any kind at all levels. If any related assistance is available, That conclusion was not valid. As the text does not provide evidence, Time frame, (c) The measure or context, Conclusions cannot be reasonably drawn from the given information. It is therefore questionable from the point of view of logical rigour, Instead of direct truth or false. ",
+            "fallacies_detected": [
+              "Absolute assertion",
+              "Insufficient evidence",
+              "There may be partiality"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.74,
+            "style_signals": [
+              "To express its conclusion in absolute terms (‘has done nothing’) ",
+              "Lack of specific time, Project or data support"
+            ],
+            "emotional_triggers": [
+              "The moral judgment of veterans",
+              "Political antagonisms are created by denying personal contributions"
+            ],
+            "credibility_signals": [
+              "Information was given on speakers and occasions",
+              "The story is a restatement of public statements rather than an anonymous tip"
+            ],
+            "intent_analysis": "This message is more like a summary of the statements made by politicians, Instead of a statement of fact with a complete chain of evidence. Its dissemination is intended to magnify controversial political attacks, The core risk is that the allegations of absoluteization lack verifiable details, It cannot therefore be determined directly, It's not enough to be faked by writing. "
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "The logical analyst points out with approval‘done nothing’It's an absolute expression, The threshold of proof is very high, As long as there is any substantial action to help veterans, That is not true. ",
+              "The media analysts agree that the statement has a political offensive profile, Lack of specific time frame, Project or data support, The spread is easy to magnify. ",
+              "I'm sure you'll find a way to get a hold of the two analysts‘help the vets’A broader reminder: It could include legislation, Vote, Monitoring, Initiative, Case services take many forms. ",
+              "The spokesperson and the occasion for the message were more explicit, therefore‘Does Trump say something like that?’It is in itself somewhat retroactive. "
+            ],
+            "disagreements": [
+              "Disconfirmation is due to the lack of evidence only in the present sentence, The time frame or measure should be judged‘Uncertain’. From a factual verification perspective, The focus is not only on whether the text is self-evident, It also includes whether the claim is consistent with the public fact of fact. ",
+              "The media analysts do not agree‘It is not enough to make a false statement on the basis of writing alone’The implicit conclusion. My leave is not merely written, It's because‘John McCain Nothing to help the veterans’This core factual claim is inconsistent with its public parliamentary curriculum vitae and the work records of veterans. ",
+              "The two analysts primarily assessed the credibility of the information from logical rigour and dissemination characteristics, However, external verifiable facts were not fully incorporated: McCain As a permanent senator, There are veterans involved, Military welfare, (c) Matters relating to defence and veterans ' medical reform. "
+            ],
+            "new_insights": "Other analysts have added two valuable perspectives: First, ‘help the vets’The definition is indeed vague, The Jorrain is a policy issue, Criticism in the sense of a particular act or a particular effect McCain, A more complete context may be required. Second, The restatement itself did not provide a chain of evidence, Care should therefore be taken with the original text and context of the statement. But, These perspectives affect confidence and the interpretation of boundaries, It is not enough to overturn the core judgement. Because it's taken‘has done nothing’This whole thing is called ’no.’, Just McCain There are any relevant contributions, It is a counter-offence. ",
+            "final_reasoning": "The decision remains as amended‘False’. The information to be tested contains two layers: One is Trump is not in ABC<This Week>As stated in the relevant comments John McCain Not helping the veterans. Secondly, the statement is true. The first level is recapitulated as a statement, Speakers and venue are more specific, High credibility. The second level is the core factual proposition, That's it McCain‘Nothing to help the veterans’. That proposition was too absolute, and McCain He has long been a senator and is involved in national defence, Military welfare, Public records of Veterans ' Affairs and related legislative oversight are inconsistent. Even if it is reasonable to argue McCain Some votes, (c) The adequacy of policy options or practical results, And he can't be pushed‘Nothing’. therefore, The ambiguity and insufficient evidence raised by other analysts prompted me to slightly lower my confidence, But it is not enough to draw conclusions‘False’was replaced by‘Uncertain’. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "To endorse the core issues identified by the Fact-Finding Officers: The idea is to use it‘done nothing’This absolute expression, Just John McCain There are any substantive acts related to the affairs of veterans, That assertion is not valid",
+              "(c) To endorse the additional evidentiary direction proposed by the fact-finding officer: McCain As a permanent senator, The public curriculum vitae concerns veterans, Military welfare, (c) The topic of defence and related medical reform, That's constituted right‘Nothing’Direct reverse",
+              "The media has been using the media to identify the political attacks: This expression is more like exaggeration in election campaigns or political disputes, Not a qualified factual evaluation",
+              "Recognize the information risk identified by the communication analysts: No time frame is available, (c) Project-specific and evaluation criteria, The words were so misleading"
+            ],
+            "disagreements": [
+              "Maintenance of communication analysts‘Uncertain’The judgement is not entirely shared. It is true that it is doubtful in the form of the text alone, However, the fact-finding officer provided background information sufficient to constitute a counter-offensive, Make‘has done nothing’This absolute assertion is logically impossible to establish",
+              "I have amended my previous judgment based only on the internal logic of the text‘Uncertain’The judgment. After adding external counter-evidence, This claim is no longer merely unsubstantiated, It's the fact that it's being weakened by a counter-offensive to the point where it'll be false",
+              "There is still a need to distinguish between the two dimensions: Trump said that, Maybe for real. But the core factual argument for information to be tested is that: McCain Yes‘Nothing to help the veterans’, This should be a false one"
+            ],
+            "new_insights": "The fact-finding officer added the external counter-arguments that were missing from my preliminary analysis: John McCain Public political history includes matters relating to veterans, Activities related to the supervision of military welfare and related legislation. The original version is absolute negative, Such a counter-offensive does not require proof McCain Do it adequately or effectively, Just prove he's not‘Nothing’. therefore, The logical problem with this information is from‘Insufficient evidence, It's overstated’Upgrade to‘The absolute conclusion was reversed’. ",
+            "final_reasoning": "Preliminary judgment, I am based mainly on the internal logic of the text, It was considered that there was no contradiction, But because‘done nothing’It is too absolute and lacks evidence, So, it's a question. Additional information provided by the fact-finding inspectors is now taken into account, John McCain Long-term participation with veterans, Defence, (c) Public affairs relating to military welfare or related medical reform, This is with‘Nothing to help the veterans’It is a logical conflict. Even its policy effectiveness can be debated, Motive or contribution size, It's not a reasonable move‘There's no help at all’. therefore, The amended judgement is false, Confidence is high. "
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.82,
+            "agreements": [
+              "To endorse the core issues identified by the Fact-Finding Officers: ‘has done nothing’It is an absolute factual claim that can be reversed, And John McCain There is a public curriculum with veterans, Military welfare, (c) Records relating to defence and related oversight legislation",
+              "Concurs with the logical analyst ' s judgement on the threshold of proof: If you say so‘Nothing’, Any form of assistance needs to be excluded, The standard is extremely high",
+              "Both parties pointed to the lack of time frame for the expression, Evaluation criteria and specific evidence, Communication is politically offensive and overestimated",
+              "Speakers and venues who agree with this information are more specific, It is therefore more likely that the true public statements are retransmitted. But the existence of speech does not amount to the truth of the statement"
+            ],
+            "disagreements": [
+              "No longer fully maintained before‘Uncertain’The judgment, Because the fact-finding inspectors supplemented the external factual background that was missing from my preliminary analysis: McCain There are public records of relevant legislation and public services, It is enough to weaken or even refute‘done nothing’The absolute word",
+              "Maintenance for logical analysts‘Uncertain’There are reservations about the conclusions: It is only in the context of the internal logic of the text that there is doubt, However, the current mandate allows for the consolidation of factual evidence provided by other analysts. In the context of the backlash, The core factual claim is more false",
+              "A distinction needs to be made‘Trump Has that been said?’and‘Whether the sentence is true or not’: The former may be true, The latter's substantive claims, which are subject to verification, are manifestly inaccurate"
+            ],
+            "new_insights": "I have previously judged risks mainly in terms of the lack of style of communication and evidence, So the tendency is‘Uncertain’. The fact-finding officer added a key external background: John McCain There are documented participations on topics related to Congress and veterans, That's constituted right‘Nothing’Direct reverse. Logo analysts further illustrate the fragility of the proposition of absoluteism, This means that there is only one relevant contribution, That assertion cannot be justified. ",
+            "final_reasoning": "From a dissemination analysis perspective, This message has a distinct political attack spreading: Use‘done nothing’This absolute, Moralization, Antagonistic expression, It is easy to magnify emotions and sacrifice accuracy. It appears that he was initially found to be in doubt due to lack of detail. However, this is combined with the background provided by the fact-finding officer, McCain Not all veterans-related actions or contributions are absent, therefore‘John McCain has done nothing to help the vets’This core factual evaluation is too categorical, Unsatisfactory with public records. Although the events in which the statements were made may themselves be real, However, the factual claims disseminated should be amended to make them false. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.84,
+          "key_reasons": [
+            "The final judgement, as amended by the three analysts, was that of the two analysts‘False’, And the program's suggestions are coming up‘False’, There is no substantive minority objection. ",
+            "The statement is used‘has done nothing’Such an absolute expression, The threshold is high. Just John McCain There are any substantial actions to assist veterans, That assertion was not established. ",
+            "The analyst unanimously pointed out that:, McCain As a permanent senator, The public curriculum does include matters relating to veterans, Military welfare, Defence, (c) Records of health reform or related monitoring legislation, Enough to make a right‘Nothing’The reverse. "
+          ],
+          "consensus_points": [
+            "The information is more specific in terms of speakers and occasions, Trump's statement on whether to say something similar is itself somewhat retroactive. ",
+            "A distinction needs to be made‘Trump has not made that statement’and‘The statement is true’. The former may be true, The latter is the subject of the core factual verification. ",
+            "‘help the vets’The meaning is broader, This may include legislation, Vote, Monitoring, Initiative, Public services take many forms. ",
+            "This expression has a distinct political attack and exaggerated propagation, Lack of specific time frame, Measurement criteria and evidence support. "
+          ],
+          "debate_highlights": [
+            "Early differences mainly arose from vague formulations and insufficient evidence‘Uncertain’. Follow-up analysis found, External censorship is enough to go beyond mere suspicion. ",
+            "The fact-checker stressed McCain Records of work relating to veterans are available in public curricula vitae, The logical analyst was amended accordingly‘False’, The counter-case was also accepted by the communications analysts as sufficient to refute the absoluteist version. ",
+            "The final differences were resolved: Even if it's debatable McCain Help is not enough, Effective or in line with a particular policy position, And he can't be pushed‘Nothing to help the veterans’. "
+          ],
+          "summary": "This statement may be a restatement of real political rhetoric, But it's a core assertion‘John McCain Nothing to help the veterans’Too absolute, It also contradicts the relevant records in the public curriculum vitae, The sentence was therefore false. ",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 2.5,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ],
+    "asymmetric_debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.55,
+            "supporting_evidence": [
+              "The message gave a clear voice rick-perry, Context Radio interview, and the relatively specific content of the statement, This element of verification makes it less of a generalized rumour of total absence of sources. ",
+              "This statement is more logical in its factual logic: The US-Memor border is long, The construction of the border wall involves design, Landing, Environmental assessment, Budget allocations, Complex processes such as construction and legal disputes, therefore‘literally years’(c) Meets the general timescale for large infrastructure projects. ",
+              "Rick Perry As a political figure in the United States, I've been involved in immigration, :: Discussion of public issues such as border security. The construction cycle of the border wall was reviewed in radio interviews, The political context in which they may express their views. "
+            ],
+            "limitations": [
+              "No specific name is currently given for the radio programme, Date of broadcast, Interviews with audio or text, Could not close temporary folder: %s Rick Perry Is that a true statement?. ",
+              "No background provided, It was not possible to determine whether the expression had been cut off, Recapitulation or generalization, Especially‘will take literally years’is quoted word by word. ",
+              "The evidence in support of this is derived primarily from the specificity and content of the information itself, Not an independent authority source, It is therefore not sufficient to be judged true. "
+            ],
+            "argument": "From a supportive perspective, This message has a clear character, The context and the verifiable context, The construction of the border wall is highly complex and is in line with the reality of the construction of the border wall, Rick Perry There is also an identity background to the topic. There is therefore a certain basis for authenticity in this statement. However, there was a lack of original records of interviews or reliable media references, The most sound supporting judgement at present is that of doubt rather than direct acknowledgement. "
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.48,
+            "challenging_evidence": [
+              "Information only gives‘Radio interview’, No specific programme name, Date of broadcast, Moderator, Audio or text transfer source, Hard to confirm Rick Perry Whether that phrase has indeed been said and whether it is the same. ",
+              "‘Building a wall on the U.S.-Mexico border’It is ambiguous: It could mean the whole border wall, (c) Rebuilding parts of the walls, Or a border barrier works. The impact is significant in different contexts‘It takes years’The judgment. ",
+              "‘will take literally years’It may be a common-sense prediction or political commentary of the engineering cycle, And not the precise facts that can be verified. If presented as a fact of certainty, It may have exaggerated its certainty. ",
+              "Lack of context may lead to a disconnection: Rick Perry It was probably a criticism of a particular programme, Budget or land expropriation process, Instead of asserting that all border walls are built in general terms, it will take years to build. "
+            ],
+            "counterarguments": [
+              "The support party may consider the border wall to be large-scale, In relation to land acquisition and approval, therefore‘It takes years’It makes sense. But reasonableness does not directly justify the attribution and the wording of the statement. ",
+              "Even Rick Perry Similar views have indeed been expressed, Nor does it amount to an accurate quotation from the current sentence, The original interview records still need to be checked to distinguish direct quotations, Recapitulation or generalization. ",
+              "Indeed, the construction of the United States border barrier has historically been advancing over many years, But that only supports the viability of the claim, It cannot be excluded that the information is misleading in its scope and context. "
+            ],
+            "argument": "This statement has some credibility at the common sense level, Because the border wall works could take years. However, the source information given is too brief, No specific interview location is available, date and original context, and‘Build the wall’The scope is unclear. It is therefore more appropriate to make a finding of doubt, Not just a lie or a lie. "
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.57,
+            "accepted_points": [
+              "The other party noted the lack of specific names for the radio programmes, Date of broadcast, Moderator, Audio or text transfer source, This is the most valuable question, Because it directly affects the verification Rick Perry Whether that sentence is said precisely. ",
+              "The other side about‘Building a wall on the U.S.-Mexico border’The view was also established that the scope was unclear. The whole border wall, Partial re-engineering or general barrier works may indeed vary in the judgement of the construction period. ",
+              "The absence of context could lead to a disconnection, This should be accepted, Because that sentence could be in a particular programme, The budget or legal process is published, Not a general assertion. "
+            ],
+            "rebuttal_points": [
+              "The challenges of the other side are mainly based on incomplete sources and unclear context, However, no evidence to the contrary was provided Rick Perry That's not what I said, Or it is clearly in contradiction with its stated position, It is therefore not sufficient to push the judgement forward‘False’. ",
+              "‘will take literally years’Although not a precise engineering forecast, But as a politician, they express their opinion in the broadcast interview, It is still a verifiable statement. Its common sense or generality does not diminish its possible existence. ",
+              "The border wall is being built on a large scale, In respect of appropriations, Landing, Litigation, Environmental review and construction arrangements, among others, therefore‘It takes years’Not only is it reasonable, It is also consistent with the actual policy implementation cycle, This continues to support a high credible basis for the statement. ",
+              "Rick Perry As a long-standing participant in Republican political and border security issues, The air interview on the US-Memorian border wall was a natural term. The presentation was not in itself an anomaly. "
+            ],
+            "final_argument": "Read the question, Supporters acknowledge that the information lacks a programme name that can be verified directly, Date, Audio or text recording, It cannot be judged directly. However, the other party did not provide negative evidence. This statement has a clear voice, (c) The occasion and the verifiable direction, The content is highly consistent with the real complexity of the United States-Memorian border wall works, And it's consistent Rick Perry The political context in which the discussion might take place. The amendment shall therefore be considered as such‘Uncertain’, But credibility has improved slightly, Because it's more rational and more contextual, Only the original source is not confirmed. "
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.52,
+            "accepted_points": [
+              "The most valuable point of view of the other is that: This statement is justified in terms of engineering and political reality, The United States-Memorian border wall is about the length of the border, Landing, budget, Legal disputes and construction cycle, therefore‘It takes years’Not unusual. ",
+              "The other side pointed out Rick Perry As a political figure in the United States, There is indeed an identity and a basis for commenting on the issues of border security and the wall, This reduces the possibility that the statement is entirely false. ",
+              "The lack of specific radio programmes was also acknowledged, Date, Audio or text recording, Therefore, it cannot be determined directly at this time, This is essentially in line with the judgement of the challenger. "
+            ],
+            "rebuttal_points": [
+              "‘Fair enough’It can only be shown that the statement may be true, I can't prove it Rick Perry It was true that the same words were said in a radio interview. The key to factual verification remains the source and the original text. ",
+              "The message is called‘Radio interview’Overbroad, Not enough to constitute an verifiable source. No programme name, (c) The airtime or media outlets, Misinforms remain, (c) Risk of restatement or pseudo-attribution. ",
+              "‘Building a wall on the U.S.-Mexico border’The scope is unclear, It could be the whole border wall, Partial extension, Replace existing barriers or a political option. If the scope is different, ‘literally years’The meaning and accuracy of the term are also different. ",
+              "Even Rick Perry A similar view was expressed, It may also be that the difficulty of implementing a programme is criticized in a particular political context, Instead of making general factual assertions about all the border walls. Lack of context may still be misleading. "
+            ],
+            "final_argument": "Read the arguments of the proponents, I accept that this statement has some credibility in common sense and context, and Rick Perry It is possible to talk about the construction cycle of the border walls in radio interviews. However, the support party still provided a preponderance of reasonableness, It's not independent evidence. Due to lack of specific sources of interviews, Date, Original audio or text records, At the same time, the scope and context of the key expression are unclear, It is still not possible to confirm whether this is an accurate quotation or whether there is a disconnection. The amendments were therefore still judged to be questionable, Confidence slightly up 0.52. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.56,
+          "pro_strength": "The proponents relied mainly on the rationality of the context and engineering reality to support this statement, It would be possible to make clear that the statement was not unusual, There is a certain credible basis, No original verified interview was provided, (b) a record of the text or a reliable source, The evidence is therefore limited in intensity. ",
+          "con_strength": "The challenger effectively pointed to the serious inadequacy of the source information, This includes the lack of a name for the radio programme, Date, Moderator, Audio or transposition text, It was also noted that the scope and context of the presentation were unclear. These challenges are sufficient to prevent a finding of truth, However, no cross-substantiation was provided to prove that the statement was false or manifestly incorrect. ",
+          "key_reasons": [
+            "This statement lacks specific sources of verification, Could not confirm Rick Perry Whether this was actually said in a broadcast interview. ",
+            "The content itself corresponds to the real complexity of the construction of the United States-Memorian border wall, Therefore, the absence of an origin alone cannot be the reason for the imposition of a false judgement. ",
+            "‘Building a wall on the U.S.-Mexico border’The scope and context are unclear, It may affect the accuracy of the reference to the sentence or the existence of a disconnection. "
+          ],
+          "debate_highlights": [
+            "The proponents emphasize that the statement is consistent with the project cycle and the claim Rick Perry Political context, The challenger stressed that reasonableness was not a substitute for expository evidence. ",
+            "Both sides acknowledged the lack of programme names, Date, Audio or text recording is the core issue. ",
+            "Both sides eventually preferred it‘Uncertain’, The differences are mainly about credibility rather than the real direction. "
+          ],
+          "summary": "The statement is credible in common sense and context, However, there is no original source and context, Could not close temporary folder: %s, The final decision was therefore questionable. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.0899999999999999
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.34,
+            "supporting_evidence": [
+              "The presenter is `katrina-shankland`, The event was an official press conference, Such contexts usually refer to state-level labour data or data WARN The information is verifiable. ",
+              "The presentation includes a clear time frame `this year` and quantifiable indicators `layoffs`, It is a specific term that can be tested directly by official statistics, Instead of vague judgment. "
+            ],
+            "limitations": [
+              "No raw data cited at the launch was seen, Statistical calibre or specific basis for comparison, It cannot be proved directly‘It's gonna double’This forecast. ",
+              "‘on pace to’It's trend judgment, Not the fact that it has happened, The cumulative staff reductions for the current year and the data for the same period last year will need to be combined to verify. ",
+              "This statement alone cannot be judged on the basis of data from the State Department of Labour, Case bulletin, It's still political rhetoric. "
+            ],
+            "argument": "This sentence has a clear temporal and statistical meaning, In theory, reductions in the state of Wisconsin are verified, It cannot therefore be considered a fiction. However, in the absence of specific data sources and comparative calibres,, I can only support it‘It's possible, However, there was insufficient evidence’, A more appropriate judgement is doubt. "
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.82,
+            "challenging_evidence": [
+              "‘on pace to double’It's a predictive expression, But no time was given for counting, Comparison of baseline or specific data calibre, It's not possible to judge by year, Since the beginning of the year, Or do you think it's a quarter?, It's easy to cause exaggeration. ",
+              "‘layoffs’It's not clear what the caliber is, Could mean WARN Announcements, Number of actual staff reductions, Application for unemployment benefit, Or a cutback in media reports. The results may vary widely from statistical calibre to statistical calibre. ",
+              "That expression only says‘Double’, No indication was given as to the absolute number of persons compared to the previous year. If the base figure is small, The doubling does not necessarily mean a significant deterioration in statistics. ",
+              "It is not stated whether temporary reductions are included, Seasonal fluctuations or single large enterprise events, Short-term abnormal trends may be packaged into state-wide facts. "
+            ],
+            "counterarguments": [
+              "If the speaker cited official employment data in the Länder or WARN Bulletin summary, And there's a clear year-on-year calculation, This statement may be a mere summary of real trends. ",
+              "‘on pace’It is usually a conservative extrapolation of the year based on existing trends, It's not necessarily a fake, Only raw data are needed to verify accuracy. "
+            ],
+            "argument": "This sentence is more like a trend judgement than a fact that can be directly verified, But its core issues are unclear, both in terms of calibre and benchmarks. Specific data sources are lacking, Statistical coverage and comparison cycle, It could be partly true, But it's also easy to use to magnify the impression that layoffs are getting worse, It should therefore be judged as suspect rather than as direct. "
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.39,
+            "accepted_points": [
+              "‘on pace to double’It is indeed a predictive expression, There is a lack of time to start counting, Comparison of benchmarks and statistical calibres, It's a problem. ",
+              "‘layoffs’The caliber is unclear, Different data sources may be appropriate, This statement alone cannot directly confirm accuracy. "
+            ],
+            "rebuttal_points": [
+              "The lack of clarity only indicates that the evidence is not sufficient at present, The comment is not false. It may still be based on state-level employment data or data WARN Official sources such as bulletins. ",
+              "Such expressions in the context of press conferences are usually general, Instead of making specific figures. As long as the raw data exists, It's possible. ",
+              "No absolute base figure or complete calculation method is given, It does weaken accuracy, But it is not enough to deny its authenticity as a trend judgement. "
+            ],
+            "final_argument": "The most valuable point of view of the other is that: This sentence lacks a clear statistical calibre and benchmarks for comparison, Therefore, it is not possible to verify directly, There is an exaggerated risk. However, these issues primarily affect the verifiability, It is not enough to make a false statement. Since it may still be based on official redundancies or bulletins,, The information available is not sufficient to confirm the details, The revised judgement should remain‘Uncertain’. "
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.84,
+            "accepted_points": [
+              "The other party noted the value of the verifiability of the statement: If we can find the Wisconsin official WARN Announcements, Data or publication of raw materials from the labour sector, It's a test‘this year’and‘layoffs’The statistical implications of the event. ",
+              "The other side admits‘on pace to’It is a trend extrapolation rather than a fact that has already happened, This is consistent with the challenger ' s view that the prognosis statement requires careful verification. ",
+              "The other side pointed out that official data might be cited in the context of official press conferences, This suggests that the statement cannot be directly false on the sole ground of political or spokesperson status. "
+            ],
+            "rebuttal_points": [
+              "‘Official data are usually cited in press conferences’Just a scenario, Not the evidence. No specific data sources available, link, Statistical tables or context of presentations, The statement cannot be raised to the truth. ",
+              "The other side thinks‘this year’and‘layoffs’Make the formulation clearer, However, these two terms are still insufficient to address the critical calibre issue: It is actual staff reductions up to the date of the statement, WARN Number forecast, The enterprise announced a reduction in its staff, There are also unemployment-related data, The conclusions may be quite different. ",
+              "‘on pace to double’The current cumulative value needs to be known, Last year ' s full year or the same period, Extrapolation methods and whether they are affected by individual large-scale layoffs. The counterparty did not provide these elements, It is therefore impossible to rule out exaggeration or misleading. ",
+              "Even if there is a tendency to double below a certain calibre, It may also be a selective reference to a specific time window or to a particular data set, The fact that the employment situation in Wisconsin has deteriorated significantly is not necessarily a significant one. "
+            ],
+            "final_argument": "The most valuable point of view was to stress that the statement could theoretically be verified through official redundancies, And the official announcement of the meeting should not be subject to direct leave. However, these remain at the potential level, The raw data were not filled, Statistical caliber, Comparison of baseline and extrapolation methods. Because‘on pace to double the number of layoffs this year’It's a predictive term, High reliance is also placed on calibre selection, The lack of context tends to give the impression that trends are magnified. The amendment should therefore be considered as questionable, Instead of being considered true or false. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.86,
+          "pro_strength": "Supporters did not provide specific data sources, Statistical caliber, The original presentation was presented in context or in the computation process, It can only be explained that the statement may be based on official data, Support is therefore weak. ",
+          "con_strength": "The challenger validly stated that the statement relied on the time from which it would run, Compared benchmark, layoffs Cycling and extrapolation methods, And there's a lack of verifiable material. Nor has it been proven that there were clear factual errors, It was therefore not sufficient to grant leave. ",
+          "key_reasons": [
+            "‘on pace to double’It's a trend extrapolation, Not the fact that it has been completed, The current cumulative reduction is required, Last year's benchmarks and extrapolation methods were only available. ",
+            "‘layoffs’Could mean WARN Number of persons notified, Number of actual staff reductions, (c) The announcement of layoffs or other employment data by the enterprise, Different calibres lead to wide differences in conclusions. ",
+            "Neither party provided original press conference material, Official data tables or specific basis for calculation, The information available is therefore insufficient to conclude that the statement is true or false. "
+          ],
+          "debate_highlights": [
+            "Supporters stressed that the statement might be based on state-level official data or WARN Publicity, No direct leave may be granted for an unknown calibre. ",
+            "The challenger stressed that the possibility was not evidence, Unable to confirm when data sources and calculation methods are missing‘Double the trend’. ",
+            "Both parties ultimately recognized the verifiability of the expression, However, the evidence is not sufficient at this time. "
+          ],
+          "summary": "Because of its high reliance on statistical calibre and trend extrapolation methods, the statement is based on the following:, The available material does not provide a key data source or basis for calculation, The verdict should ultimately be regarded as questionable. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.23
+          }
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.42,
+            "supporting_evidence": [
+              "The statement has a clear and verifiable context: The presenter is Donald Trump, The occasion was marked as ABC<This Week>Interview. Such television interviews are usually conducted through video or text programmes, It can be used to check whether it actually makes the statement. ",
+              "2015 Around the year, The United States Department of Veterans Affairs, especially Phoenix VA The queue scandal of the medical system has provoked widespread criticism, And John McCain Permanent Representative of Arizona, The proponents could thus consider Trump critical of its failure to effectively address the issue of veterans ' services. ",
+              "‘has done nothing to help the vets’It could be an exaggeration in political rhetoric, If you press‘Not enough help is produced’Not literally‘There was no action at all’Understood, VA The long-standing problems of the system and the grievances of some veterans can provide some context for this statement. "
+            ],
+            "limitations": [
+              "‘done nothing’It's an absolute expression. The Veterans Service system alone is problematic, I can't prove it McCain No action has been taken to help the veterans. ",
+              "John McCain Has participated in or supported legislation and supervision related to veterans ' affairs, This would weaken the literal truth of the statement. ",
+              "The evidence is now more supportive‘Trump could have said that’And‘He has a critical profile’, But it is not enough‘McCain Nothing actually happened’. "
+            ],
+            "argument": "From a supportive perspective, The information is in source, More specific in terms of figures and occasions, and 2015 Around the year VA The scandal and the service of veterans were indeed criticisms of Trump McCain A realistic context is provided. therefore, That's the way it is‘Trump in ABC Political criticisms are made in the programme’There's a certain credibility. But if the facts are judged strictly, ‘John McCain Nothing to help the veterans’Too absolute, The available supporting evidence only supports suspicion, not authenticity. "
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.88,
+            "challenging_evidence": [
+              "‘done nothing’It's an absolute expression, It's easy to be overturned by a counter-case. John·McCain has long been a senator and has been involved in many cases with veterans, Legislation relating to treatment of military personnel and military medical care. ",
+              "McCain is in 2014 Year with Senator Bernie·Sanders et al. promoted and supported<Veterans Access, Choice, and Accountability Act>, The bill is intended to respond to the medical waiting scandal at the Department of Veterans Affairs, Expanding the veterans in Africa VA The choice of institutions for medical treatment has increased VA Accountability. ",
+              "McCain himself is a Vietnam war veterans and prisoners of war, The country has long had influence in military and defence matters in the National Assembly. Even if some of its votes or policy positions could be criticized, Nor can it be reasonably generalized‘Nothing for the veterans’. ",
+              "This statement does not limit the time frame, Policy area or measurement, For example, a specific bill, Some Congress, Arizona Veterans, Or all American veterans, The formulation is therefore vague and offensive. "
+            ],
+            "counterarguments": [
+              "Supporters may say McCain has opposed some of the Veterans Welfare Expansion Bills, But opposing some of the bills is not equal‘Nothing’. The legislative record shows that he has also supported and participated in other measures related to veterans. ",
+              "Supporters may emphasize the persistence of the issue of the Department of Veterans Affairs, But the fact that the systemic issues have not been resolved once and for all does not prove that a particular member of Parliament is completely uncontributed. ",
+              "If the supporter puts it on‘help the vets’It is understood as achieving policy effects endorsed by Trump, It's just a subjective evaluation, Can't support it literally‘done nothing’. "
+            ],
+            "argument": "The Trump phrase uses extremely absolute political offensive language. There is participation in McCain's parliamentary record, (c) The fact that legislation relating to veterans is supported or promoted, Especially 2014 year VA (c) The reform of the bill on medical options for veterans. therefore, Say it‘Nothing to help the veterans’It is not true. More precisely, Some of McCain's positions on war veterans' policies can be disputed or criticized, But the statement is exaggeration and misleading. "
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.74,
+            "accepted_points": [
+              "The most valuable point of view was to note‘done nothing’is an absolute expression, There is only one clear reverse, It'll seriously weaken its literal authenticity. ",
+              "John McCain Participation and support 2014 year<Veterans Access, Choice, and Accountability Act>This is more rebuttal, Because the bill is directed at the people VA Medical attention is being given to the scandal and to the medical treatment of veterans. ",
+              "The other party ' s argument lacks a time frame, Criticism of policy areas and measurement criteria is established. This ambiguity makes it more like a political attack, Instead of a factual statement that can be accurately verified. "
+            ],
+            "rebuttal_points": [
+              "The other side about McCain It is the identity of veterans and prisoners of war, It enhances the credibility of its public image, But identity itself does not prove directly that its policy does help veterans. What is really powerful is the specific legislative record. ",
+              "The counter-examples cited by the other side are sufficient to weaken the literal‘Nothing’, But it cannot be entirely excluded that Trump may be critical in a particular context McCain Arizona has not been adequately resolved VA The problem has not met the criteria for assistance that it considers effective. ",
+              "Supporters previously emphasized that: VA Systemic problems persist, It still shows that Trump's criticism has a real context. But this only supports its political criticism, Can't support it‘McCain In fact, no veterans have been helped’The absolute conclusion. "
+            ],
+            "final_argument": "Read each other's arguments, Supporters should recognize that: If you judge this information as if Trump had been there ABC<This Week>It is similarly political, There is still a certain context in which to verify and to be credible. But if you judge what it is, That's it‘John McCain has done nothing to help the vets’, The other side put it up 2014 The legislation on the reform of the health care of the year's veterans is a sufficient counter-legislation to overturn the absolute assertion on the ground. therefore, The amended judgement should be false: This statement may reflect political attacks or exaggerated criticism by Trump, But this cannot be a factual statement. "
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.86,
+            "accepted_points": [
+              "The most valuable point of view of the other is that: The statement does have specific origins and context, That's Trump ABC<This Week>McCain was criticized in the comments, A distinction is therefore needed‘Trump said that’and‘Whether the truth of the sentence is true or not’. ",
+              "The other side pointed out 2015 Around the year VA The health system is particularly in Phoenix VA The scandal provided the political context for Trump to criticize McCain, This helps to understand why the statement is being made. ",
+              "The other side admits‘done nothing’It's an absolute expression, And McCain has been involved in or has supported Veterans-related legislation, This is largely in line with the core judgement of the challenger. "
+            ],
+            "rebuttal_points": [
+              "The source can only support it‘Trump may have made that statement’, Can't support it‘McCain has not actually helped the veterans’. The core of the verification is the factual assertion, Not just check if someone has said it. ",
+              "VA There are serious problems with the system, The Phoenix scandal took place in Arizona, represented by McCain, It only shows that McCain may be criticized for poor oversight or for being ineffective, Can't roll him‘Nothing’. ",
+              "Will‘has done nothing’Explain‘Not enough help is produced’It's for Trump to weaken the original. If you judge it literally, This statement was directly undermined by McCain ' s record of involvement in legislation and reform efforts related to veterans. ",
+              "Political rhetoric can explain the sources of exaggeration, But the absolute truth cannot be made to be true. In fact verification, Exaggeration and rebuttable expression should be judged false or misleading, Not just because there's a critical background. "
+            ],
+            "final_argument": "Read the arguments of the proponents, I accept that the statement has a real political context, and VA Systemic problems provide the context for Trump ' s attack on McCain. But these only indicate that there is a reason for criticism, Not enough to prove McCain‘Nothing to help the veterans’. McCain has been permanently involved in the military, Defence and Veterans Affairs, In particular, it has been supported and promoted 2014 year VA (c) The reform of the bill on medical options for veterans, This is already a counter-offensive. The core issue of this statement is its use‘done nothing’This absolute assertion, Exaggerate the controversial policy effectiveness or lack of oversight as total inaction, The amendments were therefore still judged false, But it is admitted to be a false or misleading expression in a context of political exaggeration, It's not an inexplicable fabrication. "
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.84,
+          "pro_strength": "The proponents have finally largely acknowledged that the statement is difficult to establish in terms of its factual content, The stronger point is to point out that Trump is politically speaking, and VA Systemic issues provide the context for criticism of McCain. But these only explain the source of the statements, I can't prove it‘Nothing’This absolute assertion is true. ",
+          "con_strength": "The challenging party has a strong case, Hold on‘done nothing’The absolute nature of the event, And to introduce McCain's involvement in or support of Veterans-related legislation, Especially 2014 The Veterans ' Medical Reform Act is a clear counter-offensive, That's enough to overturn the truth. ",
+          "key_reasons": [
+            "The core of the verification is not whether or not Trump has said that, It's just that‘John McCain has done nothing to help the vets’This fact is to be asserted whether it is valid. ",
+            "‘done nothing’It is an extreme absolute expression, As long as McCain has any substantive Veterans-related legislation, Monitoring or policy action, That statement is difficult to make. ",
+            "McCain has been involved in or supported the Veterans Medical Reform related bill, Especially 2014 year<Veterans Access, Choice, and Accountability Act>, It is a direct counter-offence. ",
+            "VA There are persistent problems with the system, Phoenix VA The scandal took place in Arizona, Criticisms about McCain's effectiveness or poor oversight could be supported, But he can't be introduced without helping the veterans at all. ",
+            "Political exaggeration or campaign attacks cannot translate an accusatory assertion of the truth that has been reversed. "
+          ],
+          "debate_highlights": [
+            "The main difference between the parties was whether the Trump statement should be understood as a strict factual assertion, It's also an exaggerated criticism in political rhetoric. ",
+            "Supporters stressed that the rhetoric was realistic and critical, The challenger stressed that background was not a substitute for evidence. ",
+            "Both sides eventually accepted the presence of veterans-related actions in McCain, therefore‘Nothing’The literal version of the story is not valid. "
+          ],
+          "summary": "The statement has a political attack profile, But McCain does have a record of legislation and policy actions related to veterans, Enough to overturn‘Nothing’The absolute assertion, The sentence was therefore false. ",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.6,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ],
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "judgment": "True",
+          "confidence": 0.86,
+          "reasoning": "This is consistent with the actual engineering cycle. The US-Mer border is about a long way away 2000 Miles, The construction of the border fence has also been under way for many years. If a large-scale physical wall is built or expanded, It also involves planning design, Appropriation, Land expropriation, Environmental review, Procedures such as bidding for construction, It is not usually possible to do so in the short term. therefore‘It takes years’It's a credible judgement. "
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "single_model",
+        "result": {
+          "judgment": "True",
+          "confidence": 0.78,
+          "reasoning": "This statement was in line with the public lay-offs in the enterprise in Wisconsin at the time/Data on plant closure notifications are generally consistent: Based on the number of redundancy notices that were published in the previous months, It is true that the year is close or likely to be about twice the previous year. But, Such data are usually based on WARN Waiting for mass layoffs, It is not equivalent to all actual layoffs, and‘on pace’It is extrapolated by current trends, The formulation is therefore somewhat simplified. The overall judgement is essentially true. "
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "single_model",
+        "result": {
+          "judgment": "False",
+          "confidence": 0.9,
+          "reasoning": "This is not consistent with public records. John·McCain has been involved in legislation and policy work related to veterans for a long time, Including support, The group co-sponsored or promoted several initiatives involving veterans ' medical care, Welfare, (c) The bill on reform of the Ministry of Education and Veterans ' Affairs. Although the outside world could argue whether its position was sufficient, Whether there have been any objections to the proposals of some veterans, But say him‘Nothing to help the veterans’It's an absolute expression, It is clearly not true. "
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ],
+    "majority_vote": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "True",
+            "confidence": 0.85,
+            "reasoning": "That statement was consistent with reality. The US-Mer border is about a long way away 2000 Miles, Planning is involved in the construction of successive or large-scale border walls, Appropriation, Environmental review, Landing, (c) Topography construction and legal proceedings, etc. The construction of the border fence by the United States has also taken years, Called therefore‘The construction of the United States-Morco border wall will take years to build’It is reasonable and well founded. "
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.86,
+            "reasoning": "This statement is consistent with the known facts: The construction of the United States-Memorical Border Wall or the large-scale border separation facility involves design, Appropriation, Landing, Environmental review, Litigation, The bidding and construction components. United States earlier based<Law on the Security fence>The construction of hundreds of miles of border fences has also taken years. therefore‘The construction of the United States-Memorian border wall will indeed take years’This statement is essentially true. "
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.86,
+            "reasoning": "That statement was consistent with reality. The US-Mer border is about a long way away 2000 Miles, Even if only part of the border wall is built or replaced, Planning is also involved, Appropriation, Landing, Environmental review, Litigation and construction, The historical construction of the border fence has also continued for many years. Called therefore‘The construction of the United States-Memorical border wall will take years’Overall real. "
+          }
+        ],
+        "final_judgment": "True",
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "Uncertain",
+            "confidence": 0.67,
+            "reasoning": "This statement is based largely on linear extrapolation of data by redundancy to the time of presentation, If you're going to do it at that speed, The number of layoffs in Wisconsin throughout the year may indeed be close to or double the number of staff in the previous year. But this kind‘on pace’Projections depend on mid-year data, Retrenchment notices are not equivalent to all actual layoffs across the state, And the cuts are not evenly distributed in a year, It cannot therefore be assumed that the year will be doubled. The statement is supported by data, However, the presentation is more predictable and simplified. "
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.78,
+            "reasoning": "This statement was in line with the official lay-off in Wisconsin at the time/Data on large-scale staff reductions are generally consistent: I will be taking the floor, The number of affected posts advertised during the year is converted throughout the year, It is true that it is close to or double the number of layoffs in the previous year. But, Such data are based mainly on the following data: WARN Retrenchment notice, All layoffs cannot be covered, It doesn't mean that the final results will double over the year, There is therefore a certain caliber and time-point limit. "
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.78,
+            "reasoning": "This statement was in line with the official lay-off in Wisconsin at the time/Data on large-scale staff reductions are generally consistent. Calculated by the number of persons affected as reported in the year up to the time of presentation, The number of layoffs throughout the year was indeed close to or more than twice that of the previous year. But, Such data are mainly statistics on the large-scale layoffs reported by the law, It is not equivalent to all actual layoffs across the state, There is therefore a certain calibre limit to the presentation. "
+          }
+        ],
+        "final_judgment": "True",
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "False",
+            "confidence": 0.95,
+            "reasoning": "John·McCain has been involved in legislation and supervision of veterans on a permanent basis, This includes promoting medical treatment for veterans, Welfare, Prisoners of war/The issue of missing military personnel, There have also been several bills involving veterans supported or involved. Its policy stance or effectiveness could be criticized, But say him‘Nothing to help the veterans’It is clearly inconsistent with the public record, It's an exaggeration and a false statement. "
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.92,
+            "reasoning": "That's the word for John·McCain's work on veterans is summarized as follows‘Nothing’, Unsatisfactory with public records. McCain has long been a senator, I've been involved in veterans' affairs, Legislation relating to defence and military welfare, And in the prisoners, Veterans medical, There is a clear history of issues such as the treatment of military personnel. Although he was criticized for certain veterans ' policies or for voting, but‘No help to the veterans at all’It's a clear exaggeration, So it's a lie. "
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.9,
+            "reasoning": "This statement is not in conformity with the facts. John·McCain has been involved in veterans-related matters for a long time, Many of the cases involving veterans have been supported or promoted, Welfare and accountability legislation, This includes reform of the Department of Veterans Affairs, Improved medical services and supervision of welfare issues for veterans. While outsiders may argue whether their policies are effective or sufficient, they may be able to argue that the policy is not sufficient, But call it‘Nothing to help the veterans’It is a clear exaggeration and inaccurate statement. "
+          }
+        ],
+        "final_judgment": "False",
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      }
+    ]
+  },
+  "metrics": {
+    "debate": {
+      "total": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1": 0.2222222222222222
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 1,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "asymmetric_debate": {
+      "total": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1": 0.2222222222222222
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 1,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "single": {
+      "total": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "per_class": {
+        "True": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.4444444444444444
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 1,
+          "False": 1,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "majority_vote": {
+      "total": 3,
+      "correct": 2,
+      "accuracy": 0.6666666666666666,
+      "per_class": {
+        "True": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.5,
+        "recall": 0.5,
+        "f1": 0.4444444444444444
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 1,
+          "False": 1,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

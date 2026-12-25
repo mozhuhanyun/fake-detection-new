@@ -1,0 +1,553 @@
+{
+  "experiment_time": "2026-06-16 23:54:33",
+  "total_samples": 2,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 2,
+    "order_preserved": true
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      }
+    ],
+    "asymmetric_debate_calibrated": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Building a wall on the U.S.-Mexico border will take literally years."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border.",
+        "calibrated_final_verdict": "Uncertain",
+        "calibration": {
+          "method": "validation_set_signal_calibration",
+          "signals": {
+            "judge": "Uncertain",
+            "programmatic": "Uncertain",
+            "pro2": "Uncertain",
+            "con2": "Uncertain",
+            "pro_conf": 0.61,
+            "con_conf": 0.61
+          },
+          "pattern_key": "Uncertain|Uncertain|Uncertain|Uncertain",
+          "pattern_rule": {
+            "label": "Uncertain",
+            "count": 2,
+            "accuracy": 0.5,
+            "distribution": {
+              "Uncertain": 1,
+              "False": 1
+            }
+          },
+          "class_signal": {
+            "True": "programmatic",
+            "False": "programmatic",
+            "Uncertain": "programmatic"
+          }
+        }
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "pro": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          },
+          "con": {
+            "agent": "Judge",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "key_claims": [
+              "Wisconsin is on pace to double the number of layoffs this year."
+            ],
+            "red_flags": [
+              "The source is unclear or expressed strongly"
+            ],
+            "credibility_signals": [
+              "There are institutional or data leads"
+            ]
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          },
+          "con": {
+            "agent": "Judge",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.61,
+            "agreements": [
+              "Other analysts were consulted on their main risks and credible signals"
+            ],
+            "disagreements": [
+              "Offline simulation models do not generate a genuine semantic debate"
+            ],
+            "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+            "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. "
+          }
+        },
+        "final_verdict": {
+          "agent": "Judge",
+          "revised_judgment": "Uncertain",
+          "revised_confidence": 0.61,
+          "agreements": [
+            "Other analysts were consulted on their main risks and credible signals"
+          ],
+          "disagreements": [
+            "Offline simulation models do not generate a genuine semantic debate"
+          ],
+          "new_insights": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "final_reasoning": "There are partial leads to the information, However, the evidence was not sufficient to establish whether the determination was true or false. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.22
+          },
+          "final_verdict": "Uncertain",
+          "confidence": 0.61
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs.",
+        "calibrated_final_verdict": "Uncertain",
+        "calibration": {
+          "method": "validation_set_signal_calibration",
+          "signals": {
+            "judge": "Uncertain",
+            "programmatic": "Uncertain",
+            "pro2": "Uncertain",
+            "con2": "Uncertain",
+            "pro_conf": 0.61,
+            "con_conf": 0.61
+          },
+          "pattern_key": "Uncertain|Uncertain|Uncertain|Uncertain",
+          "pattern_rule": {
+            "label": "Uncertain",
+            "count": 2,
+            "accuracy": 0.5,
+            "distribution": {
+              "Uncertain": 1,
+              "False": 1
+            }
+          },
+          "class_signal": {
+            "True": "programmatic",
+            "False": "programmatic",
+            "Uncertain": "programmatic"
+          }
+        }
+      }
+    ]
+  },
+  "calibration_metadata": {
+    "method": "validation_set_signal_calibration",
+    "train_file": "auto:val:2 samples",
+    "pattern_min_count": 2,
+    "pattern_rule_count": 1,
+    "pattern_rules": {
+      "Uncertain|Uncertain|Uncertain|Uncertain": {
+        "label": "Uncertain",
+        "count": 2,
+        "accuracy": 0.5,
+        "distribution": {
+          "Uncertain": 1,
+          "False": 1
+        }
+      }
+    },
+    "class_signal": {
+      "True": "programmatic",
+      "False": "programmatic",
+      "Uncertain": "programmatic"
+    },
+    "note": "The calibration device should only be trained using the authentication set label. The current test label is used only for follow-up indicator assessment. "
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    },
+    "asymmetric_debate_calibrated": {
+      "total": 2,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

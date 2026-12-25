@@ -1,0 +1,1596 @@
+{
+  "experiment_time": "2026-06-16 18:58:17",
+  "total_samples": 5,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "agent_skill_reports": {
+          "A": "{\n  \"agent_key\": \"A\",\n  \"mounted_skills\": [\n    \"Key fact extraction\",\n    \"Reference leads\",\n    \"Data validation\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Key fact extraction\",\n      \"description\": \"Draws the subject of the declaration, Number, Year and fact to be verified. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"key_claim_candidate\": \"Speaker: rick-perry Context: Radio interview Content: Building a wall on the U.S.-Mexico border will take literally years.\",\n        \"numbers_or_dates\": [],\n        \"years\": [],\n        \"possible_entities\": [\n          \"Radio\",\n          \"Building\",\n          \"Mexico\"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Reference leads\",\n      \"description\": \"Identify the original source, Authoritative sources, Weak sources and leads to quotes that need to be traced. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"source_cues\": [],\n        \"weak_source_cues\": [],\n        \"traceback_questions\": [\n          \"That sentence came from the original speech, Official documents or fact-check articles? \",\n          \"Whether the reference retains the time frame, Compare baseline and complete context? \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Data validation\",\n      \"description\": \"Check the numbers, Proportion, Amount, Year, Sample scope and statistical calibre risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"numbers_or_dates\": [],\n        \"comparison_terms\": [],\n        \"data_quality_warnings\": [\n          \"No significant digital caliber risk was identified. \"\n        ]\n      }\n    }\n  ]\n}",
+          "B": "{\n  \"agent_key\": \"B\",\n  \"mounted_skills\": [\n    \"Logical inference\",\n    \"Contradiction detection\",\n    \"Syllogistic reasoning\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Logical inference\",\n      \"description\": \"(c) Identification of the prerequisites of the statement, Types of conclusions and reasoning. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"claim\": \"Speaker: rick-perry Context: Radio interview Content: Building a wall on the U.S.-Mexico border will take literally years.\",\n        \"causal_terms\": [],\n        \"hedge_terms\": [],\n        \"deduction_prompt\": \"The statement is taken as a precondition, (c) The reasoning process and conclusions, To judge whether conclusions can be put forward by preconditions. \"\n      }\n    },\n    {\n      \"skill_name\": \"Contradiction detection\",\n      \"description\": \"Identification absolute, Timeline, Concept theft and comparison of baseline risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"absolute_terms\": [\n          \"all\",\n          \"literally\"\n        ],\n        \"comparison_terms\": [],\n        \"possible_logic_issues\": [\n          \"There is an absolute expression, An exception to the rule would need to be checked. \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Syllogistic reasoning\",\n      \"description\": \"With a big premise, Minor premise, Conclusions check whether key reasoning is valid. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"major_premise\": \"General rules need to be clear from declarations or common sense. \",\n        \"minor_premise\": \"The statement provides specific facts or cases. \",\n        \"conclusion\": \"Speaker: rick-perry Context: Radio interview Content: Building a wall on the U.S.-Mexico border will take literally years.\",\n        \"checklist\": [\n          \"Whether the conclusions go beyond what is warranted is supported? \",\n          \"Whether some facts are being applied to the overall conclusion? \",\n          \"Whether or not to confuse factual and value judgements? \"\n        ]\n      }\n    }\n  ]\n}",
+          "C": "{\n  \"agent_key\": \"C\",\n  \"mounted_skills\": [\n    \"Dissemination features\",\n    \"Source credibility scoring\",\n    \"Dissemination risk\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Dissemination features\",\n      \"description\": \"Extract emotional mobilization, Fear appeal, Title Party and transmission of proliferation features. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"emotional_terms\": [],\n        \"share_or_viral_terms\": []\n      }\n    },\n    {\n      \"skill_name\": \"Source credibility scoring\",\n      \"description\": \"Depending on source clarity, The authority and traceability give a prima facie conclusion of the source ' s credibility. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"credibility_terms\": [],\n        \"weak_source_terms\": [],\n        \"source_credibility_level\": \"Moderate\",\n        \"score_0_to_4\": 2\n      }\n    },\n    {\n      \"skill_name\": \"Dissemination risk\",\n      \"description\": \"A combination of communication style and source leads is given 0-5 Risk score. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"risk_score_0_to_5\": 0,\n        \"interpretation\": \"The risk of transmission can only be used as an aid signal, does not independently establish veracity. \"\n      }\n    }\n  ]\n}"
+        },
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.45,
+            "skills_used": [
+              "Source retroactive planning",
+              "Documentation"
+            ],
+            "key_claims": [
+              "Rick Perry That was said in the radio interview",
+              "The project is a long-term project involving the United States-Memorian border wall"
+            ],
+            "evidence": "_Other Organiser, Program name and original recording",
+            "red_flags": [
+              "Source information is incomplete",
+              "Could not close temporary folder: %s"
+            ],
+            "credibility_signals": [
+              "There are no apparent data discrepancies in the presentation",
+              "The subject of the person is relevant"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.65,
+            "skills_used": [
+              "Logical inference",
+              "Contradiction detection"
+            ],
+            "logic_issues": [
+              "Lack of preconditions to support the work schedule",
+              "literally The expression is absolute"
+            ],
+            "logic_strengths": [
+              "There is no apparent contradiction",
+              "The conclusions are consistent with common sense possibilities"
+            ],
+            "reasoning_chain": "The claim was self-serving but not substantiated",
+            "fallacies_detected": [
+              "Insufficient evidence"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "True",
+            "confidence": 0.68,
+            "skills_used": [
+              "Dissemination features",
+              "Source credibility scoring",
+              "Dissemination risk"
+            ],
+            "style_signals": [
+              "Expression restraint",
+              "There is no incitement to proliferation"
+            ],
+            "emotional_triggers": [],
+            "credibility_signals": [
+              "Speakers and venue are clear",
+              "The risk of transmission is low"
+            ],
+            "intent_analysis": "Reverse the facts, Risk is low"
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.55,
+            "agreements": [
+              "There is no apparent contradiction",
+              "The presentation and the topic were reasonably relevant"
+            ],
+            "disagreements": [
+              "The occasion clearly does not amount to source nuanced",
+              "The dissemination of low risk is not proven"
+            ],
+            "new_insights": "Common sense supports the possibility",
+            "final_reasoning": "The absence of original sources remains difficult to identify"
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "agreements": [
+              "Source information is incomplete",
+              "There is no apparent contradiction within the narrative"
+            ],
+            "disagreements": [
+              "Low risk of transmission cannot be proved"
+            ],
+            "new_insights": "The context and original source are still missing",
+            "final_reasoning": "Self-confident but insufficient evidence chain"
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.62,
+            "agreements": [
+              "Source information is incomplete",
+              "The text does not clearly incite"
+            ],
+            "disagreements": [
+              "Low risk of transmission is not sufficient to be authenticated"
+            ],
+            "new_insights": "There is a lack of date programmes and original context",
+            "final_reasoning": "The style is credible but the facts are not sufficiently substantiated"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.6,
+          "key_reasons": [
+            "The evidence chain was considered inadequate by all three parties",
+            "The expression is self-serving but lacks original origin"
+          ],
+          "consensus_points": [
+            "Source information is incomplete",
+            "Low risk is not real"
+          ],
+          "debate_highlights": [
+            "Credible styles coexist with lack of evidence",
+            "There is no strong evidence to support truth or falsehood"
+          ],
+          "summary": "The lack of date programmes and original context, Keep the doubt",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.77
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "agent_skill_reports": {
+          "A": "{\n  \"agent_key\": \"A\",\n  \"mounted_skills\": [\n    \"Key fact extraction\",\n    \"Reference leads\",\n    \"Data validation\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Key fact extraction\",\n      \"description\": \"Draws the subject of the declaration, Number, Year and fact to be verified. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"key_claim_candidate\": \"Speaker: katrina-shankland Context: a news conference Content: Wisconsin is on pace to double the number of layoffs this year.\",\n        \"numbers_or_dates\": [],\n        \"years\": [],\n        \"possible_entities\": [\n          \"Wisconsin\"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Reference leads\",\n      \"description\": \"Identify the original source, Authoritative sources, Weak sources and leads to quotes that need to be traced. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"source_cues\": [],\n        \"weak_source_cues\": [],\n        \"traceback_questions\": [\n          \"That sentence came from the original speech, Official documents or fact-check articles? \",\n          \"Whether the reference retains the time frame, Compare baseline and complete context? \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Data validation\",\n      \"description\": \"Check the numbers, Proportion, Amount, Year, Sample scope and statistical calibre risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"numbers_or_dates\": [],\n        \"comparison_terms\": [\n          \"double\"\n        ],\n        \"data_quality_warnings\": [\n          \"contains a comparison or a proportional expression, Comparison benchmarks need to be checked. \"\n        ]\n      }\n    }\n  ]\n}",
+          "B": "{\n  \"agent_key\": \"B\",\n  \"mounted_skills\": [\n    \"Logical inference\",\n    \"Contradiction detection\",\n    \"Syllogistic reasoning\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Logical inference\",\n      \"description\": \"(c) Identification of the prerequisites of the statement, Types of conclusions and reasoning. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"claim\": \"Speaker: katrina-shankland Context: a news conference Content: Wisconsin is on pace to double the number of layoffs this year.\",\n        \"causal_terms\": [],\n        \"hedge_terms\": [],\n        \"deduction_prompt\": \"The statement is taken as a precondition, (c) The reasoning process and conclusions, To judge whether conclusions can be put forward by preconditions. \"\n      }\n    },\n    {\n      \"skill_name\": \"Contradiction detection\",\n      \"description\": \"Identification absolute, Timeline, Concept theft and comparison of baseline risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"absolute_terms\": [],\n        \"comparison_terms\": [\n          \"double\"\n        ],\n        \"possible_logic_issues\": [\n          \"There is a comparative expression, The comparison baseline and time window need to be checked. \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Syllogistic reasoning\",\n      \"description\": \"With a big premise, Minor premise, Conclusions check whether key reasoning is valid. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"major_premise\": \"General rules need to be clear from declarations or common sense. \",\n        \"minor_premise\": \"The statement provides specific facts or cases. \",\n        \"conclusion\": \"Speaker: katrina-shankland Context: a news conference Content: Wisconsin is on pace to double the number of layoffs this year.\",\n        \"checklist\": [\n          \"Whether the conclusions go beyond what is warranted is supported? \",\n          \"Whether some facts are being applied to the overall conclusion? \",\n          \"Whether or not to confuse factual and value judgements? \"\n        ]\n      }\n    }\n  ]\n}",
+          "C": "{\n  \"agent_key\": \"C\",\n  \"mounted_skills\": [\n    \"Dissemination features\",\n    \"Source credibility scoring\",\n    \"Dissemination risk\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Dissemination features\",\n      \"description\": \"Extract emotional mobilization, Fear appeal, Title Party and transmission of proliferation features. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"emotional_terms\": [],\n        \"share_or_viral_terms\": []\n      }\n    },\n    {\n      \"skill_name\": \"Source credibility scoring\",\n      \"description\": \"Depending on source clarity, The authority and traceability give a prima facie conclusion of the source ' s credibility. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"credibility_terms\": [],\n        \"weak_source_terms\": [],\n        \"source_credibility_level\": \"Moderate\",\n        \"score_0_to_4\": 2\n      }\n    },\n    {\n      \"skill_name\": \"Dissemination risk\",\n      \"description\": \"A combination of communication style and source leads is given 0-5 Risk score. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"risk_score_0_to_5\": 0,\n        \"interpretation\": \"The risk of transmission can only be used as an aid signal, does not independently establish veracity. \"\n      }\n    }\n  ]\n}"
+        },
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "skills_used": [
+              "Source retroactive planning",
+              "Documentation",
+              "Data validation"
+            ],
+            "key_claims": [
+              "The number of reductions in the state of Weizhou will double",
+              "The statement comes from a press conference"
+            ],
+            "evidence": "Missing year, Benchmarks and original sources",
+            "red_flags": [
+              "No specific time frame",
+              "No reductions in the calibre of the staff are indicated"
+            ],
+            "credibility_signals": [
+              "The spokesperson is retroactive",
+              "Official redundancies are available for notification"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "skills_used": [
+              "Logical inference",
+              "Contradiction detection",
+              "Syllogistic reasoning"
+            ],
+            "logic_issues": [
+              "The comparison benchmark is not clear",
+              "Lack of data prerequisites"
+            ],
+            "logic_strengths": [
+              "There is no inherent contradiction in the formulation",
+              "It is a statistically supported forecast"
+            ],
+            "reasoning_chain": "Need to clarify baseline versus current data support. ",
+            "fallacies_detected": [
+              "Insufficient evidence"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "skills_used": [
+              "Dissemination features",
+              "Source credibility scoring",
+              "Dissemination risk"
+            ],
+            "style_signals": [
+              "Expression restraint",
+              "Lack of data calibre"
+            ],
+            "emotional_triggers": [
+              "No apparent incitement",
+              "No rush to spread"
+            ],
+            "credibility_signals": [
+              "Speakers and venue are clear",
+              "The source is credible"
+            ],
+            "intent_analysis": "Political statements are required for data verification"
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.64,
+            "agreements": [
+              "The comparison benchmark is not clear",
+              "Political statements are required to be verified"
+            ],
+            "disagreements": [
+              "There is no sufficient evidence to justify a revision or a false conviction"
+            ],
+            "new_insights": "The expression is not easy but still lacks a data caliber",
+            "final_reasoning": "The original version and the data on the layoffs in the state of Weizhou need to be checked"
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.64,
+            "agreements": [
+              "Lack of years and benchmarks",
+              "Statistical calibre to be checked"
+            ],
+            "disagreements": [
+              "There is insufficient evidence to justify a revision or a false conviction"
+            ],
+            "new_insights": "Source is retroactive but not available",
+            "final_reasoning": "Logic is self-serving, but the evidence chain is inadequate"
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.64,
+            "agreements": [
+              "Missing year, Benchmarks and statistical calibres",
+              "The formulation is not clearly incited but subject to verification"
+            ],
+            "disagreements": [
+              "There are no sufficient grounds for a revision of the sentence"
+            ],
+            "new_insights": "Data on official redundancies are checked",
+            "final_reasoning": "Source is medium, Key data missing"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.64,
+          "key_reasons": [
+            "All three parties considered that the evidence was insufficient",
+            "Year, The basis and calibre are unclear"
+          ],
+          "consensus_points": [
+            "There is a need to check official redundancies",
+            "There is no sufficient evidence to establish a conviction or a false statement"
+          ],
+          "debate_highlights": [
+            "The differences are small, Both support suspicion",
+            "The results of the aggregation are consistent with the analysis"
+          ],
+          "summary": "Key data missing, The verdict is still open",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.92
+          }
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "agent_skill_reports": {
+          "A": "{\n  \"agent_key\": \"A\",\n  \"mounted_skills\": [\n    \"Key fact extraction\",\n    \"Reference leads\",\n    \"Data validation\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Key fact extraction\",\n      \"description\": \"Draws the subject of the declaration, Number, Year and fact to be verified. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"key_claim_candidate\": \"Speaker: donald-trump Context: comments on ABC's This Week. Content: Says John McCain has done nothing to help the vets.\",\n        \"numbers_or_dates\": [],\n        \"years\": [],\n        \"possible_entities\": [\n          \"ABC\",\n          \"This Week\",\n          \"Says John McCain\"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Reference leads\",\n      \"description\": \"Identify the original source, Authoritative sources, Weak sources and leads to quotes that need to be traced. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"source_cues\": [\n          \"says\"\n        ],\n        \"weak_source_cues\": [],\n        \"traceback_questions\": [\n          \"That sentence came from the original speech, Official documents or fact-check articles? \",\n          \"Whether the reference retains the time frame, Compare baseline and complete context? \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Data validation\",\n      \"description\": \"Check the numbers, Proportion, Amount, Year, Sample scope and statistical calibre risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"numbers_or_dates\": [],\n        \"comparison_terms\": [],\n        \"data_quality_warnings\": [\n          \"No significant digital caliber risk was identified. \"\n        ]\n      }\n    }\n  ]\n}",
+          "B": "{\n  \"agent_key\": \"B\",\n  \"mounted_skills\": [\n    \"Logical inference\",\n    \"Contradiction detection\",\n    \"Syllogistic reasoning\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Logical inference\",\n      \"description\": \"(c) Identification of the prerequisites of the statement, Types of conclusions and reasoning. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"claim\": \"Speaker: donald-trump Context: comments on ABC's This Week. Content: Says John McCain has done nothing to help the vets.\",\n        \"causal_terms\": [],\n        \"hedge_terms\": [],\n        \"deduction_prompt\": \"The statement is taken as a precondition, (c) The reasoning process and conclusions, To judge whether conclusions can be put forward by preconditions. \"\n      }\n    },\n    {\n      \"skill_name\": \"Contradiction detection\",\n      \"description\": \"Identification absolute, Timeline, Concept theft and comparison of baseline risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"absolute_terms\": [\n          \"nothing\"\n        ],\n        \"comparison_terms\": [],\n        \"possible_logic_issues\": [\n          \"There is an absolute expression, An exception to the rule would need to be checked. \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Syllogistic reasoning\",\n      \"description\": \"With a big premise, Minor premise, Conclusions check whether key reasoning is valid. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"major_premise\": \"General rules need to be clear from declarations or common sense. \",\n        \"minor_premise\": \"The statement provides specific facts or cases. \",\n        \"conclusion\": \"Speaker: donald-trump Context: comments on ABC's This Week. Content: Says John McCain has done nothing to help the vets.\",\n        \"checklist\": [\n          \"Whether the conclusions go beyond what is warranted is supported? \",\n          \"Whether some facts are being applied to the overall conclusion? \",\n          \"Whether or not to confuse factual and value judgements? \"\n        ]\n      }\n    }\n  ]\n}",
+          "C": "{\n  \"agent_key\": \"C\",\n  \"mounted_skills\": [\n    \"Dissemination features\",\n    \"Source credibility scoring\",\n    \"Dissemination risk\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Dissemination features\",\n      \"description\": \"Extract emotional mobilization, Fear appeal, Title Party and transmission of proliferation features. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"emotional_terms\": [],\n        \"share_or_viral_terms\": []\n      }\n    },\n    {\n      \"skill_name\": \"Source credibility scoring\",\n      \"description\": \"Depending on source clarity, The authority and traceability give a prima facie conclusion of the source ' s credibility. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"credibility_terms\": [],\n        \"weak_source_terms\": [],\n        \"source_credibility_level\": \"Moderate\",\n        \"score_0_to_4\": 2\n      }\n    },\n    {\n      \"skill_name\": \"Dissemination risk\",\n      \"description\": \"A combination of communication style and source leads is given 0-5 Risk score. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"risk_score_0_to_5\": 0,\n        \"interpretation\": \"The risk of transmission can only be used as an aid signal, does not independently establish veracity. \"\n      }\n    }\n  ]\n}"
+        },
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "False",
+            "confidence": 0.86,
+            "skills_used": [
+              "Source retroactive planning",
+              "Documentation",
+              "Data validation"
+            ],
+            "key_claims": [
+              "Trump says McCain didn't help the veterans",
+              "On occasion ABC<This Week>Comment"
+            ],
+            "evidence": "McCain has many Veterans Bills. ",
+            "red_flags": [
+              "‘nothing’Absolute expression",
+              ":: Ignore legislation and voting records"
+            ],
+            "credibility_signals": [
+              "The occasion can be traced back to the television interview",
+              "It can be verified by the Congressional records"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.72,
+            "skills_used": [
+              "Logical inference",
+              "Contradiction detection"
+            ],
+            "logic_issues": [
+              "There was no support for the categorical formulation",
+              "No specific evaluation criteria were given"
+            ],
+            "logic_strengths": [
+              "There is no direct contradiction within the expression",
+              "The addressees are more explicit"
+            ],
+            "reasoning_chain": "The absolute assertion is to be supported by evidence, There is insufficient information available",
+            "fallacies_detected": [
+              "It may be partial"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "False",
+            "confidence": 0.78,
+            "skills_used": [
+              "Dissemination features",
+              "Source credibility scoring",
+              "Dissemination risk"
+            ],
+            "style_signals": [
+              "Absolute negative formulation",
+              "Political attacks in the context"
+            ],
+            "emotional_triggers": [
+              "Demeaning counterparty contributions",
+              "# To provoke the camp against each other #"
+            ],
+            "credibility_signals": [
+              "The sources of the occasion are clearer",
+              "The risk signals are low"
+            ],
+            "intent_analysis": "More like campaign attacks, The facts are too strong"
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "Absolute presentation requires strict evidence",
+              "Political attacks have reduced credibility"
+            ],
+            "disagreements": [
+              "No doubt about the sentence. There are counter-protests"
+            ],
+            "new_insights": "A distinction needs to be made between evaluation and absolute factual assertions",
+            "final_reasoning": "McCain has a record of helping veterans"
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "(c) The risk of an absolute expression of consent",
+              "The record of recognition of legislation is rebuttable"
+            ],
+            "disagreements": [
+              "The dissemination intent cannot be granted separately"
+            ],
+            "new_insights": "The record of the bill constitutes a counter-offensive",
+            "final_reasoning": "There are reverses, There is absolutely no claim"
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.84,
+            "agreements": [
+              "The risk of an absolute expression of consent is high",
+              "The National Assembly records are verifiable"
+            ],
+            "disagreements": [
+              "The lack of clarity of the criteria is not the reason for this"
+            ],
+            "new_insights": "Factual verification provides a counter-proven trail",
+            "final_reasoning": "McCain has a record of legislation"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.84,
+          "key_reasons": [
+            "The three parties were given false and credible sentences",
+            "The records of veterans are counter-arguments"
+          ],
+          "consensus_points": [
+            "Absolute presentation requires strict evidence",
+            "The parliamentary record is verifiable"
+          ],
+          "debate_highlights": [
+            "The lack of clarity of the criteria is not sufficient to raise doubts",
+            "The counter-offensive is an absolute assertion"
+          ],
+          "summary": "McCain has a record of help to veterans, The claim is not valid",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 2.52,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "agent_skill_reports": {
+          "A": "{\n  \"agent_key\": \"A\",\n  \"mounted_skills\": [\n    \"Key fact extraction\",\n    \"Reference leads\",\n    \"Data validation\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Key fact extraction\",\n      \"description\": \"Draws the subject of the declaration, Number, Year and fact to be verified. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"key_claim_candidate\": \"Speaker: rob-cornilles Context: a radio show Content: Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.\",\n        \"numbers_or_dates\": [],\n        \"years\": [],\n        \"possible_entities\": [\n          \"Suzanne Bonamici\",\n          \"Medicare Advantage\"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Reference leads\",\n      \"description\": \"Identify the original source, Authoritative sources, Weak sources and leads to quotes that need to be traced. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"source_cues\": [],\n        \"weak_source_cues\": [],\n        \"traceback_questions\": [\n          \"That sentence came from the original speech, Official documents or fact-check articles? \",\n          \"Whether the reference retains the time frame, Compare baseline and complete context? \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Data validation\",\n      \"description\": \"Check the numbers, Proportion, Amount, Year, Sample scope and statistical calibre risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"numbers_or_dates\": [],\n        \"comparison_terms\": [],\n        \"data_quality_warnings\": [\n          \"No significant digital caliber risk was identified. \"\n        ]\n      }\n    }\n  ]\n}",
+          "B": "{\n  \"agent_key\": \"B\",\n  \"mounted_skills\": [\n    \"Logical inference\",\n    \"Contradiction detection\",\n    \"Syllogistic reasoning\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Logical inference\",\n      \"description\": \"(c) Identification of the prerequisites of the statement, Types of conclusions and reasoning. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"claim\": \"Speaker: rob-cornilles Context: a radio show Content: Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.\",\n        \"causal_terms\": [],\n        \"hedge_terms\": [],\n        \"deduction_prompt\": \"The statement is taken as a precondition, (c) The reasoning process and conclusions, To judge whether conclusions can be put forward by preconditions. \"\n      }\n    },\n    {\n      \"skill_name\": \"Contradiction detection\",\n      \"description\": \"Identification absolute, Timeline, Concept theft and comparison of baseline risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"absolute_terms\": [],\n        \"comparison_terms\": [],\n        \"possible_logic_issues\": [\n          \"No apparent formal contradictions were found, The determination needs to continue in the context of factual evidence. \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Syllogistic reasoning\",\n      \"description\": \"With a big premise, Minor premise, Conclusions check whether key reasoning is valid. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"major_premise\": \"General rules need to be clear from declarations or common sense. \",\n        \"minor_premise\": \"The statement provides specific facts or cases. \",\n        \"conclusion\": \"Speaker: rob-cornilles Context: a radio show Content: Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.\",\n        \"checklist\": [\n          \"Whether the conclusions go beyond what is warranted is supported? \",\n          \"Whether some facts are being applied to the overall conclusion? \",\n          \"Whether or not to confuse factual and value judgements? \"\n        ]\n      }\n    }\n  ]\n}",
+          "C": "{\n  \"agent_key\": \"C\",\n  \"mounted_skills\": [\n    \"Dissemination features\",\n    \"Source credibility scoring\",\n    \"Dissemination risk\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Dissemination features\",\n      \"description\": \"Extract emotional mobilization, Fear appeal, Title Party and transmission of proliferation features. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"emotional_terms\": [],\n        \"share_or_viral_terms\": []\n      }\n    },\n    {\n      \"skill_name\": \"Source credibility scoring\",\n      \"description\": \"Depending on source clarity, The authority and traceability give a prima facie conclusion of the source ' s credibility. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"credibility_terms\": [],\n        \"weak_source_terms\": [],\n        \"source_credibility_level\": \"Moderate\",\n        \"score_0_to_4\": 2\n      }\n    },\n    {\n      \"skill_name\": \"Dissemination risk\",\n      \"description\": \"A combination of communication style and source leads is given 0-5 Risk score. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"risk_score_0_to_5\": 0,\n        \"interpretation\": \"The risk of transmission can only be used as an aid signal, does not independently establish veracity. \"\n      }\n    }\n  ]\n}"
+        },
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "skills_used": [
+              "Documentation",
+              "Source retroactive planning"
+            ],
+            "key_claims": [
+              "Bonamici Support for a health insurance scheme",
+              "The plan will be reduced MA Old man chooses"
+            ],
+            "evidence": "Lack of original source and policy details. ",
+            "red_flags": [
+              "No dates and programme sources given",
+              "‘cut choice’is a predictive expression"
+            ],
+            "credibility_signals": [
+              "The people and projects are real",
+              "No apparent falsifications"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.65,
+            "skills_used": [
+              "Logical inference",
+              "Contradiction detection",
+              "Syllogistic reasoning"
+            ],
+            "logic_issues": [
+              "There is no evidence of the content of the plan",
+              "Support and consequences are not proven"
+            ],
+            "logic_strengths": [
+              "There are no apparent internal contradictions",
+              "(b) De-propriation"
+            ],
+            "reasoning_chain": "The conclusions need to be supported by facts, Text not given. ",
+            "fallacies_detected": [
+              "It may be a cause and consequence"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "skills_used": [
+              "Dissemination features",
+              "Source credibility scoring",
+              "Dissemination risk"
+            ],
+            "style_signals": [
+              "Political offensive formulation",
+              "The claim is lacking in detail"
+            ],
+            "emotional_triggers": [
+              "The policy is to be implemented in the future",
+              "Insinuation of impairment of rights"
+            ],
+            "credibility_signals": [
+              "Speakers and venue are clear",
+              "There is no catalyst for proliferation"
+            ],
+            "intent_analysis": "The campaign attack, The policy source needs to be verified"
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.62,
+            "agreements": [
+              "There is no evidence of the content of the plan",
+              "Political offensives require caution"
+            ],
+            "disagreements": [
+              "The date is still missing"
+            ],
+            "new_insights": "The causal chain and the motivation for transmission are weak evidence. ",
+            "final_reasoning": "No original source, There is no conclusive evidence. "
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "agreements": [
+              "There is a lack of policy sources and details",
+              "Predictability statements need to be supported by evidence"
+            ],
+            "disagreements": [
+              "There is no sufficient evidence to make a finding of truth or false"
+            ],
+            "new_insights": "The political defence context increases the risk of misdirection",
+            "final_reasoning": "There is no contradiction within, However, the argument is not sufficiently substantiated"
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.6,
+            "agreements": [
+              "Lack of policy provenance and detail",
+              "Causation has not been established"
+            ],
+            "disagreements": [
+              "There is no sufficient evidence to pass off"
+            ],
+            "new_insights": "The predictive consequences require additional verification",
+            "final_reasoning": "The source is limited and offensive, Keep the doubt"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.61,
+          "key_reasons": [
+            "Lack of policy provenance and original sources",
+            "The consequences have not been established"
+          ],
+          "consensus_points": [
+            "All three parties considered that the evidence was insufficient",
+            "No truth or falseness can be based on this"
+          ],
+          "debate_highlights": [
+            "Weighted votes were unanimous",
+            "The offensive context increases the risk of misleading"
+          ],
+          "summary": "Insufficient evidence available, Keep the doubt. ",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.8199999999999998
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "agent_skill_reports": {
+          "A": "{\n  \"agent_key\": \"A\",\n  \"mounted_skills\": [\n    \"Key fact extraction\",\n    \"Reference leads\",\n    \"Data validation\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Key fact extraction\",\n      \"description\": \"Draws the subject of the declaration, Number, Year and fact to be verified. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"key_claim_candidate\": \"Speaker: state-democratic-party-wisconsin Context: a web video Content: When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded ye...\",\n        \"numbers_or_dates\": [],\n        \"years\": [],\n        \"possible_entities\": [\n          \"When\",\n          \"Gov\",\n          \"Scott Walker\"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Reference leads\",\n      \"description\": \"Identify the original source, Authoritative sources, Weak sources and leads to quotes that need to be traced. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"source_cues\": [\n          \"report\"\n        ],\n        \"weak_source_cues\": [],\n        \"traceback_questions\": [\n          \"That sentence came from the original speech, Official documents or fact-check articles? \",\n          \"Whether the reference retains the time frame, Compare baseline and complete context? \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Data validation\",\n      \"description\": \"Check the numbers, Proportion, Amount, Year, Sample scope and statistical calibre risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"numbers_or_dates\": [],\n        \"comparison_terms\": [],\n        \"data_quality_warnings\": [\n          \"No significant digital caliber risk was identified. \"\n        ]\n      }\n    }\n  ]\n}",
+          "B": "{\n  \"agent_key\": \"B\",\n  \"mounted_skills\": [\n    \"Logical inference\",\n    \"Contradiction detection\",\n    \"Syllogistic reasoning\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Logical inference\",\n      \"description\": \"(c) Identification of the prerequisites of the statement, Types of conclusions and reasoning. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"claim\": \"Speaker: state-democratic-party-wisconsin Context: a web video Content: When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded ye...\",\n        \"causal_terms\": [],\n        \"hedge_terms\": [],\n        \"deduction_prompt\": \"The statement is taken as a precondition, (c) The reasoning process and conclusions, To judge whether conclusions can be put forward by preconditions. \"\n      }\n    },\n    {\n      \"skill_name\": \"Contradiction detection\",\n      \"description\": \"Identification absolute, Timeline, Concept theft and comparison of baseline risk. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"absolute_terms\": [],\n        \"comparison_terms\": [],\n        \"possible_logic_issues\": [\n          \"No apparent formal contradictions were found, The determination needs to continue in the context of factual evidence. \"\n        ]\n      }\n    },\n    {\n      \"skill_name\": \"Syllogistic reasoning\",\n      \"description\": \"With a big premise, Minor premise, Conclusions check whether key reasoning is valid. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"major_premise\": \"General rules need to be clear from declarations or common sense. \",\n        \"minor_premise\": \"The statement provides specific facts or cases. \",\n        \"conclusion\": \"Speaker: state-democratic-party-wisconsin Context: a web video Content: When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded ye...\",\n        \"checklist\": [\n          \"Whether the conclusions go beyond what is warranted is supported? \",\n          \"Whether some facts are being applied to the overall conclusion? \",\n          \"Whether or not to confuse factual and value judgements? \"\n        ]\n      }\n    }\n  ]\n}",
+          "C": "{\n  \"agent_key\": \"C\",\n  \"mounted_skills\": [\n    \"Dissemination features\",\n    \"Source credibility scoring\",\n    \"Dissemination risk\"\n  ],\n  \"skill_outputs\": [\n    {\n      \"skill_name\": \"Dissemination features\",\n      \"description\": \"Extract emotional mobilization, Fear appeal, Title Party and transmission of proliferation features. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"emotional_terms\": [\n          \"criminal\"\n        ],\n        \"share_or_viral_terms\": []\n      }\n    },\n    {\n      \"skill_name\": \"Source credibility scoring\",\n      \"description\": \"Depending on source clarity, The authority and traceability give a prima facie conclusion of the source ' s credibility. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"credibility_terms\": [\n          \"report\"\n        ],\n        \"weak_source_terms\": [],\n        \"source_credibility_level\": \"High/Moderate\",\n        \"score_0_to_4\": 3\n      }\n    },\n    {\n      \"skill_name\": \"Dissemination risk\",\n      \"description\": \"A combination of communication style and source leads is given 0-5 Risk score. \",\n      \"status\": \"ok\",\n      \"output\": {\n        \"risk_score_0_to_5\": 0,\n        \"interpretation\": \"The risk of transmission can only be used as an aid signal, does not independently establish veracity. \"\n      }\n    }\n  ]\n}"
+        },
+        "round1": {
+          "A": {
+            "agent": "Fact checker",
+            "judgment": "False",
+            "confidence": 0.78,
+            "skills_used": [
+              "Source retroactive planning",
+              "Documentation"
+            ],
+            "key_claims": [
+              "Walker was questioned about a criminal conspiracy",
+              "He noded his admission"
+            ],
+            "evidence": "The original context shows that it did not admit the allegation",
+            "red_flags": [
+              "Party video sources",
+              "The answer is complete with body action"
+            ],
+            "credibility_signals": [
+              "It goes back to the public video",
+              "It's about specific people and scenes"
+            ]
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "skills_used": [
+              "Logical inference",
+              "Contradiction detection",
+              "Syllogistic reasoning"
+            ],
+            "logic_issues": [
+              "Noding is dependent on context",
+              "Lack of complete question-and-answer evidence"
+            ],
+            "logic_strengths": [
+              "There is no apparent contradiction within the narrative",
+              "Proposing specific and verifiable"
+            ],
+            "reasoning_chain": "Logic is self-serving but insufficient evidence",
+            "fallacies_detected": [
+              "It could be out of context"
+            ]
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "judgment": "Uncertain",
+            "confidence": 0.58,
+            "skills_used": [
+              "Dissemination features",
+              "Source credibility scoring",
+              "Dissemination risk"
+            ],
+            "style_signals": [
+              "Party sources",
+              "Noding is interpreted as a guilty plea"
+            ],
+            "emotional_triggers": [
+              "criminal The term reinforces negative association"
+            ],
+            "credibility_signals": [
+              "The press was mentioned as asking questions",
+              "Sources are identifiable but have a position"
+            ],
+            "intent_analysis": "Suspected political attacks, The original video is verified"
+          }
+        },
+        "round2": {
+          "A": {
+            "agent": "Fact checker",
+            "revised_judgment": "False",
+            "revised_confidence": 0.76,
+            "agreements": [
+              "The nod is based on the whole context",
+              "Party videos risk breaking down"
+            ],
+            "disagreements": [
+              "The evidence is sufficient to outweigh the suspicion"
+            ],
+            "new_insights": "It is important to stress that physical action cannot be equated with recognition",
+            "final_reasoning": "The original context does not support the admission of the charges"
+          },
+          "B": {
+            "agent": "Logic analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.74,
+            "agreements": [
+              "The point of agreement requires a complete context",
+              "The risk of a disconnection of the identity party video"
+            ],
+            "disagreements": [
+              "Not exactly. There is evidence of a reverse context"
+            ],
+            "new_insights": "The nuance of the original context is a recognition",
+            "final_reasoning": "The movement of the body is equated with a denial"
+          },
+          "C": {
+            "agent": "Communication analyst",
+            "revised_judgment": "False",
+            "revised_confidence": 0.74,
+            "agreements": [
+              "The risk of a disconnection of the identity party video",
+              "The meaning of the nod depends on context"
+            ],
+            "disagreements": [
+              "No more questions, I've got proof of the situation"
+            ],
+            "new_insights": "The original context weakens the recognition",
+            "final_reasoning": "The answer is replaced by a body movement, Misdirectional"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.75,
+          "key_reasons": [
+            "The three parties were given false and credible sentences",
+            "The original context does not support the admission of the charges"
+          ],
+          "consensus_points": [
+            "The nod needs to be combined with the full context",
+            "Party videos risk breaking down"
+          ],
+          "debate_highlights": [
+            "From suspicion to background evidence",
+            "Physical movements cannot be recognized"
+          ],
+          "summary": "Noding is misread as recognition, The evidence is more counter-probably well-documented",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 2.24,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      }
+    ],
+    "asymmetric_debate": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.78,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Personality and context, Verifyable",
+              "The content is in line with common sense of border engineering"
+            ],
+            "limitations": [
+              "No interview date and original audio was provided",
+              "The wording still needs to be cross-checked word by word"
+            ],
+            "argument": "Specific and reasonable, No hard evidence"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.35,
+            "challenge_strength": "Weak",
+            "challenging_evidence": [
+              "‘Wall’The scope is unclear, The whole or partial variation is significant",
+              "(b) The period of time forecast, Lack of specific engineering calibre"
+            ],
+            "counterarguments": [
+              "If only some sections are built, It may not take years",
+              "‘literally years’It's a broad and hard to prove"
+            ],
+            "argument": "The expression is vague, It's hard to prove against"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.76,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The scope of the project affects the duration of the project",
+              "The original context still needs to be checked"
+            ],
+            "rebuttal_points": [
+              "No factual inconsistencies or counter-provements were presented",
+              "Broadness does not mean impostor"
+            ],
+            "final_argument": "That's reasonable, It's still true"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.42,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "The multi-year work schedule is in line with the common sense of large-scale border works",
+              "Specific improvements in the verifiability of persons and settings"
+            ],
+            "rebuttal_points": [
+              "Reasonableness does not mean that it did",
+              "The absence of interview dates and original audio remains critical"
+            ],
+            "final_argument": "The content is reasonable but the quotations are not substantiated"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.68,
+          "pro_strength": "Moderate, Common sense is in line with the context",
+          "con_strength": "Weak, Only the lack of original sources is noted",
+          "decision_rule_applied": "The weak challenge is not sufficient to overturn more reasonable support",
+          "key_reasons": [
+            "The multi-year work schedule is in line with common engineering knowledge",
+            "No clear counter-substantiation or contradiction"
+          ],
+          "debate_highlights": [
+            "Differences are both valid and empirical"
+          ],
+          "summary": "Support for greater coherence, The challenge is not conclusive",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.76,
+            "False": 0.0,
+            "Uncertain": 0.42
+          }
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.56,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The spokespersons and the venue are specific",
+              "Retrenchment trends are possible WARN Data validation"
+            ],
+            "limitations": [
+              "Could not close temporary folder: %s",
+              "No base year and data are given"
+            ],
+            "argument": "Specificity supports authenticity, Key data, however, are missing"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.45,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘on pace’It is usually extrapolated throughout the year with periodical data, Yes layoffs Seasonal fluctuations are high, It may exaggerate the trend. ",
+              "Not specified layoffs Caliber: WARN Announcements, (c) Applications for unemployment, (c) Retrenchment of employees or actual downsizing of employees of enterprises, The conclusions can vary widely. "
+            ],
+            "counterarguments": [
+              "Even now, the ratio is high, It's not like it's gonna double all year. ",
+              "If only a particular month or source is selected, It could be out of context. "
+            ],
+            "argument": "The calibre and the extrapolation are unclear, May be misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.55,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The lack of clarity could affect the conclusions",
+              "Extrapolation is uncertain throughout the year"
+            ],
+            "rebuttal_points": [
+              "No actual data discrepancies were raised",
+              "It is not enough to deny the veracity of the statement"
+            ],
+            "final_argument": "Specific verifiable but missing critical calibre"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.48,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "WARN Data may validate trends",
+              "The physical presence of persons has specifically increased the detectability"
+            ],
+            "rebuttal_points": [
+              "Verification is not equal to confirmation",
+              "Dates are still missing, (c) calibre and baseline data"
+            ],
+            "final_argument": "Key calibres are still missing, Extrapolation may be misleading"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.53,
+          "pro_strength": "Moderate: Direction is verifiable but data is missing",
+          "con_strength": "Moderate: Note the lack of calibre and benchmark",
+          "decision_rule_applied": "Key information is missing and both sides are close",
+          "key_reasons": [
+            "_Other Organiser, Caliber, Baseline data",
+            "There is uncertainty about extrapolation throughout the year"
+          ],
+          "debate_highlights": [
+            "WARN Trends differ from actual reductions",
+            "Verification is not equal to confirmation"
+          ],
+          "summary": "Insufficient evidence to establish truth or falsehood",
+          "programmatic_verdict": "Uncertain",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 0.0,
+            "Uncertain": 1.03
+          }
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "False",
+            "confidence": 0.78,
+            "support_strength": "Weak",
+            "supporting_evidence": [
+              "Presentations were made from official media interviews, Personal scenes are verifiable",
+              "It may point to dissatisfaction with the effectiveness of veterans' affairs"
+            ],
+            "limitations": [
+              "‘Nothing’Absolute expression",
+              "McCain has a record of war veterans-related legislation"
+            ],
+            "argument": "The absolute term is difficult to support"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.86,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "‘It doesn't help’Absolute expression",
+              "McCain is involved in several Veterans Bills"
+            ],
+            "counterarguments": [
+              "Criticism of its effectiveness does not amount to inaction",
+              "Individual votes cannot erase the entire record"
+            ],
+            "argument": "Absolute, It's clearly misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.87,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "Absolute formulation conflicts with legislative records",
+              "Effectiveness criticism is not tantamount to inaction"
+            ],
+            "rebuttal_points": [
+              "On a formal basis, I would like to support only those statements",
+              "The facts are not supported"
+            ],
+            "final_argument": "McCain has a connection, So it's not true"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.88,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Admit it‘Nothing’Absolute",
+              "Recognition of McCain's relevant legislative record"
+            ],
+            "rebuttal_points": [
+              "Interviews can verify that the impugned representative is true",
+              "Disgruntled results cannot be introduced without helping"
+            ],
+            "final_argument": "The absolute denial is in conflict with the curriculum vitae"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.88,
+          "pro_strength": "Strong: Recognition of the statement but indication of rebuttal of the curriculum vitae",
+          "con_strength": "Strong: Direct rebuttal of absolute expression",
+          "decision_rule_applied": "Mistakes are made by clear facts",
+          "key_reasons": [
+            "McCain has Veterans-related legislation",
+            "A dispute over effectiveness does not mean nothing"
+          ],
+          "debate_highlights": [
+            "Differences exist and are false"
+          ],
+          "summary": "Absolute denials clash with the record of fact",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.75,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.68,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The presentation scene and the person can be verified",
+              "The planned reduction of health care advantages was a matter of open policy controversy"
+            ],
+            "limitations": [
+              "No original programme verbatim records are available",
+              "‘cut choice’Predictable evaluation"
+            ],
+            "argument": "The specific policy context supports its true expression"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.55,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "No specific plan was specified, It is difficult to check their votes or pronouncements",
+              "‘cut choice’is a predictive expression, Exaggeration of influence"
+            ],
+            "counterarguments": [
+              "The adjustment of the SIP payment is not equivalent to a direct reduction option",
+              "Changes in the number of private schemes are influenced by market and regional factors"
+            ],
+            "argument": "The statement is too general, May be misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.62,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "No specific plan was specified to reduce the level of auditability",
+              "‘cut choice’With predictive evaluation"
+            ],
+            "rebuttal_points": [
+              "No clear factual evidence was provided",
+              "Payment adjustments may result in a reduction in the reasonable association option"
+            ],
+            "final_argument": "There is a policy context to support, We have insufficient evidence to refute it"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.57,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The characters and scenes have verifiable leads",
+              "The related policy controversy did exist"
+            ],
+            "rebuttal_points": [
+              "The policy controversy does not amount to the person supporting the plan",
+              "Undocumented reductions in the selection of older persons are clear"
+            ],
+            "final_argument": "The context is present but the key links are inadequate"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.58,
+          "pro_strength": "Moderate: There are policy linkages but not complete chains",
+          "con_strength": "Moderate: Key factual gaps identified",
+          "decision_rule_applied": "Evidence from both sides is close and key chains are missing",
+          "key_reasons": [
+            "No specific plan is specified",
+            "No confirmation of his support",
+            "The selection of reductions is a forecast evaluation"
+          ],
+          "debate_highlights": [
+            "Whether policy linkages can be rolled out and selected"
+          ],
+          "summary": "Context exists, But the key facts are not being kept true",
+          "programmatic_verdict": "True",
+          "weighted_scores": {
+            "True": 0.62,
+            "False": 0.0,
+            "Uncertain": 0.57
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.72,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "To the public video scene",
+              "It can be verified by the original image"
+            ],
+            "limitations": [
+              "Noding may be a matter of context",
+              "(c) Not equivalent to recognition of the offence"
+            ],
+            "argument": "Image actions are verifiable, There is no evidence against it"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.78,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "The complete context shows that he subsequently orally denied the charges",
+              "The nods can be a response to the question of hearing, (c) Non-specific admission of guilt"
+            ],
+            "counterarguments": [
+              "The supporters equate the physical movement with the answer‘Yes’",
+              "The clips ignore the subsequent denials"
+            ],
+            "argument": "A nod of claims of recognition, Breaking the rules"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.74,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "The whole story involves verbal denial",
+              "Noding does not necessarily lead to a guilty plea"
+            ],
+            "rebuttal_points": [
+              "It is still possible to verify if only the description of the action is provided",
+              "The time point of the action is confirmed by the original video"
+            ],
+            "final_argument": "The narrative denies the erosion‘Nod your head yes’"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.76,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Public video can verify the action exists",
+              "The other side acknowledged that nodding was ambiguous"
+            ],
+            "rebuttal_points": [
+              "The check-up action does not amount to an answer yes",
+              "The omission of verbal denials remains a trumped-up approach"
+            ],
+            "final_argument": "The nod was exaggerated as a confession, Still misled"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.78,
+          "pro_strength": "Moderate: Recognition of action as verifiable but insensitive",
+          "con_strength": "Strong: (c) To state that oral denials and misleading statements are made",
+          "decision_rule_applied": "(b) Dissectional or grossly misleading falsely made",
+          "key_reasons": [
+            "The whole story is a denial",
+            "Noding does not amount to an answer yes"
+          ],
+          "debate_highlights": [
+            "The description of the action differs from the interpretation of the meaning"
+          ],
+          "summary": "It is misleading to describe the ambiguity as consent",
+          "programmatic_verdict": "False",
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.5,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      }
+    ],
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "judgment": "True",
+          "confidence": 0.86,
+          "reasoning": "The statement is recorded in the report, The project is a reasonable one"
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "single_model",
+        "result": {
+          "judgment": "True",
+          "confidence": 0.82,
+          "reasoning": "Official redundancies notified data to support this trend"
+        },
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "single_model",
+        "result": {
+          "judgment": "False",
+          "confidence": 0.9,
+          "reasoning": "McCain has been a long-standing participant in and promotes several Veterans Bills"
+        },
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "method": "single_model",
+        "result": {
+          "judgment": "Uncertain",
+          "confidence": 0.58,
+          "reasoning": "That support is true, But the choice of influence is controversial"
+        },
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "method": "single_model",
+        "result": {
+          "judgment": "False",
+          "confidence": 0.86,
+          "reasoning": "Nod to react, Non-recognition of a violation"
+        },
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      }
+    ],
+    "majority_vote": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "True",
+            "confidence": 0.86,
+            "reasoning": "The statement is supported by relevant interview records"
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.86,
+            "reasoning": "Public records show Perry used to say this"
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.86,
+            "reasoning": "Planning for the border wall will take years"
+          }
+        ],
+        "final_judgment": "True",
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      },
+      {
+        "news_id": "11685.json",
+        "news_content": "Wisconsin is on pace to double the number of layoffs this year.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "True",
+            "confidence": 0.82,
+            "reasoning": "WARN The notification is shown almost double annually"
+          },
+          {
+            "judgment": "Uncertain",
+            "confidence": 0.55,
+            "reasoning": "The year and year need to be specified layoffs Statistical caliber"
+          },
+          {
+            "judgment": "True",
+            "confidence": 0.75,
+            "reasoning": "At the time WARN Data are about doubled over time"
+          }
+        ],
+        "final_judgment": "True",
+        "ground_truth": "False",
+        "justification": "She cited layoff notices received by the state. But those arent actual layoffs. In the time frame she cited the states added about 30,300 jobs."
+      },
+      {
+        "news_id": "11096.json",
+        "news_content": "Says John McCain has done nothing to help the vets.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "False",
+            "confidence": 0.92,
+            "reasoning": "McCain has been pushing for the Veterans Bill for a long time"
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.95,
+            "reasoning": "McCain has been involved in the Veterans Act for a long time"
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.9,
+            "reasoning": "McCain has many records of war veterans-related legislation"
+          }
+        ],
+        "final_judgment": "False",
+        "ground_truth": "False",
+        "justification": "Trump said that McCain \"has done nothing to help the vets. \"While many veterans groups have had their differences with McCain over the years over specific legislation and his general approach to veterans issues, thats not the same as saying hes done \"nothing\" for veterans. In fact, just within the past two years, McCain has sponsored and helped enact several major provisions to help veterans. He also devotes a significant portion of his office staff to offer veterans on casework."
+      },
+      {
+        "news_id": "5209.json",
+        "news_content": "Suzanne Bonamici supports a plan that will cut choice for Medicare Advantage seniors.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "False",
+            "confidence": 0.72,
+            "reasoning": "Payments cuts are not necessarily reduced options"
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.78,
+            "reasoning": "The health-care advantage scheme has not been directly reduced in terms of options"
+          },
+          {
+            "judgment": "Uncertain",
+            "confidence": 0.62,
+            "reasoning": "The impact of the health-care advantage plan is exaggerated and predictable"
+          }
+        ],
+        "final_judgment": "False",
+        "ground_truth": "Uncertain",
+        "justification": "But spending still goes up. In addition, many outside factors can affect the cost and range of benefits, making it impossible to know how Medicare Advantage might change. While the statement from Cornilles is partially accurate, it is taken out of context and ignores important details on a politically volatile subject."
+      },
+      {
+        "news_id": "9524.json",
+        "news_content": "When asked by a reporter whether hes at the center of a criminal scheme to violate campaign laws, Gov. Scott Walker nodded yes.",
+        "method": "majority_vote",
+        "individual_votes": [
+          {
+            "judgment": "False",
+            "confidence": 0.9,
+            "reasoning": "The problem is cut, The answer is in fact to the denial allegations"
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.86,
+            "reasoning": "Breaking the rules. The oral response was a denial"
+          },
+          {
+            "judgment": "False",
+            "confidence": 0.86,
+            "reasoning": "Nod to answer the questions, Non-recognition of charges"
+          }
+        ],
+        "final_judgment": "False",
+        "ground_truth": "False",
+        "justification": "Our rating A Democratic Party web video making the rounds on social media shows a grim-faced Gov. Scott Walker appearing to bob his head yes to a reporters question about whether he was at the center of a \"criminal scheme\" to evade campaign finance laws. In real life, the governor answered an emphatic \"no\" -- not surprising given hes been denying any wrongdoing since new documents were released in the John Doe investigation."
+      }
+    ]
+  },
+  "metrics": {
+    "debate": {
+      "total": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.4444444444444444,
+        "recall": 0.5555555555555555,
+        "f1": 0.43333333333333335
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 2,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    },
+    "asymmetric_debate": {
+      "total": 5,
+      "correct": 4,
+      "accuracy": 0.8,
+      "per_class": {
+        "True": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8888888888888888,
+        "f1": 0.8222222222222223
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 0,
+          "False": 2,
+          "Uncertain": 1
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    },
+    "single": {
+      "total": 5,
+      "correct": 4,
+      "accuracy": 0.8,
+      "per_class": {
+        "True": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        },
+        "False": {
+          "precision": 1.0,
+          "recall": 0.6666666666666666,
+          "f1": 0.8,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.8333333333333334,
+        "recall": 0.8888888888888888,
+        "f1": 0.8222222222222223
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 1,
+          "False": 2,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        }
+      }
+    },
+    "majority_vote": {
+      "total": 5,
+      "correct": 3,
+      "accuracy": 0.6,
+      "per_class": {
+        "True": {
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6666666666666666,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.6666666666666666,
+          "recall": 0.6666666666666666,
+          "f1": 0.6666666666666666,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.38888888888888884,
+        "recall": 0.5555555555555555,
+        "f1": 0.4444444444444444
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 1,
+          "False": 2,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 1,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

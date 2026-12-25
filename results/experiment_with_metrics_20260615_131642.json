@@ -1,0 +1,76 @@
+{
+  "experiment_time": "2026-06-15 13:16:33",
+  "total_samples": 1,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "methods": {
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      }
+    ]
+  },
+  "metrics": {
+    "single": {
+      "total": 1,
+      "correct": 0,
+      "accuracy": 0.0,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

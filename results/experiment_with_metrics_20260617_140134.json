@@ -1,0 +1,473 @@
+{
+  "visual_summary": "============================================================\n Evaluation of the results of the experiment (Three categories: True/False/Uncertain) \n============================================================\n\n--- asymmetric_debate ---\nAccuracy: 33.33% (1/3)\n Category     Precision    Recall       F1           Support \n------------------------------------------------------\n True      100.00%      50.00%       66.67%       2       \n False      0.00%        0.00%        0.00%        0       \n Uncertain     0.00%        0.00%        0.00%        1       \n------------------------------------------------------\nMacro  33.33%       16.67%       22.22%      \n\n Confusion matrix (All right=Actual, Columns=Forecast) :\n         True      False      Uncertain    \n True        1      0      1     \n False        0      0      0     \n Uncertain       0      1      0     ",
+  "experiment_time": "2026-06-17 14:00:35",
+  "total_samples": 3,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 1,
+    "order_preserved": true
+  },
+  "sampling": {
+    "split": "test",
+    "limit": 3,
+    "sample_random": true,
+    "seed": 42
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "asymmetric_debate": [
+      {
+        "news_id": "13272.json",
+        "news_content": "Hillary Clinton said gun confiscation would be worth considering.",
+        "neutral_initial": {
+          "agent": "Neutral assessment",
+          "judgment": "False",
+          "confidence": 0.83,
+          "evidence_for_true": [
+            "Hilary had supported stricter firearms control"
+          ],
+          "evidence_for_false": [
+            "‘worth considering’It is expressed in support of confiscation, Semantics are exaggerated"
+          ],
+          "uncertainty_factors": [
+            "No specific words and context are given",
+            "It may involve the use of extrapolation"
+          ],
+          "reasoning": "Expression exaggeration, It's misleading"
+        },
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "Uncertain",
+            "confidence": 0.74,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "Hilary has always advocated stricter gun control",
+              "NRA The leaflets are part of the campaign propaganda context"
+            ],
+            "limitations": [
+              "No context is provided",
+              "‘gun confiscation’The wording is strong, Specific statements need to be checked"
+            ],
+            "argument": "It can be supported in relation to the position of gun control"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "False",
+            "confidence": 0.91,
+            "challenge_strength": "Strong",
+            "challenging_evidence": [
+              "‘worth considering’It does not amount to supporting confiscation",
+              "Missing the original and context, It's a truism"
+            ],
+            "counterarguments": [
+              "Support can be given to claims that they are more stringent in their position",
+              "But this is not enough‘Support for confiscation’"
+            ],
+            "argument": "The deliberative formulation is exaggerated to support confiscation, It's clearly misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "False",
+            "revised_confidence": 0.9,
+            "opponent_evidence_strength": "Strong",
+            "accepted_points": [
+              "‘worth considering’It does not amount to explicit support for confiscation",
+              "There may be a risk of a disconnection of the expression"
+            ],
+            "rebuttal_points": [
+              "NRA The quotes are not supported by the original language, There is no direct proof that Hilary supported the confiscation",
+              "But what was pointed out was the core of the exaggeration, That's enough to weaken the original proposition"
+            ],
+            "final_argument": "The information available was insufficient to support its stated consideration of confiscation of firearms, The original version was overinference"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "False",
+            "revised_confidence": 0.9,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The other party noted that Hilary had long advocated stricter gun control, This explains why the leaflets are so expressed",
+              "The counterparty admitted that there was a lack of context and context, The narrative still needs to be reconciled"
+            ],
+            "rebuttal_points": [
+              "‘More gun-control’Can't just roll‘Support for the confiscation of firearms’",
+              "‘worth considering’Just to suggest that it could be discussed, It does not amount to unequivocal support confiscation"
+            ],
+            "final_argument": "The other side only proved that the gun-control position was relevant, No evidence of support for confiscation. The original formulation was still exaggerated"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "False",
+          "confidence": 0.92,
+          "pro_strength": "Moderate",
+          "con_strength": "Strong",
+          "decision_rule_applied": "Priority is given to the adoption of structured rules and staggered judgements",
+          "key_reasons": [
+            "‘worth considering’It does not amount to explicit support for confiscation",
+            "The pro party only proved the position of the gun, No core assertion is covered",
+            "The challenger pointed out exaggeration and semantic leaps, The idea of a direct weakening of the original term"
+          ],
+          "debate_highlights": [
+            "Proponent: It can only be explained by its claim to be more stringent in the control of guns",
+            "Critic: Word it out‘Possible discussion’-Exactly‘Support for confiscation’"
+          ],
+          "summary": "The original formulation misspelled the discussion as clear support, Construction exaggeration. ",
+          "programmatic_verdict": "False",
+          "rule_based_verdict": "False",
+          "rule_suggestion": {
+            "neutral_label": "False",
+            "neutral_confidence": 0.83,
+            "pro_label": "False",
+            "pro_confidence": 0.9,
+            "pro_strength_rank": 0,
+            "con_label": "False",
+            "con_confidence": 0.9,
+            "con_strength_rank": 2,
+            "rule_label": "False",
+            "rule_reason": "At least two signals point to the false, And the challenger gives a medium risk or more. ",
+            "weighted_vote_label": "False",
+            "weighted_scores": {
+              "True": 0.0,
+              "False": 1.8,
+              "Uncertain": 0.0
+            }
+          },
+          "weighted_scores": {
+            "True": 0.0,
+            "False": 1.8,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "Uncertain",
+        "justification": "The NRA says that when Clinton was asked about gun confiscation, she said \"I think it would be worth doing it on a national level, if that can be arranged. \"Clinton made that statement last year at a New Hampshire campaign stop, when she was asked a vague question about an Australian program that gave gun owners one year to sell certain firearms to the government before those weapons became illegal. She left the NRA some room. But the NRA stretches her words to an almost unrecognizable form. Clinton focused her comments on voluntary buyback programs similar to those some U. S.  communities have instituted for guns and the federal \"cash-for-clunkers\" program. She was ambiguous about how a U. S.  guns buyback program might be structured, saying \"I dont know enough details to tell you how we would do it or how it would work. \"And her campaign since has said she opposes gun confiscation."
+      },
+      {
+        "news_id": "7087.json",
+        "news_content": "When it comes to income taxes, Wisconsin is one of the best places in the country to be poor but top 4 or 5 worst for middle-income earners.",
+        "neutral_initial": {
+          "agent": "Neutral assessment",
+          "judgment": "Uncertain",
+          "confidence": 0.62,
+          "evidence_for_true": [
+            "It's an expression of a possible retreat from state taxation/Paragraph difference",
+            "‘poor’and‘middle-income’It's a comparable tax burden"
+          ],
+          "evidence_for_false": [
+            "‘top 4 or 5 worst’Too oral, Lack of clear statistical calibre",
+            "Different taxes and family structures significantly change rankings"
+          ],
+          "uncertainty_factors": [
+            "No specific year and data source given",
+            "It is not possible to determine which tax rankings are cited"
+          ],
+          "reasoning": "Reasonable, The calibre is unknown"
+        },
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.71,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "The presentation is consistent with the State tax burden and the difference between low and middle income is clear",
+              "‘best’and‘worst’The average tax is not as high as the average tax"
+            ],
+            "limitations": [
+              "Lack of specific years and statistical calibre",
+              "The ranking is in general terms, Unprecision conclusions"
+            ],
+            "argument": "This is supported by a clear tax logic, Core conclusions are possible"
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.74,
+            "challenge_strength": "Moderate",
+            "challenging_evidence": [
+              "‘top 4 or 5 worst’The calibre is vague, Source for missing years",
+              "Tax rankings are influenced by family structure and taxes"
+            ],
+            "counterarguments": [
+              "It could be a single state income tax situation",
+              "The poverty and middle income subgroups are summarized"
+            ],
+            "argument": "The formulation may be partly true, But the ranking is unclear, It's misleading"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.69,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "The ranking is unclear by calibre and year",
+              "The formulation is general"
+            ],
+            "rebuttal_points": [
+              "This does not constitute a factual contradiction",
+              "Core directions remain consistent with tax management differences"
+            ],
+            "final_argument": "The other side pointed out that the calibre was unclear, But the core judgement was not overturned"
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "Uncertain",
+            "revised_confidence": 0.72,
+            "opponent_evidence_strength": "Moderate",
+            "accepted_points": [
+              "Tax burdens may indeed differ significantly between low-income and middle-income brackets",
+              "‘best/worst’It may be a high ranking for some state taxes"
+            ],
+            "rebuttal_points": [
+              "No year given, Source and specific ranking calibre",
+              "Lack is only about state income tax, Whether the credit is included with other taxes"
+            ],
+            "final_argument": "The conclusions may be valid, But the caliber is unclear, It is still difficult to determine"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "Uncertain",
+          "confidence": 0.77,
+          "pro_strength": "Mediumly strong, It can support the direction but not the calibre",
+          "con_strength": "Moderate, The main challenge is the scope and statistical calibre",
+          "decision_rule_applied": "The proposal to adopt structured rules is preferred. The Queens are not allowed to use the word ’syndrome’ to make a decision",
+          "key_reasons": [
+            "The support is a sign of a low tax on the country, Middle income may be divided",
+            "but‘top 4 or 5 worst’Missing year and ranking calibre",
+            "The lack of qualification noted by the challenger would affect the core judgement"
+          ],
+          "debate_highlights": [
+            "Supporters emphasized the establishment of a core direction",
+            "The challenger stressed the lack of a specific ranking basis"
+          ],
+          "summary": "There is a rationality in direction, But the key calibre is not enough, Hard to say. ",
+          "programmatic_verdict": "Uncertain",
+          "rule_based_verdict": "Uncertain",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.62,
+            "pro_label": "True",
+            "pro_confidence": 0.69,
+            "pro_strength_rank": 0,
+            "con_label": "Uncertain",
+            "con_confidence": 0.72,
+            "con_strength_rank": 2,
+            "rule_label": "Uncertain",
+            "rule_reason": "The signals conflict or a material qualification affects the main claim. ",
+            "weighted_vote_label": "Uncertain",
+            "weighted_scores": {
+              "True": 0.69,
+              "False": 0.0,
+              "Uncertain": 0.72
+            }
+          },
+          "weighted_scores": {
+            "True": 0.69,
+            "False": 0.0,
+            "Uncertain": 0.72
+          }
+        },
+        "ground_truth": "True",
+        "justification": "The ITEP study also shows the rankings falling as income rises. Our rating    Vos said that when it comes to income taxes, Wisconsin is \"one of the best places in the country to be poor\" but \"top 4 or 5 worst\" for middle-income earners. Not all the middle-income earners face a top-5 tax burden, though: Its top-10 for some in the middle-class as he defined it."
+      },
+      {
+        "news_id": "4588.json",
+        "news_content": "Says he came to the Republican Party sooner in age than Ronald Reagan.",
+        "neutral_initial": {
+          "agent": "Neutral assessment",
+          "judgment": "Uncertain",
+          "confidence": 0.42,
+          "evidence_for_true": [
+            "This statement can be understood as a comparative description of the time of entry into the party"
+          ],
+          "evidence_for_false": [
+            "No specific year and context is available, Could not confirm whether it is more accurate than Reagan",
+            "‘sooner in age’It is ambiguous, It may involve errors in the mouth or misrepresentation"
+          ],
+          "uncertainty_factors": [
+            "No date and full quotations were provided for the debate",
+            "It is difficult to determine whether it is a statement of fact or a rhetorical statement"
+          ],
+          "reasoning": "It is ambiguous, Insufficient evidence"
+        },
+        "round1": {
+          "pro": {
+            "agent": "Proponent",
+            "pro_judgment": "True",
+            "confidence": 0.74,
+            "support_strength": "Moderate",
+            "supporting_evidence": [
+              "This is a verifiable comparison of personal experiences, It usually corresponds to public self-statement",
+              "Reagan's late for Republicans, The idea of creating space for the term is given"
+            ],
+            "limitations": [
+              "Lack of debate and specific years",
+              "‘sooner in age’It could be rhetorical"
+            ],
+            "argument": "This is a brief but concise formulation, But it is consistent with the experience of public figures, There is no evidence against it. "
+          },
+          "con": {
+            "agent": "Critic",
+            "con_judgment": "Uncertain",
+            "confidence": 0.28,
+            "challenge_strength": "Weak",
+            "challenging_evidence": [
+              "‘sooner in age’The expression is vague, It is difficult to verify the meaning",
+              "Lack of exact words and years, It is easy to describe deviations"
+            ],
+            "counterarguments": [
+              "It may just be rhetorical comparison, Not a strict historical assertion",
+              "If there is a complete context, It may be true"
+            ],
+            "argument": "It is vague and not sufficiently contextual, The truth is not a question of truth"
+          }
+        },
+        "round2": {
+          "pro": {
+            "agent": "Proponent",
+            "revised_judgment": "True",
+            "revised_confidence": 0.7,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "‘sooner in age’The wording is vague",
+              "Lack of the original word and year increases the difficulty of verification"
+            ],
+            "rebuttal_points": [
+              "These problems affect only the identification of details, It does not constitute a factual contradiction",
+              "The counterparty did not provide a clear counter-substantiation to the comparison"
+            ],
+            "final_argument": "The existing objection is largely a lack of context, The core conclusions of the comparative statement are not changed, The truth is still supported. "
+          },
+          "con": {
+            "agent": "Critic",
+            "revised_judgment": "True",
+            "revised_confidence": 0.36,
+            "opponent_evidence_strength": "Weak",
+            "accepted_points": [
+              "Reagan joined the Republican Party later, This statement is made possible",
+              "Such representations are more like comparisons of personal experiences, It is not necessarily a strict historical assertion"
+            ],
+            "rebuttal_points": [
+              "The other party has yet to give an authenticated version, Year or age-specific difference",
+              "‘sooner in age’The semantic is ambiguous, But it is not enough to prove it false"
+            ],
+            "final_argument": "There is no clear contradiction in the information available, At best, the statement is not sufficiently precise"
+          }
+        },
+        "final_verdict": {
+          "final_verdict": "True",
+          "confidence": 0.78,
+          "pro_strength": "fairly strong",
+          "con_strength": "fairly weak",
+          "decision_rule_applied": "Support for covering core findings and questioning calibre-only",
+          "key_reasons": [
+            "The proponents accepted the ambiguity without giving evidence against it, Core comparisons are still in place",
+            "The challenger admitted Reagan's admission to the party later, It's just a lack of words and years",
+            "The procedural recommendations are consistent with the arguments of both parties, No apparent contradiction had to be reversed"
+          ],
+          "debate_highlights": [
+            "The point is‘sooner in age’Is it sufficiently precise?",
+            "The challenger mainly pointed out that the information was incomplete and not the contrary"
+          ],
+          "summary": "The existing objections affect only accuracy, Do not change the overall truth of the statement. ",
+          "programmatic_verdict": "True",
+          "rule_based_verdict": "True",
+          "rule_suggestion": {
+            "neutral_label": "Uncertain",
+            "neutral_confidence": 0.42,
+            "pro_label": "True",
+            "pro_confidence": 0.7,
+            "pro_strength_rank": 0,
+            "con_label": "True",
+            "con_confidence": 0.36,
+            "con_strength_rank": 1,
+            "rule_label": "True",
+            "rule_reason": "Neutral assessment/Most supporters are for real, The question is not as strong as it is. ",
+            "weighted_vote_label": "True",
+            "weighted_scores": {
+              "True": 1.06,
+              "False": 0.0,
+              "Uncertain": 0.0
+            }
+          },
+          "weighted_scores": {
+            "True": 1.06,
+            "False": 0.0,
+            "Uncertain": 0.0
+          }
+        },
+        "ground_truth": "True",
+        "justification": "The librarys website says Reagan made the switch and registered Republican in the fall of 1962, when he was 51. As for Perry, born March 4, 1950, he won his first three political races for a Texas House seat as a Democrat, then switched parties in 1989 to challenge a Democratic agricultural commissioner. A Texas Tribune storysays Perry announced he was changing parties on Sept.  29 of that year in a press conference outside the Texas Capitol. On the day of the press conference, Perry was 39 years old, 12 years younger than Reaganwhen he made his switch."
+      }
+    ]
+  },
+  "metrics": {
+    "asymmetric_debate": {
+      "total": 3,
+      "correct": 1,
+      "accuracy": 0.3333333333333333,
+      "per_class": {
+        "True": {
+          "precision": 1.0,
+          "recall": 0.5,
+          "f1": 0.6666666666666666,
+          "support": 2
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 1
+        }
+      },
+      "macro": {
+        "precision": 0.3333333333333333,
+        "recall": 0.16666666666666666,
+        "f1": 0.2222222222222222
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 1
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 1,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}

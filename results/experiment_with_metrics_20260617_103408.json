@@ -1,0 +1,225 @@
+{
+  "experiment_time": "2026-06-17 10:33:53",
+  "total_samples": 10,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "runtime": {
+    "sample_workers": 10,
+    "order_preserved": true
+  },
+  "sampling": {
+    "split": "test",
+    "limit": 10,
+    "sample_random": true,
+    "seed": 42
+  },
+  "evaluation_protocol": {
+    "blind_evaluation": true,
+    "model_visible_fields": [
+      "statement/content",
+      "speaker",
+      "context"
+    ],
+    "held_out_fields": [
+      "label/ground_truth",
+      "justification"
+    ],
+    "note": "Reference labels and justifications are used only for scoring after prediction, and are excluded from every Agent prompt. "
+  },
+  "methods": {
+    "single": [
+      {
+        "news_id": "13272.json",
+        "news_content": "Hillary Clinton said gun confiscation would be worth considering.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "Uncertain",
+        "justification": "The NRA says that when Clinton was asked about gun confiscation, she said \"I think it would be worth doing it on a national level, if that can be arranged. \"Clinton made that statement last year at a New Hampshire campaign stop, when she was asked a vague question about an Australian program that gave gun owners one year to sell certain firearms to the government before those weapons became illegal. She left the NRA some room. But the NRA stretches her words to an almost unrecognizable form. Clinton focused her comments on voluntary buyback programs similar to those some U. S.  communities have instituted for guns and the federal \"cash-for-clunkers\" program. She was ambiguous about how a U. S.  guns buyback program might be structured, saying \"I dont know enough details to tell you how we would do it or how it would work. \"And her campaign since has said she opposes gun confiscation."
+      },
+      {
+        "news_id": "6425.json",
+        "news_content": "President Obama and Nancy Pelosi said Obamacare would save money because they factored in 10 years worth of tax revenue and only six and half years worth of expenses.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "Uncertain",
+        "justification": "There are numerous parts of the bill that have already taken effect."
+      },
+      {
+        "news_id": "5171.json",
+        "news_content": "Says an Obama administration policy prohibits people who work with at-risk youth from promoting marriage as a way to avoid poverty.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "False",
+        "justification": "Santorum said the Obama administration is not allowing people who work with at-risk adolescents to promote the benefits of marriage. Santorum said he had heard this from Elayne Bennett of the Best Friends Foundation, but she told us he misspoke. The change under Obama, according to Bennett, was about what could be taught regarding abstinence -- not marriage. The Department of Health and Human Services said there was confusion in this area, so it clarified the policy, which does allow discussion of abstinence in other contexts but not as a stand-alone education program."
+      },
+      {
+        "news_id": "7087.json",
+        "news_content": "When it comes to income taxes, Wisconsin is one of the best places in the country to be poor but top 4 or 5 worst for middle-income earners.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "True",
+        "justification": "The ITEP study also shows the rankings falling as income rises. Our rating    Vos said that when it comes to income taxes, Wisconsin is \"one of the best places in the country to be poor\" but \"top 4 or 5 worst\" for middle-income earners. Not all the middle-income earners face a top-5 tax burden, though: Its top-10 for some in the middle-class as he defined it."
+      },
+      {
+        "news_id": "6974.json",
+        "news_content": "Says House Democrats voted to use your tax dollars for abortions by voting against bill defunding Planned Parenthood.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "False",
+        "justification": "That goes further than even current mainstream Republican dogma that allowing any funding of Planned Parenthoods family-planning and womens health initiatives helps indirectly fund abortions."
+      },
+      {
+        "news_id": "2181.json",
+        "news_content": "The Congressional Budget Office estimates that for every $1 we spend on unemployment benefits, $1.90 is put into our economy.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "Uncertain",
+        "justification": "\"    She also cited other studies where economists have offered very specific numbers that are closer to the $1. 90 CBO estimate. For example, Mark Zandi, chief economist for Moody's Analytics and a former adviser to John McCain during his 2008 presidential run, puts the benefit at $1. 61. We're always wary of numbers that sound very precise when a lot of estimates and assumptions go into generating them. Langevin should be too, which is why, for the sake of full disclosure, we wish he had given voters a better sense that $1. 90 was just the highest estimated benefit for every $1 that is being spent on their behalf."
+      },
+      {
+        "news_id": "9427.json",
+        "news_content": "In the city of Milwaukee, weve still got a mayor and a police chief who are furloughing police officers at a time when we have violence all across the city.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "True",
+        "justification": "Crivello also said furloughs also hurt morale. Our rating Vos said the mayor and police chief were furloughing police officers. But Vos places the blame for them solely on Barrett and Flynn, when the responsibility is shared by the council and Fire and Police Commission. Whats more, its a longstanding practice to deal with budget issues and steps have been taken to mitigate the impact on public safety."
+      },
+      {
+        "news_id": "4588.json",
+        "news_content": "Says he came to the Republican Party sooner in age than Ronald Reagan.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "True",
+        "justification": "The librarys website says Reagan made the switch and registered Republican in the fall of 1962, when he was 51. As for Perry, born March 4, 1950, he won his first three political races for a Texas House seat as a Democrat, then switched parties in 1989 to challenge a Democratic agricultural commissioner. A Texas Tribune storysays Perry announced he was changing parties on Sept.  29 of that year in a press conference outside the Texas Capitol. On the day of the press conference, Perry was 39 years old, 12 years younger than Reaganwhen he made his switch."
+      },
+      {
+        "news_id": "11184.json",
+        "news_content": "Scott Walker had a 2.3 GPA when he was asked to leave Marquette University for cheating.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "False",
+        "justification": "Opponents forecast precisely the opposite effect, saying it would close 700 liquor stores, cause the loss of 10,000 jobs, and hurt craft breweries and wineries. Independent economists say the proposal would increase competition, giving consumers lower prices and convenient one-stop shopping. But they acknowledge that liquor stories will be negatively impacted. The ad makes a fair point about consumer benefits but goes too far in saying the measure works out for all sides."
+      },
+      {
+        "news_id": "1385.json",
+        "news_content": "Says he brought 1,200 jobs to Texas by moving his factories here from China.",
+        "method": "single_model",
+        "result": {
+          "error": "API request or JSON parsing failed",
+          "raw": "",
+          "judgment": "Uncertain",
+          "confidence": 0.3,
+          "reasoning": "The response could not be parsed as strict JSON, The fallback used label cues from the text. "
+        },
+        "ground_truth": "Uncertain",
+        "justification": "Under changes made by Walker, everyone in Wisconsin with an annual income at the federal poverty level ($11,770 for a single person) is now eligible for Medicaid. That is the first time in Wisconsin that everyone at or below the federal poverty level is eligible for Medicaid. But it's important to note that, while Walker rejected the Obamacare expansion of Medicaid, he used another provision of Obamacare to move less poor people off of Medicaid and into the marketplace created by Obamacare. And Wisconsin has already passed up more than $550 million in federal money, putting an additional burden on state taxpayers."
+      }
+    ]
+  },
+  "metrics": {
+    "single": {
+      "total": 10,
+      "correct": 4,
+      "accuracy": 0.4,
+      "per_class": {
+        "True": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 3
+        },
+        "Uncertain": {
+          "precision": 0.4,
+          "recall": 1.0,
+          "f1": 0.5714285714285715,
+          "support": 4
+        }
+      },
+      "macro": {
+        "precision": 0.13333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.1904761904761905
+      },
+      "confusion": {
+        "True": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 3
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 4
+        }
+      }
+    }
+  }
+}

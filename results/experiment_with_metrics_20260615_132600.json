@@ -1,0 +1,74 @@
+{
+  "experiment_time": "2026-06-15 13:25:49",
+  "total_samples": 1,
+  "label_space": [
+    "True",
+    "False",
+    "Uncertain"
+  ],
+  "methods": {
+    "single": [
+      {
+        "news_id": "11972.json",
+        "news_content": "Building a wall on the U.S.-Mexico border will take literally years.",
+        "method": "single_model",
+        "result": {
+          "judgment": "True",
+          "confidence": 0.86,
+          "reasoning": "This statement is reasonable and well founded. The US-Mer border is about a long way away 2000 Miles, The construction of successive or large-scale border walls involves surveying, Design, Appropriation, Bidding, Construction, Land expropriation, Legal proceedings, Environmental review and complex terrain construction issues. The construction of the border fence and barrier by the United States was not completed in the short term, Instead, it is a phased process that continues for many years. therefore, Say it‘It will take years to build a wall on the US-Memorian border’Consistent with the scope of the project and historical experience. "
+        },
+        "ground_truth": "True",
+        "justification": "Meantime, engineering experts agree the wall would most likely take years to complete. Keep in mind, too, it took more than six years to build roughly 700 miles of fence and barriers along the roughly 2,000-mile U. S. -Mexico border."
+      }
+    ]
+  },
+  "metrics": {
+    "single": {
+      "total": 1,
+      "correct": 1,
+      "accuracy": 1.0,
+      "per_class": {
+        "True": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "support": 1
+        },
+        "False": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        },
+        "Uncertain": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 0
+        }
+      },
+      "macro": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1": 0.3333333333333333
+      },
+      "confusion": {
+        "True": {
+          "True": 1,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "False": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        },
+        "Uncertain": {
+          "True": 0,
+          "False": 0,
+          "Uncertain": 0
+        }
+      }
+    }
+  }
+}
